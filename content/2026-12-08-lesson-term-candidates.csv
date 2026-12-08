@@ -1,0 +1,68 @@
+term_id,topic_code,topic,topic_status,term_slug,term,pairs_with_lenses,short_definition
+cf471bfd-e192-4845-b105-c4c8425bc9f7,1.1,The Money Machine,published,cost,Cost,gross-margin; fixed-vs-variable-cost,What a business spends to make and deliver its product.
+1ef60c52-dbd8-434f-95bd-412b584b0c3a,1.1,The Money Machine,published,value,Value,pricing-power,The most a customer would be willing to pay.
+971424f5-ccbb-41ef-9f17-e0b79b02d585,1.1,The Money Machine,published,price,Price,pricing-power; traffic-vs-ticket,"The number the business charges, between the cost floor and the value ceiling."
+e491dbdb-204f-42e7-bba5-af69e2619db8,1.1,The Money Machine,published,revenue,Revenue,comparable-sales; traffic-vs-ticket; segment-mix,Total money in from sales before costs: price times how many sold.
+67a319c2-3ca6-4000-aeb6-30909d3968fa,1.1,The Money Machine,published,profit,Profit,gross-margin; one-time-vs-ongoing,Revenue minus all costs.
+7273d785-62d3-4a5c-b0b7-6e2d569a33ba,1.1,The Money Machine,published,revenue-vs-profit,Revenue vs. profit,gross-margin; one-time-vs-ongoing,Revenue is money in; profit is money kept.
+b8515527-9973-4831-8253-b0f3314bca31,1.1,The Money Machine,published,profit-margin,Profit margin,gross-margin,Profit divided by revenue: the cents of each sales dollar kept.
+98d3b1ed-fde3-4dee-81da-b7e6a635cc94,1.1,The Money Machine,published,customer-vs-consumer,Customer vs. consumer,segment-mix,The customer pays; the consumer uses.
+e52c669d-32ae-41bc-8e3d-251b847d2e25,1.2,"Supply, Demand, Survive",published,trade-off,Trade-off,buying-vs-building-growth; dividends-and-buybacks,What you give up when you pick one option over another.
+f1c5113c-c79c-4138-9c20-4f427fef2c35,1.2,"Supply, Demand, Survive",published,opportunity-cost,Opportunity cost,buying-vs-building-growth; dividends-and-buybacks,The value of the best option you passed up.
+ff39df63-b21b-4e46-ba5e-7299e184de4d,1.2,"Supply, Demand, Survive",published,incentives,Incentives,pricing-power; traffic-vs-ticket,Anything that changes what a person or business is rewarded for.
+4fa06f6d-7652-4574-936b-29d8ecdb9492,1.2,"Supply, Demand, Survive",published,demand,Demand,pricing-power; traffic-vs-ticket; discretionary-vs-staple,How much buyers want at a given price.
+be157a8a-418c-412d-8e12-829f281213b2,1.2,"Supply, Demand, Survive",published,supply,Supply,inventory; pricing-power,How much sellers will provide at a given price.
+aa4498eb-d44c-49c0-bdb9-18beae1e4e56,1.2,"Supply, Demand, Survive",published,substitutes,Substitutes,pricing-power; market-share; discretionary-vs-staple,Another option a buyer can switch to.
+fc0b8cc4-013e-46d1-b941-f67dc73c47fc,1.2,"Supply, Demand, Survive",published,competition-and-market-share,Competition and market share,market-share,Market share is one business's slice of a market's sales.
+ce4be994-e234-4cd5-94fd-2b7a8db8827a,1.2,"Supply, Demand, Survive",published,commodity-vs-differentiated-products,Commodity vs. differentiated products,pricing-power; gross-margin,Interchangeable products sort on price; differentiated ones stand apart.
+6d9aad49-2516-4c28-bb37-de99649215b4,1.2,"Supply, Demand, Survive",published,price-taker-vs-price-maker,Price taker vs. price maker,pricing-power,Whether a business has to accept the market price or can set its own.
+466dc5c8-58f7-4ffa-b52d-682e0645a97a,1.2,"Supply, Demand, Survive",published,price-war,Price war,market-share; gross-margin,Competitors keep cutting price and rivals keep matching.
+2c78f734-52a2-479c-b3a9-7d2d720e61ec,1.2,"Supply, Demand, Survive",published,competitive-advantage,Competitive advantage,market-share; buying-vs-building-growth,Whatever lets a business stay ahead of rivals over time.
+fae1312a-2b6b-4b3a-9f93-fb6be361c64e,1.2,"Supply, Demand, Survive",published,barrier-to-entry,Barrier to entry,market-share; buying-vs-building-growth,Anything that makes it hard for a new competitor to break in.
+936667a3-d44c-4891-8484-4b95c9e281cd,1.2,"Supply, Demand, Survive",published,economies-of-scale,Economies of scale,fixed-vs-variable-cost; buying-vs-building-growth,Cost per unit falls as a business gets bigger.
+c8d2a038-b328-486f-ab24-16c831a8eac5,1.2,"Supply, Demand, Survive",published,switching-costs,Switching costs,pricing-power,What a customer would lose or redo by leaving for a competitor.
+e9c516f7-e4bc-4a9f-9dbb-aa398fa4db9d,1.2,"Supply, Demand, Survive",published,network-effects,Network effects,market-share; buying-vs-building-growth,A product gets more valuable to each user as more people use it.
+80353384-b0d5-48cb-bb1a-39245a29acee,1.3,"Good Idea, Bad Idea",published,capital,Capital,buying-vs-building-growth,The things a business uses to produce its products and services.
+e6767cc4-a652-4760-ba2e-481e217ed4a1,1.3,"Good Idea, Bad Idea",published,reinvestment,Reinvestment,dividends-and-buybacks; buying-vs-building-growth,Profit that goes back into the business instead of out to owners.
+957d7c42-35df-4c54-97ce-c3ad6f949d87,1.3,"Good Idea, Bad Idea",published,risk-of-a-new-product,Risk of a new product,one-time-vs-ongoing,"Launching spends scarce money, physical resources and people."
+74905191-a296-4d73-aa10-37056b79dbcd,1.3,"Good Idea, Bad Idea",published,why-a-funded-launch-still-fails,Why a funded launch still fails,one-time-vs-ongoing,Money does not substitute for demand.
+1a333f9d-a86f-4112-b42c-88086d1c10bd,1.3,"Good Idea, Bad Idea",published,announcement-risk,Announcement risk,pricing-power,A correct decision can still cost customers if the announcement is wrong.
+01ba872a-d51a-4ce1-b2e9-ce42c3233b79,1.4,Who Runs This Place?,published,corporation,Corporation,dividends-and-buybacks,A separate legal entity owned by shareholders and answering to a board.
+cdebd176-cf9d-41f6-917b-431c6aee68f1,1.4,Who Runs This Place?,published,functional-department,Functional department,fixed-vs-variable-cost,A team inside a bigger company that owns one kind of work.
+1d8bcf95-1567-453f-8dab-99c7de4af80c,1.4,Who Runs This Place?,published,wages-tied-to-productivity,Wages tied to productivity,fixed-vs-variable-cost,A role tends to be paid by the value its work produces.
+f7513360-d0cd-4e7b-8af3-ec667f76c54c,1.4,Who Runs This Place?,published,organizational-incentives,Organizational incentives,fixed-vs-variable-cost,How a role is measured shapes what the person in it pays attention to.
+1461f699-9418-4264-8057-586940d7423d,1.5,"Made, Moved, Sold",published,core-competency,Core competency,segment-mix; buying-vs-building-growth,The thing a business is genuinely better at than competitors.
+137e41d5-da40-4fa7-aa94-1985eaacdd15,1.5,"Made, Moved, Sold",published,production-methods,Production methods,fixed-vs-variable-cost,The range from mass production to artisan production.
+5ccbdc2e-f8e3-4d04-a544-50d085aca8df,1.5,"Made, Moved, Sold",published,quality-control,Quality control,one-time-vs-ongoing,The checks that catch units below standard before a customer sees them.
+048b18f3-b0bf-412c-a589-5ba5428ce38d,1.5,"Made, Moved, Sold",published,supply-chain,Supply chain,inventory; gross-margin,Every business involved in getting a product from raw material to a customer.
+b7e1138f-1684-435d-b0b9-ef7196b86ba6,1.5,"Made, Moved, Sold",published,supply-shifters,Supply shifters,gross-margin; pricing-power,"Input costs, technology and number of suppliers change supply apart from price."
+4419edd2-8229-4945-9030-f57a29f29162,1.5,"Made, Moved, Sold",published,supply-chain-disruption,Supply chain disruption,inventory; one-time-vs-ongoing,One link stops working and the whole chain stops with it.
+78e2cbc0-90d8-4b95-8cfd-27e00badee6d,1.5,"Made, Moved, Sold",published,make-vs-buy,Make vs. buy,buying-vs-building-growth,Produce a piece in-house or buy it from a supplier.
+90880e27-d8c8-47ad-ab92-78fc2f7c5be7,1.5,"Made, Moved, Sold",published,vertical-integration,Vertical integration,buying-vs-building-growth,Owning a step of the supply chain instead of buying from it.
+4c17c06b-8e0e-443c-ab46-b86eb9e75e69,1.5,"Made, Moved, Sold",published,supplier-power,Supplier power,gross-margin; pricing-power,How much leverage a supplier has over the business buying from it.
+38fab827-f325-407c-b8c8-90068ce9b833,1.5,"Made, Moved, Sold",published,service-supply-chain,Service supply chain,fixed-vs-variable-cost,The real inputs behind something with no physical product.
+31e29b30-5fa5-43ee-b72d-5f8b926208a9,1.5,"Made, Moved, Sold",published,capacity,Capacity,traffic-vs-ticket; pricing-power; fixed-vs-variable-cost,What a service has to sell in a period; unsold capacity can't be stored.
+3d172790-8961-4cd7-afba-81a98f134780,1.5,"Made, Moved, Sold",published,logistics,Logistics,inventory; fixed-vs-variable-cost,The part of a supply chain that moves and stores goods.
+7d270630-c41f-43b6-a8fa-7cf3ca288815,1.5,"Made, Moved, Sold",published,inventory,Inventory,inventory,Goods made or bought but not yet sold.
+fb7cfa34-a0d8-4657-b8cf-07632afc971c,1.5,"Made, Moved, Sold",published,lead-time,Lead time,inventory,How long from placing an order to having goods to sell.
+ae288f61-d417-47a9-8fd1-f42cd746c4f2,1.5,"Made, Moved, Sold",published,stockout-and-overstock,Stockout and overstock,inventory; gross-margin,The two ways inventory goes wrong.
+993cfed6-bbaf-4e87-ab4d-03e1a1652ec8,2.1,Know Your Buyer,locked,target-market,Target market,segment-mix; discretionary-vs-staple,The specific group of customers a business decides to serve.
+a97ed388-c6e1-4dbf-a291-845920ee9b30,2.1,Know Your Buyer,locked,market-segmentation,Market segmentation,segment-mix,Splitting a broad market into smaller groups that share traits.
+6fbfb8c0-b77b-4702-a510-5cc2ecca8425,2.1,Know Your Buyer,locked,value-proposition,Value proposition,pricing-power; market-share,Why a customer should pick you over the alternative.
+a93d0149-e1af-448c-bfb0-d371ab803080,2.1,Know Your Buyer,locked,marketing-mix,The marketing mix (the 4 Ps),pricing-power; traffic-vs-ticket,"Product, price, place and promotion."
+13171d18-e3a2-4762-a062-8047b495c524,2.1,Know Your Buyer,locked,customer-loyalty-retention,Customer loyalty and retention,comparable-sales; traffic-vs-ticket,Keeping the customers you have so they buy again.
+262fdc1a-c6ff-46a7-82e5-903e8fc12b86,2.1,Know Your Buyer,locked,customer-lifetime-value,Customer lifetime value (CLV),buying-vs-building-growth; pricing-power,What one customer is worth over the whole time they buy.
+2b5e0765-4931-4449-ab3c-71dd30f7ffb8,2.2,The Buying Brain,locked,friction,Friction,traffic-vs-ticket,Every step between wanting something and paying for it.
+8c0e75da-beb4-4a17-a6dd-d0ec163ca152,2.2,The Buying Brain,locked,impulse-buying,Impulse buying,traffic-vs-ticket; discretionary-vs-staple,A purchase made on the spot with little planning.
+f68edec6-2055-4748-b13e-caa779fdf185,2.2,The Buying Brain,locked,convenience-switching-costs,Convenience and switching costs,pricing-power; market-share,Convenience pulls a buyer in; switching costs keep them.
+918d2ed8-2fce-479e-b720-749a66ec4121,2.2,The Buying Brain,locked,purchasing-patterns,Purchasing patterns,traffic-vs-ticket; discretionary-vs-staple; comparable-sales,"How often, when and how much a customer buys."
+a3eb97ce-4c57-4766-8072-97a7c294f744,2.2,The Buying Brain,locked,social-proof,Social proof,market-share,"Ratings, review counts and best-seller badges."
+d0781e03-9ba6-4796-8cab-df3980f4e61a,5.2,Pay Yourself First,published,fixed-vs-variable-expenses,Fixed vs variable expenses,fixed-vs-variable-cost,Fixed costs stay about the same; variable costs move around.
+24875b89-dd8c-41ef-b8b2-ef47c6fccce4,5.2,Pay Yourself First,published,net-interest-margin,Net interest margin (NIM),gross-margin,The gap between interest a bank earns on loans and pays on deposits.
+cfb980a5-71bb-430d-aa1f-b0f44a116f1b,5.2,Pay Yourself First,published,fee-income,Fee income,segment-mix; one-time-vs-ongoing,Money a bank makes from fees instead of lending.
+8c421e42-d8fd-44f0-b12d-2fc6d2718d1a,5.3,Credit Where It's Due,published,merchant-fees,Merchant fees,gross-margin,What a business pays every time it accepts a card.
+53285a2f-810a-441e-845c-93e6b3377ba0,5.3,Credit Where It's Due,published,interchange,Interchange,segment-mix,"The core piece of a merchant fee, split between banks."
+6d4e5675-7475-414c-ad1a-e0da64b13c7b,5.3,Credit Where It's Due,published,card-rewards,Card rewards,pricing-power,"Cash back or points, paid for largely by merchant fees."
+5a7cf73a-47ab-47b0-944b-ed0df8251960,5.3,Credit Where It's Due,published,risk-based-pricing,Risk-based pricing,pricing-power,Different borrowers pay different rates for the same product.
+601fa457-101a-4d56-8212-7f52d70aaea7,5.3,Credit Where It's Due,published,delinquency,Delinquency,one-time-vs-ongoing,The stage after a borrower misses a payment.
+99c92ab2-6d41-4238-b387-2e6e746f3fc6,5.4,Grow the Money,published,dividend,Dividend,dividends-and-buybacks,"Cash a company pays its shareholders, usually per share each quarter."
