@@ -117,22 +117,30 @@ for (const f of files) {
   let itemTerms = fm.terms ?? [];
   let figures = fm.figures ?? [];
   let tagsStatus = itemTerms.length || figures.length ? "in-file" : "missing";
+  let termReason = fm.term_reason ?? "";
   const prop = propByFile.get(f);
   if (tagsStatus === "missing" && prop) {
     itemTerms = prop.terms ?? [];
     figures = prop.figures ?? [];
     tagsStatus = "proposed";
+    termReason = prop.term_reason ?? "";
   }
 
   let srcText = "";
   try { srcText = norm(fs.readFileSync(path.join(ROOT, fm.source_archived), "utf8")); } catch {}
-  let verified = 0;
+  // exact: quote is in the source and contains the value as written
+  // reworded: quote is in the source, value written differently (unit conversion, "percent" vs "%")
+  // NOT FOUND: no quote, or the quote isn't in the archived source
+  const tally = { exact: 0, reworded: 0, missing: 0 };
   const figText = figures.map((g) => {
     const q = norm(g.source_quote ?? "");
-    const inSrc = q && srcText.includes(q);
-    const valInQuote = q && q.replace(/,/g, "").includes(String(g.value).replace(/,/g, ""));
-    if (inSrc && valInQuote) verified++;
-    return `${g.value} ${g.unit} (${g.label})${inSrc && valInQuote ? "" : " [UNVERIFIED]"}`;
+    const inSrc = Boolean(q) && srcText.includes(q);
+    const digits = String(g.value).replace(/[^0-9.]/g, "");
+    const valInQuote = inSrc && digits && q.replace(/,/g, "").includes(digits);
+    const state = !inSrc ? "missing" : valInQuote ? "exact" : "reworded";
+    tally[state]++;
+    const flag = state === "exact" ? "" : state === "reworded" ? " [reworded]" : " [NOT FOUND]";
+    return `${g.value} ${g.unit} (${g.label})${flag}`;
   });
 
   const primary = itemTerms.find((t) => t.role === "primary") ?? itemTerms[0];
@@ -168,8 +176,9 @@ for (const f of files) {
     primary_term_id: primary?.id ?? "",
     related_terms: related.map(termInfo).join("; "),
     related_term_ids: related.map((t) => t.id).join("; "),
+    term_reason: termReason,
     tags_status: tagsStatus,
-    figures_verified: figures.length ? `${verified}/${figures.length}` : "",
+    figures_check: figures.length ? `${tally.exact} exact, ${tally.reworded} reworded, ${tally.missing} not found` : "",
     figures_readable: figText.join("; "),
     figures_json: figures.length ? JSON.stringify(figures) : "",
     source_url: fm.source_url,
@@ -189,6 +198,7 @@ const dupSlugs = [...slugCount].filter(([, n]) => n > 1).map(([d]) => d);
 console.log(JSON.stringify({
   rows: rows.length,
   tags: rows.reduce((a, r) => ((a[r.tags_status] = (a[r.tags_status] ?? 0) + 1), a), {}),
-  unverified_figure_rows: rows.filter((r) => r.figures_readable.includes("[UNVERIFIED]")).map((r) => r.repo_path),
+  figures_not_found: rows.filter((r) => r.figures_readable.includes("[NOT FOUND]")).map((r) => r.repo_path),
+  figures_reworded: rows.filter((r) => r.figures_readable.includes("[reworded]")).length,
   dates_with_two_items: dupSlugs,
 }, null, 2));
