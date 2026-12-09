@@ -16,13 +16,16 @@ source_http_status: 200
 source_sha256: 33e9b87ba23a76265ea5fcc74c9249458b65d19058dfe19649197a0f7f009b3f
 wayback_url:
 terms:
+  - slug: public-vs-private
+    id: "news:public-vs-private"
+    role: primary
   - slug: corporation
     id: "01ba872a-d51a-4ce1-b2e9-ce42c3233b79"
-    role: primary
+    role: related
   - slug: buying-vs-building-growth
     id: "news:buying-vs-building-growth"
     role: related
-term_reason: "Utz went from a corporation whose stock traded on the New York Stock Exchange to one owned by two partners, Intersnack and Utz's founding family."
+term_reason: "Utz's stock stopped trading on the New York Stock Exchange, and the company is now owned by two partners, Intersnack and entities tied to Utz's founding family, so it went from public to private."
 figures:
   - value: "44"
     unit: "production sites"
