@@ -60,7 +60,8 @@ Abercrombie & Fitch, Kohl's, Dollar Tree, Dollar General, GameStop.
 ### Sourcing (non-negotiable)
 
 - ONE source per item. Tier A: SEC EDGAR (use the 8-K exhibit 99.1 URL, not the index page; send a
-  User-Agent like "FinBizify news desk joe@finbizify.com" or EDGAR rejects you; if a filing index
+  User-Agent from the `SEC_USER_AGENT` environment variable, e.g. `curl -A "$SEC_USER_AGENT"`, or
+  EDGAR rejects you; never type a contact address yourself; if a filing index
   JSON is incomplete, read the `-index.htm` page for real exhibit filenames, which often do not match
   the primary document's name). Tier B: the company's own newsroom or IR page, for events with no
   filing. A news outlet is NEVER the source.
