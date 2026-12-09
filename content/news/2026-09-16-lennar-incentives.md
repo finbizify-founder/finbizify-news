@@ -15,6 +15,34 @@ source_fetched_at: 2026-11-03T19:40:12.211Z
 source_http_status: 200
 source_sha256: fe95391a0989bd8da46fd3da2398b338afdc60cbb3c8336e791596104bf15f3f
 wayback_url:
+terms:
+  - slug: price-taker-vs-price-maker
+    id: "6d9aad49-2516-4c28-bb37-de99649215b4"
+    role: primary
+  - slug: incentives
+    id: "ff39df63-b21b-4e46-ba5e-7299e184de4d"
+    role: related
+  - slug: demand
+    id: "4fa06f6d-7652-4574-936b-29d8ecdb9492"
+    role: related
+term_reason: "Lennar says it cut effective prices to keep homes selling, letting the market set what buyers would pay."
+figures:
+  - value: "12%"
+    unit: "percent"
+    label: "incentives reflected in average sales price (hook, rounded; source says approximately 12.0%)"
+    source_quote: "reflecting approximately 12.0% in incentives"
+  - value: "$372,000"
+    unit: "USD"
+    label: "average sales price of homes delivered"
+    source_quote: "The average sales price of homes delivered was $372,000 in the third quarter of 2026"
+  - value: "$383,000"
+    unit: "USD"
+    label: "prior-year average sales price"
+    source_quote: "compared to $383,000 in the third quarter of 2025"
+  - value: "12.0%"
+    unit: "percent"
+    label: "incentives reflected in average sales price (body; approximately)"
+    source_quote: "reflecting approximately 12.0% in incentives"
 ---
 
 ### Lennar used discounts to keep its homes selling

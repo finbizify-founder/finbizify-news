@@ -15,6 +15,22 @@ source_fetched_at: 2026-11-03T19:39:39.961Z
 source_http_status: 200
 source_sha256: 8d23c207bd9456c6c333f22caa21a6ad2513a4c1fc4f01bcd413be7dc5844614
 wayback_url:
+terms:
+  - slug: economies-of-scale
+    id: "936667a3-d44c-4891-8484-4b95c9e281cd"
+    role: primary
+  - slug: substitutes
+    id: "aa4498eb-d44c-49c0-bdb9-18beae1e4e56"
+    role: related
+  - slug: competitive-advantage
+    id: "2c78f734-52a2-479c-b3a9-7d2d720e61ec"
+    role: related
+term_reason: "Combining two studios and folding streaming into one service is a bet on spreading costs over a larger base."
+figures:
+  - value: "200+ million"
+    unit: "subscribers"
+    label: "streaming subscribers across platforms"
+    source_quote: "200+ million streaming subscribers across platforms"
 ---
 
 ### Paramount finished buying Warner Bros. Discovery and took the name Skydance

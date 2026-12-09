@@ -15,6 +15,38 @@ source_fetched_at: 2026-11-03T19:39:53.447Z
 source_http_status: 200
 source_sha256: c81da28b408433ef74ce2b95c1b21556e310b08b0c91a021d516361b3d67e2b5
 wayback_url:
+terms:
+  - slug: logistics
+    id: "3d172790-8961-4cd7-afba-81a98f134780"
+    role: primary
+  - slug: profit-margin
+    id: "b8515527-9973-4831-8253-b0f3314bca31"
+    role: related
+  - slug: supply-chain
+    id: "048b18f3-b0bf-412c-a589-5ba5428ce38d"
+    role: related
+term_reason: "Nike attributes the margin gain mainly to lower warehousing and logistics costs."
+figures:
+  - value: "4%"
+    unit: "percent"
+    label: "revenue decline, reported basis (hook and body); source writes 4 percent"
+    source_quote: "First quarter revenues were $11.2 billion, down 4 percent on a reported basis"
+  - value: "$11.2 billion"
+    unit: "USD"
+    label: "revenues for the three months ended August 31"
+    source_quote: "First quarter revenues were $11.2 billion, down 4 percent on a reported basis"
+  - value: "42.8%"
+    unit: "percent"
+    label: "gross margin; source writes 42.8 percent"
+    source_quote: "Gross margin expanded 60 basis points to 42.8 percent, primarily due to lower warehousing and logistics costs"
+  - value: "60 basis points"
+    unit: "basis points"
+    label: "gross margin expansion"
+    source_quote: "Gross margin expanded 60 basis points to 42.8 percent, primarily due to lower warehousing and logistics costs"
+  - value: "0.6 of a percentage point"
+    unit: "percentage points"
+    label: "60 basis points restated by the item (unit conversion, 100 basis points = 1 percentage point); 0.6 itself not in source"
+    source_quote: "Gross margin expanded 60 basis points to 42.8 percent"
 ---
 
 ### Nike's gross margin rose as its sales fell

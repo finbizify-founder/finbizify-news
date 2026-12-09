@@ -15,6 +15,22 @@ source_fetched_at: 2026-11-03T19:38:17.420Z
 source_http_status: 200
 source_sha256: 2f69abe6039d8876603230a86eccb02967ccd8828dff9c67b9907a00233bb91e
 wayback_url:
+terms:
+  - slug: interchange
+    id: "53285a2f-810a-441e-845c-93e6b3377ba0"
+    role: primary
+  - slug: merchant-fees
+    id: "8c421e42-d8fd-44f0-b12d-2fc6d2718d1a"
+    role: related
+  - slug: profit
+    id: "67a319c2-3ca6-4000-aeb6-30909d3968fa"
+    role: related
+term_reason: "The settlement was over interchange fees, the core piece of what a merchant pays per card swipe."
+figures:
+  - value: "$240 million"
+    unit: "USD"
+    label: "one-time pre-tax benefit, net of legal fees (approximately)"
+    source_quote: "resulting in a one-time pre-tax benefit of approximately $240 million, net of associated legal fees"
 ---
 
 ### BJ's Wholesale Club expects a one-time gain from settling a lawsuit

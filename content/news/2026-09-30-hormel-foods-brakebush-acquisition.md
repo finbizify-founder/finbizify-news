@@ -15,6 +15,30 @@ source_fetched_at: 2026-11-03T19:39:53.203Z
 source_http_status: 200
 source_sha256: 92e0b0737fb4cfb6febda53e1179657947daad1a3fad6ae47979216b0cd26aa8
 wayback_url:
+terms:
+  - slug: capital
+    id: "80353384-b0d5-48cb-bb1a-39245a29acee"
+    role: primary
+  - slug: make-vs-buy
+    id: "78e2cbc0-90d8-4b95-8cfd-27e00badee6d"
+    role: related
+  - slug: vertical-integration
+    id: "90880e27-d8c8-47ad-ab92-78fc2f7c5be7"
+    role: related
+term_reason: "Buying Brakebush adds factories and customers at once, the productive assets the concept says a buyer gets up front."
+figures:
+  - value: "$1.055 billion"
+    unit: "USD"
+    label: "purchase price (approximately)"
+    source_quote: "The purchase price is approximately $1.055 billion"
+  - value: "$1.2 billion"
+    unit: "USD"
+    label: "Brakebush net sales over the last 12 months (approximately)"
+    source_quote: "Brakebush generated approximately $1.2 billion in net sales over the last 12 months"
+  - value: "12"
+    unit: "months"
+    label: "trailing period for Brakebush net sales"
+    source_quote: "Brakebush generated approximately $1.2 billion in net sales over the last 12 months"
 ---
 
 ### Hormel Foods agreed to buy a chicken company

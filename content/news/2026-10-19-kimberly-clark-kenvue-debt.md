@@ -15,6 +15,19 @@ source_fetched_at: 2026-11-03T19:40:01.561Z
 source_http_status: 200
 source_sha256: 387ad50162e75f9a1bb4fa92a492033e1119650c4d28b9798bb0dc5d43e6fca9
 wayback_url:
+terms:
+  - slug: trade-off
+    id: "e52c669d-32ae-41bc-8e3d-251b847d2e25"
+    role: primary
+  - slug: opportunity-cost
+    id: "f1c5113c-c79c-4138-9c20-4f427fef2c35"
+    role: related
+term_reason: "Borrowing to buy Kenvue gets a bigger company now in exchange for a bill that comes due later."
+figures:
+  - value: "$4.9 billion"
+    unit: "USD"
+    label: "aggregate principal amount of senior unsecured notes priced"
+    source_quote: "senior unsecured notes in a combined aggregate principal amount of $4.9 billion"
 ---
 
 ### Kimberly-Clark is borrowing to help pay for buying Kenvue

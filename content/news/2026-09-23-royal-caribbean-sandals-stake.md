@@ -15,6 +15,26 @@ source_fetched_at: 2026-11-03T19:40:26.200Z
 source_http_status: 200
 source_sha256: 593f685a86c8ed41c2e879d682deaae9e3e2494464b6fedc059b0149b19d80c5
 wayback_url:
+terms:
+  - slug: trade-off
+    id: "e52c669d-32ae-41bc-8e3d-251b847d2e25"
+    role: primary
+  - slug: opportunity-cost
+    id: "f1c5113c-c79c-4138-9c20-4f427fef2c35"
+    role: related
+  - slug: core-competency
+    id: "1461f699-9418-4264-8057-586940d7423d"
+    role: related
+term_reason: "Buying a half stake trades full control for speed, the trade-off the concept paragraph names."
+figures:
+  - value: "$3 billion"
+    unit: "USD"
+    label: "price for the stake (approximately)"
+    source_quote: "will acquire a 50% equity interest in Sandals and Beaches Resorts for approximately $3 billion"
+  - value: "half / 50%"
+    unit: "percent"
+    label: "equity stake acquired (headline and hook say half; body says 50%)"
+    source_quote: "will acquire a 50% equity interest in Sandals and Beaches Resorts for approximately $3 billion"
 ---
 
 ### Royal Caribbean is buying half of Sandals Resorts

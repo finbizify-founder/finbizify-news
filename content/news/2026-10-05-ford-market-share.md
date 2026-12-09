@@ -15,6 +15,35 @@ source_fetched_at: 2026-11-03T19:39:39.376Z
 source_http_status: 200
 source_sha256: 299d76f45104b98957e15aefe60eef4fa7b32543a5357fbf268fe1f233f49bcc
 wayback_url:
+terms:
+  - slug: competition-and-market-share
+    id: "fc0b8cc4-013e-46d1-b941-f67dc73c47fc"
+    role: primary
+  - slug: substitutes
+    id: "aa4498eb-d44c-49c0-bdb9-18beae1e4e56"
+    role: related
+term_reason: "Ford's sales fell while it says its slice of retail sales grew, the core market share idea."
+figures:
+  - value: "509,764"
+    unit: "vehicles"
+    label: "third-quarter vehicle sales"
+    source_quote: "Third- quarter sales totaled 509,764 vehicles, down 6.6%"
+  - value: "6.6%"
+    unit: "percent"
+    label: "decline in third-quarter sales"
+    source_quote: "Third- quarter sales totaled 509,764 vehicles, down 6.6%"
+  - value: "0.4 percentage points"
+    unit: "percentage points"
+    label: "estimated retail share gain excluding Escape and Corsair (approximately)"
+    source_quote: "Ford estimates its retail share increased approximately 0.4 percentage points year over year to 12.1%"
+  - value: "12.1%"
+    unit: "percent"
+    label: "estimated retail share excluding Escape and Corsair"
+    source_quote: "Ford estimates its retail share increased approximately 0.4 percentage points year over year to 12.1%"
+  - value: "1%"
+    unit: "percent"
+    label: "industry sales decline (about)"
+    source_quote: "compared with an industry decline of about 1%"
 ---
 
 ### Ford sold fewer vehicles but says its share of the market grew

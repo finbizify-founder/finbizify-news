@@ -15,6 +15,34 @@ source_fetched_at: 2026-11-03T19:37:19.158Z
 source_http_status: 200
 source_sha256: 1473daadd725916244b99624351c827cff5754d21e58b2495cfcf7c1967eb51e
 wayback_url:
+terms:
+  - slug: core-competency
+    id: "1461f699-9418-4264-8057-586940d7423d"
+    role: primary
+  - slug: trade-off
+    id: "e52c669d-32ae-41bc-8e3d-251b847d2e25"
+    role: related
+  - slug: market-segmentation
+    id: "a97ed388-c6e1-4dbf-a291-845920ee9b30"
+    role: related
+term_reason: "Selling Pizza Hut leaves Yum with fewer brands; the item asks what a parent keeps when it narrows to some businesses."
+figures:
+  - value: "$1.5 billion"
+    unit: "USD"
+    label: "approximate price for Pizza Hut outside mainland China"
+    source_quote: "to LongRange Capital (“LongRange”) for approximately $1.5 billion, subject to certain adjustments"
+  - value: "two"
+    unit: "count"
+    label: "number of Pizza Hut sale transactions"
+    source_quote: "completes Yum!’s sale of Pizza Hut through two separate transactions for $2.7 billion in the aggregate"
+  - value: "$2.7 billion"
+    unit: "USD"
+    label: "aggregate proceeds across both transactions"
+    source_quote: "completes Yum!’s sale of Pizza Hut through two separate transactions for $2.7 billion in the aggregate"
+  - value: "44,000"
+    unit: "restaurants"
+    label: "restaurant count (more than)"
+    source_quote: "franchise or operate more than 44,000 restaurants in 151 countries and territories"
 ---
 
 ### Taco Bell's parent company finished selling Pizza Hut

@@ -15,6 +15,27 @@ source_fetched_at: 2026-11-03T19:40:02.500Z
 source_http_status: 200
 source_sha256: b0f1e013baea93be13c30eb09931d2fe7a9603c6317d3112dd9e74de45e397ca
 wayback_url:
+terms:
+  - slug: one-time-vs-ongoing
+    id: "news:one-time-vs-ongoing"
+    role: primary
+  - slug: reinvestment
+    id: "e6767cc4-a652-4760-ba2e-481e217ed4a1"
+    role: related
+term_reason: "A one-time severance charge buys ongoing savings, which eBay says go back into its own plans."
+figures:
+  - value: "9%"
+    unit: "percent"
+    label: "share of global workforce being cut (approximately)"
+    source_quote: "a reduction of the Company’s current global workforce by approximately 9%"
+  - value: "$130 million"
+    unit: "USD"
+    label: "low end of estimated pre-tax charges"
+    source_quote: "GAAP pre-tax charges in the range of $130 million to $150 million"
+  - value: "$150 million"
+    unit: "USD"
+    label: "high end of estimated pre-tax charges"
+    source_quote: "GAAP pre-tax charges in the range of $130 million to $150 million"
 ---
 
 ### eBay is cutting jobs and booking a one-time cost for it

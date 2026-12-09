@@ -15,6 +15,26 @@ source_fetched_at: 2026-11-03T19:39:52.562Z
 source_http_status: 200
 source_sha256: e800313698097908748ccae32c40ce3392d2864c36eb3837ca2fb488c8d4a8ef
 wayback_url:
+terms:
+  - slug: price
+    id: "971424f5-ccbb-41ef-9f17-e0b79b02d585"
+    role: primary
+  - slug: purchasing-patterns
+    id: "918d2ed8-2fce-479e-b720-749a66ec4121"
+    role: related
+  - slug: value
+    id: "1ef60c52-dbd8-434f-95bd-412b584b0c3a"
+    role: related
+term_reason: "Dollars fell less than units, so the average price per pass sold went up as buyers leaned toward unlimited passes."
+figures:
+  - value: "12%"
+    unit: "percent"
+    label: "decline in pass product units sold (approximately)"
+    source_quote: "Pass product units sold through September 18, 2026 for the upcoming North American ski season decreased approximately 12%"
+  - value: "6%"
+    unit: "percent"
+    label: "decline in pass sales dollars (approximately)"
+    source_quote: "inclusive of sales and admissions taxes, decreased approximately 6%"
 ---
 
 ### Vail Resorts' pass count fell faster than its pass sales dollars

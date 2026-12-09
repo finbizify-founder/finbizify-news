@@ -15,6 +15,26 @@ source_fetched_at: 2026-11-03T19:40:26.890Z
 source_http_status: 200
 source_sha256: 0c83d683bfa20ea627c2544cfe79c3e38beedf8449075ba78570e3c17bd5df72
 wayback_url:
+terms:
+  - slug: commodity-vs-differentiated-products
+    id: "ce4be994-e234-4cd5-94fd-2b7a8db8827a"
+    role: primary
+  - slug: price
+    id: "971424f5-ccbb-41ef-9f17-e0b79b02d585"
+    role: related
+  - slug: price-taker-vs-price-maker
+    id: "6d9aad49-2516-4c28-bb37-de99649215b4"
+    role: related
+term_reason: "Gasoline is a commodity whose price swings can move comparable sales regardless of how much people buy."
+figures:
+  - value: "10.7%"
+    unit: "percent"
+    label: "US comparable sales growth, 16-week fourth quarter (first column)"
+    source_quote: "Adjusted* Adjusted* U.S. 10.7% 7.2% 8.2% 6.6%"
+  - value: "7.2%"
+    unit: "percent"
+    label: "US comparable sales growth excluding gasoline prices and foreign exchange (adjusted column)"
+    source_quote: "Adjusted* Adjusted* U.S. 10.7% 7.2% 8.2% 6.6%"
 ---
 
 ### Costco reported its comparable sales with and without gas price swings

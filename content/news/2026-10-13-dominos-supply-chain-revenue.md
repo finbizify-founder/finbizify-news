@@ -15,6 +15,30 @@ source_fetched_at: 2026-11-03T19:41:12.815Z
 source_http_status: 200
 source_sha256: 07a146b269feb33dad239d311307e477f859eb3748399d7bc3b7f4c7b10dbe4a
 wayback_url:
+terms:
+  - slug: vertical-integration
+    id: "90880e27-d8c8-47ad-ab92-78fc2f7c5be7"
+    role: primary
+  - slug: supply-chain
+    id: "048b18f3-b0bf-412c-a589-5ba5428ce38d"
+    role: related
+  - slug: fee-income
+    id: "cfb980a5-71bb-430d-aa1f-b0f44a116f1b"
+    role: related
+term_reason: "Domino's owns the supply step that sells ingredients to its franchised stores, and that step is most of its revenue."
+figures:
+  - value: "$746.2 million"
+    unit: "USD"
+    label: "supply chain revenues; source table in thousands ($746,154 thousand), converted to millions"
+    source_quote: "Supply chain 746,154 696,959"
+  - value: "$1,185.6 million"
+    unit: "USD"
+    label: "total revenues"
+    source_quote: "Total revenues $1,185.6 $1,147.1"
+  - value: "$61.4 million"
+    unit: "USD"
+    label: "US company-owned stores revenues; source table in thousands ($61,432 thousand), converted to millions"
+    source_quote: "U.S. Company-owned stores $ 61,432 $ 82,749"
 ---
 
 ### Domino's makes most of its revenue selling supplies to pizza stores

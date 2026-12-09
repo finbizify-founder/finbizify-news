@@ -15,6 +15,42 @@ source_fetched_at: 2026-11-03T19:37:19.618Z
 source_http_status: 200
 source_sha256: 81393ab3401e70f12d7e74a6f938c2e8f1434a096c731b622edf31149044e7aa
 wayback_url:
+terms:
+  - slug: revenue
+    id: "e491dbdb-204f-42e7-bba5-af69e2619db8"
+    role: primary
+  - slug: capital
+    id: "80353384-b0d5-48cb-bb1a-39245a29acee"
+    role: related
+  - slug: demand
+    id: "4fa06f6d-7652-4574-936b-29d8ecdb9492"
+    role: related
+term_reason: "Total sales grew from both new stores and existing ones, the two sources of revenue the item separates."
+figures:
+  - value: "double digits"
+    unit: "percent"
+    label: "comparable sales growth described as double-digit (hook)"
+    source_quote: "double-digit comparable sales growth for the past five quarters"
+  - value: "five"
+    unit: "quarters"
+    label: "number of straight quarters of double-digit comparable growth (hook)"
+    source_quote: "double-digit comparable sales growth for the past five quarters"
+  - value: "$1.26 billion"
+    unit: "USD"
+    label: "second-quarter net sales"
+    source_quote: "Net sales increased by 22.9% to $1.26 billion"
+  - value: "22.9%"
+    unit: "percent"
+    label: "net sales growth"
+    source_quote: "Net sales increased by 22.9% to $1.26 billion"
+  - value: "14.1%"
+    unit: "percent"
+    label: "comparable sales growth"
+    source_quote: "comparable sales increased by 14.1%"
+  - value: "2,022"
+    unit: "stores"
+    label: "store count at quarter end"
+    source_quote: "ended the quarter with 2,022 stores in 46 states"
 ---
 
 ### Five Below grew from new stores and from the ones it already had

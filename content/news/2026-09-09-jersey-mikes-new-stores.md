@@ -15,6 +15,30 @@ source_fetched_at: 2026-11-03T19:38:17.126Z
 source_http_status: 200
 source_sha256: 6c71f895dff5c78f2d5d4df76b8ac6f1a55c3c5aaa9bc4982c4dd7540731f714
 wayback_url:
+terms:
+  - slug: purchasing-patterns
+    id: "918d2ed8-2fce-479e-b720-749a66ec4121"
+    role: primary
+  - slug: capital
+    id: "80353384-b0d5-48cb-bb1a-39245a29acee"
+    role: related
+  - slug: revenue
+    id: "e491dbdb-204f-42e7-bba5-af69e2619db8"
+    role: related
+term_reason: "Existing-shop growth came mostly from more transactions, alongside a wave of new shops."
+figures:
+  - value: "83"
+    unit: "stores"
+    label: "new stores opened in the quarter"
+    source_quote: "Opened 83 new stores, driving net unit growth of 8.1% year over year"
+  - value: "10%"
+    unit: "percent"
+    label: "systemwide sales growth"
+    source_quote: "Systemwide sales increased 10% year over year to $1.210 billion"
+  - value: "2.3%"
+    unit: "percent"
+    label: "same-store sales growth"
+    source_quote: "Same-store sales increased 2.3%, primarily driven by transaction growth"
 ---
 
 ### Jersey Mike's sales grew from new shops and more visits to existing ones

@@ -15,6 +15,34 @@ source_fetched_at: 2026-11-03T19:40:02.217Z
 source_http_status: 200
 source_sha256: e73841927fd4d626c9915ba46ce932e374c91b788e21a0d90809c81ed018eee0
 wayback_url:
+terms:
+  - slug: stockout-and-overstock
+    id: "ae288f61-d417-47a9-8fd1-f42cd746c4f2"
+    role: primary
+  - slug: inventory
+    id: "7d270630-c41f-43b6-a8fa-7cf3ca288815"
+    role: related
+  - slug: lead-time
+    id: "fb7cfa34-a0d8-4657-b8cf-07632afc971c"
+    role: related
+term_reason: "Days of supply fell as deliveries outran production, moving inventory toward the too-little side."
+figures:
+  - value: "464,391"
+    unit: "vehicles"
+    label: "total production, third quarter"
+    source_quote: "Total production(1) 447,450 434,358 408,386 451,758 464,391"
+  - value: "486,532"
+    unit: "vehicles"
+    label: "total deliveries, third quarter"
+    source_quote: "Total deliveries(1) 497,099 418,227 358,023 480,126 486,532"
+  - value: "11"
+    unit: "days of supply"
+    label: "global vehicle inventory, third quarter (last column)"
+    source_quote: "Global vehicle inventory (days of supply)(5) 10 15 27 15 11"
+  - value: "15"
+    unit: "days of supply"
+    label: "global vehicle inventory, prior quarter (fourth column)"
+    source_quote: "Global vehicle inventory (days of supply)(5) 10 15 27 15 11"
 ---
 
 ### Tesla delivered more cars than it built last quarter

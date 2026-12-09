@@ -63,6 +63,7 @@ jobs:
         env:
           # Step-scoped so no other step or third-party action can see the key.
           ANTHROPIC_API_KEY: ${{ secrets.NEWS_GENERATOR }}
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
           RUN_DATE: ${{ steps.vars.outputs.date }}
           RUN_WEEKDAY: ${{ steps.vars.outputs.weekday }}
           RUN_MODE: ${{ inputs.mode || 'auto' }}

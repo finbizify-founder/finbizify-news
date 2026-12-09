@@ -15,6 +15,27 @@ source_fetched_at: 2026-11-03T19:40:25.576Z
 source_http_status: 200
 source_sha256: 6895c4e252527c7d0ac1ac39fa91c9a5bde12771719bddba63133a7716597ba0
 wayback_url:
+terms:
+  - slug: commodity-vs-differentiated-products
+    id: "ce4be994-e234-4cd5-94fd-2b7a8db8827a"
+    role: primary
+  - slug: profit
+    id: "67a319c2-3ca6-4000-aeb6-30909d3968fa"
+    role: related
+term_reason: "The case turns on words many plant-based brands use, which raises how products set themselves apart."
+figures:
+  - value: "$37,500"
+    unit: "USD"
+    label: "actual damages after the judge's reduction"
+    source_quote: "The Court reduced the jury award of actual damages from $23.5 million to $37,500"
+  - value: "$23.5 million"
+    unit: "USD"
+    label: "original jury award of actual damages"
+    source_quote: "The Court reduced the jury award of actual damages from $23.5 million to $37,500"
+  - value: "$15.4 million"
+    unit: "USD"
+    label: "disgorgement of profits the court kept"
+    source_quote: "accepted the jury’s finding of $15.4 million in disgorgement of the Company’s profits"
 ---
 
 ### A judge cut one part of Beyond Meat's trademark verdict and kept the other

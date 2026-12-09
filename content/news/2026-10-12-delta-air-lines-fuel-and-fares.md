@@ -15,6 +15,30 @@ source_fetched_at: 2026-11-03T19:41:12.471Z
 source_http_status: 200
 source_sha256: b1126982750faa2d7d80117d1e43a97eb4993ef2c38c0b9074b628b3f6befaf3
 wayback_url:
+terms:
+  - slug: capacity
+    id: "31e29b30-5fa5-43ee-b72d-5f8b926208a9"
+    role: primary
+  - slug: price-taker-vs-price-maker
+    id: "6d9aad49-2516-4c28-bb37-de99649215b4"
+    role: related
+  - slug: supply-shifters
+    id: "b7e1138f-1684-435d-b0b9-ef7196b86ba6"
+    role: related
+term_reason: "Revenue grew on flat capacity, so higher fares per mile did the work rather than more seats flown."
+figures:
+  - value: "60%"
+    unit: "percent"
+    label: "increase in adjusted fuel price per gallon (hook and body); source writes 60 percent"
+    source_quote: "Adjusted fuel price of $3.61 per gallon increased 60 percent year-over-year"
+  - value: "14%"
+    unit: "percent"
+    label: "passenger mile yield growth"
+    source_quote: "Passenger mile yield (cents) 22.80 19.97 14 %"
+  - value: "16%"
+    unit: "percent"
+    label: "September quarter revenue growth per chief commercial officer (approximately); source writes 16 percent"
+    source_quote: "September quarter revenue grew approximately 16 percent over prior year, on flat capacity"
 ---
 
 ### Delta charged more per mile as its fuel bill climbed

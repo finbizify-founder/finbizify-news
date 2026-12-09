@@ -15,6 +15,38 @@ source_fetched_at: 2026-11-03T19:40:24.964Z
 source_http_status: 200
 source_sha256: 26e784a0f76b487b918bc51d76f1dd17298181609d4beee949e0a6c9a7de0291
 wayback_url:
+terms:
+  - slug: capacity
+    id: "31e29b30-5fa5-43ee-b72d-5f8b926208a9"
+    role: primary
+  - slug: demand
+    id: "4fa06f6d-7652-4574-936b-29d8ecdb9492"
+    role: related
+  - slug: impulse-buying
+    id: "8c0e75da-beb4-4a17-a6dd-d0ec163ca152"
+    role: related
+term_reason: "Revenue rose mainly because more seats were filled, the unsold-seats-can't-be-stored idea behind capacity."
+figures:
+  - value: "35.9%"
+    unit: "percent"
+    label: "attendance growth"
+    source_quote: "Attendance (in thousands) 58,203 42,840 15,363 35.9 %"
+  - value: "42.2%"
+    unit: "percent"
+    label: "revenue growth"
+    source_quote: "Company consolidated total revenue $ 1,334.8 $ 937.2 $ 397.6 42.2 %"
+  - value: "$1,334.8 million"
+    unit: "USD"
+    label: "company consolidated total revenue, two months ended August 31"
+    source_quote: "Company consolidated total revenue $ 1,334.8 $ 937.2"
+  - value: "$22.93"
+    unit: "USD"
+    label: "total revenue per patron"
+    source_quote: "Total revenue per patron $ 22.93 $ 21.88 $ 1.05 4.8 %"
+  - value: "4.8%"
+    unit: "percent"
+    label: "growth in total revenue per patron"
+    source_quote: "Total revenue per patron $ 22.93 $ 21.88 $ 1.05 4.8 %"
 ---
 
 ### AMC's revenue grew mostly because more people showed up

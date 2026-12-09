@@ -15,6 +15,26 @@ source_fetched_at: 2026-11-03T19:38:16.658Z
 source_http_status: 200
 source_sha256: 1116290f416cf12d07a55ae726da7484fae969cd787c73d5c348e0e8e2a57de2
 wayback_url:
+terms:
+  - slug: vertical-integration
+    id: "90880e27-d8c8-47ad-ab92-78fc2f7c5be7"
+    role: primary
+  - slug: make-vs-buy
+    id: "78e2cbc0-90d8-4b95-8cfd-27e00badee6d"
+    role: related
+  - slug: supplier-power
+    id: "4c17c06b-8e0e-443c-ab46-b86eb9e75e69"
+    role: related
+term_reason: "Chime is buying the partner bank it relied on, owning a step it used to buy from someone else."
+figures:
+  - value: "$590 million"
+    unit: "USD"
+    label: "cash purchase price for Stride Bank"
+    source_quote: "to acquire Stride Bank, N.A. (“Stride”) for $590 million in cash"
+  - value: "seven years"
+    unit: "years"
+    label: "length of the bank partnership (more than)"
+    source_quote: "has been Chime’s bank partner for more than seven years"
 ---
 
 ### Chime agreed to buy the bank behind its members' accounts

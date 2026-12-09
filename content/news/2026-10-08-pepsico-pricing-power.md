@@ -15,6 +15,30 @@ source_fetched_at: 2026-11-03T19:39:40.685Z
 source_http_status: 200
 source_sha256: 7fa0132165bab2960aabfc8f2ab89f62ea1d01b3a9525f49531bc711f4d5871a
 wayback_url:
+terms:
+  - slug: demand
+    id: "4fa06f6d-7652-4574-936b-29d8ecdb9492"
+    role: primary
+  - slug: price
+    id: "971424f5-ccbb-41ef-9f17-e0b79b02d585"
+    role: related
+  - slug: price-war
+    id: "466dc5c8-58f7-4ffa-b52d-682e0645a97a"
+    role: related
+term_reason: "Lower effective prices came with more snacks sold, the price-and-quantity link behind demand."
+figures:
+  - value: "$6,504 million"
+    unit: "USD"
+    label: "PepsiCo Foods North America reported net revenue, third quarter"
+    source_quote: "Reported Net Revenue, GAAP measure $ 6,504 $ 7,706"
+  - value: "$25,274 million"
+    unit: "USD"
+    label: "total company net revenue, third quarter"
+    source_quote: "Net revenue $25,274 $23,937 5.6%"
+  - value: "5.6%"
+    unit: "percent"
+    label: "total net revenue growth"
+    source_quote: "Net revenue $25,274 $23,937 5.6%"
 ---
 
 ### PepsiCo's North American snack business sold more at lower prices

@@ -15,6 +15,30 @@ source_fetched_at: 2026-11-03T19:41:30.384Z
 source_http_status: 200
 source_sha256: 404ef1b167dddb466ac2eb4d3b08e619ed4958fc2e74496e07bd5fcaf16c8da3
 wayback_url:
+terms:
+  - slug: economies-of-scale
+    id: "936667a3-d44c-4891-8484-4b95c9e281cd"
+    role: primary
+  - slug: service-supply-chain
+    id: "38fab827-f325-407c-b8c8-90068ce9b833"
+    role: related
+  - slug: functional-department
+    id: "cdebd176-cf9d-41f6-917b-431c6aee68f1"
+    role: related
+term_reason: "Software costs mostly stay flat as users grow, so cutting staff changes the cost spread across every user."
+figures:
+  - value: "$33 million"
+    unit: "USD"
+    label: "high end of estimated cash cost of the cuts (hook and body)"
+    source_quote: "total cash expenditures of approximately $27 million to $33 million"
+  - value: "9%"
+    unit: "percent"
+    label: "global workforce reduction (approximately)"
+    source_quote: "Dropbox announced a reduction of its global workforce by approximately 9%"
+  - value: "$27 million"
+    unit: "USD"
+    label: "low end of estimated cash cost of the cuts"
+    source_quote: "total cash expenditures of approximately $27 million to $33 million"
 ---
 
 ### Dropbox is laying off part of its global workforce

@@ -15,6 +15,30 @@ source_fetched_at: 2026-11-03T19:40:26.556Z
 source_http_status: 200
 source_sha256: 4b9da6269211f864bc9bae146423727c1cd169203cd507b489b9c59a7817ddd8
 wayback_url:
+terms:
+  - slug: economies-of-scale
+    id: "936667a3-d44c-4891-8484-4b95c9e281cd"
+    role: primary
+  - slug: cost
+    id: "cf471bfd-e192-4845-b105-c4c8425bc9f7"
+    role: related
+  - slug: trade-off
+    id: "e52c669d-32ae-41bc-8e3d-251b847d2e25"
+    role: related
+term_reason: "Each store carries costs that don't shrink with sales, so fewer, busier stores spread them further."
+figures:
+  - value: "$300 million"
+    unit: "USD"
+    label: "expected restructuring charges (approximately)"
+    source_quote: "Of the approximately $300 million of restructuring charges to be incurred"
+  - value: "250"
+    unit: "coffeehouses"
+    label: "planned North American closures (approximately)"
+    source_quote: "This is based on approximately 250 closures in North America"
+  - value: "18,000"
+    unit: "coffeehouses"
+    label: "North America coffeehouse count (more than)"
+    source_quote: "approximately 1% of its more than 18,000 North America coffeehouses"
 ---
 
 ### Starbucks is closing some of its North American coffeehouses

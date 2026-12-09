@@ -15,6 +15,26 @@ source_fetched_at: 2026-11-03T19:40:01.906Z
 source_http_status: 200
 source_sha256: 7d489e4b530a8419d432a1054a281ae4336d5ac71e38bd8b274374763350e9ca
 wayback_url:
+terms:
+  - slug: switching-costs
+    id: "c8d2a038-b328-486f-ab24-16c831a8eac5"
+    role: primary
+  - slug: customer-loyalty-retention
+    id: "13171d18-e3a2-4762-a062-8047b495c524"
+    role: related
+  - slug: price
+    id: "971424f5-ccbb-41ef-9f17-e0b79b02d585"
+    role: related
+term_reason: "Fewer US members canceled after price changes, a sign of how much members would give up by leaving."
+figures:
+  - value: "$12.9 billion"
+    unit: "USD"
+    label: "third-quarter revenue; source writes $12.9B"
+    source_quote: "Q3 revenue grew 12% year over year (11% on a F/X neutral basis 1 ) to $12.9B"
+  - value: "12%"
+    unit: "percent"
+    label: "revenue growth year over year"
+    source_quote: "Q3 revenue grew 12% year over year"
 ---
 
 ### Netflix raised prices, and fewer US members left

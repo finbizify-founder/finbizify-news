@@ -15,6 +15,31 @@ source_fetched_at: 2026-11-03T19:40:11.959Z
 source_http_status: 200
 source_sha256: 56eec61987cf2016595fc588a8b6192e9ee0b1dc914be3101cdaf5879cc16eeb
 wayback_url:
+terms:
+  - slug: profit-margin
+    id: "b8515527-9973-4831-8253-b0f3314bca31"
+    role: primary
+  - slug: cost
+    id: "cf471bfd-e192-4845-b105-c4c8425bc9f7"
+    role: related
+term_reason: "Food and games keep different shares of each sale, so the mix shift changes what the company keeps."
+figures:
+  - value: "$332.6 million"
+    unit: "USD"
+    label: "entertainment revenues, second quarter"
+    source_quote: "Entertainment revenues $ 332.6 61.1 % $ 364.5"
+  - value: "$211.5 million"
+    unit: "USD"
+    label: "food and beverage revenues, second quarter"
+    source_quote: "Food and beverage revenues 211.5 38.9 % 192.9"
+  - value: "9.2%"
+    unit: "percent"
+    label: "cost of entertainment as a share of entertainment revenue"
+    source_quote: "Cost of entertainment 30.7 9.2 %"
+  - value: "24.8%"
+    unit: "percent"
+    label: "cost of food and beverage as a share of food and beverage revenue"
+    source_quote: "Cost of food and beverage 52.5 24.8 %"
 ---
 
 ### Dave & Buster's sold more food and less game play

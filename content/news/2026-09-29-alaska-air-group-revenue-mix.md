@@ -15,6 +15,34 @@ source_fetched_at: 2026-11-03T19:39:52.830Z
 source_http_status: 200
 source_sha256: 2103e3986e39a3a62e89946574d3704c96e984ba298df9d7a4c9be5f4ea5865c
 wayback_url:
+terms:
+  - slug: market-segmentation
+    id: "a97ed388-c6e1-4dbf-a291-845920ee9b30"
+    role: primary
+  - slug: customer-loyalty-retention
+    id: "13171d18-e3a2-4762-a062-8047b495c524"
+    role: related
+  - slug: card-rewards
+    id: "6d4e5675-7475-414c-ad1a-e0da64b13c7b"
+    role: related
+term_reason: "Premium seats, the loyalty program and cargo serve different buyer groups than the main cabin."
+figures:
+  - value: "53%"
+    unit: "percent"
+    label: "share of revenue from outside the main cabin"
+    source_quote: "with a goal to grow that mix from 53% today to 60% over time"
+  - value: "five points"
+    unit: "percentage points"
+    label: "increase in revenue share outside the main cabin"
+    source_quote: "Increased revenue outside the main cabin by five points in two years"
+  - value: "two years"
+    unit: "years"
+    label: "period over which the share rose five points"
+    source_quote: "Increased revenue outside the main cabin by five points in two years"
+  - value: "60%"
+    unit: "percent"
+    label: "goal for share of revenue outside the main cabin, over time"
+    source_quote: "with a goal to grow that mix from 53% today to 60% over time"
 ---
 
 ### Alaska Air Group is earning more of its money outside the main cabin

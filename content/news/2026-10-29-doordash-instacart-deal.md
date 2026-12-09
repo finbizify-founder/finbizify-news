@@ -15,6 +15,22 @@ source_fetched_at: 2026-11-03T19:40:07.832Z
 source_http_status: 200
 source_sha256: 6face682971fcfab5184d998163f9fdedc28e4df01239f076c986eb9a5d86945
 wayback_url:
+terms:
+  - slug: make-vs-buy
+    id: "78e2cbc0-90d8-4b95-8cfd-27e00badee6d"
+    role: primary
+  - slug: core-competency
+    id: "1461f699-9418-4264-8057-586940d7423d"
+    role: related
+  - slug: competitive-advantage
+    id: "2c78f734-52a2-479c-b3a9-7d2d720e61ec"
+    role: related
+term_reason: "DoorDash chose to buy Instacart's grocery know-how rather than build it, per the release the item cites."
+figures:
+  - value: "$17 billion"
+    unit: "USD"
+    label: "equity value of the deal (approximately; hook and body)"
+    source_quote: "or an equity value of approximately $17 billion"
 ---
 
 ### DoorDash agreed to buy Instacart

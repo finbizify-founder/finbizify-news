@@ -15,6 +15,34 @@ source_fetched_at: 2026-11-03T19:37:20.191Z
 source_http_status: 200
 source_sha256: a73487cf7a6220982a61de00b314514644f43228fe58cb1debadea06bb4846f1
 wayback_url:
+terms:
+  - slug: cost
+    id: "cf471bfd-e192-4845-b105-c4c8425bc9f7"
+    role: primary
+  - slug: profit-margin
+    id: "b8515527-9973-4831-8253-b0f3314bca31"
+    role: related
+  - slug: supply-shifters
+    id: "b7e1138f-1684-435d-b0b9-ef7196b86ba6"
+    role: related
+term_reason: "Tariff refunds lowered cost of goods sold, which is what lifted the margin while sales fell."
+figures:
+  - value: "4%"
+    unit: "percent"
+    label: "net revenue decline"
+    source_quote: "Net revenue decreased 4% to $2.4 billion"
+  - value: "$2.4 billion"
+    unit: "USD"
+    label: "second-quarter net revenue"
+    source_quote: "Net revenue decreased 4% to $2.4 billion"
+  - value: "60.5%"
+    unit: "percent"
+    label: "gross margin"
+    source_quote: "gross margin increased 200 basis points to 60.5%"
+  - value: "$134.5 million"
+    unit: "USD"
+    label: "tariff refunds"
+    source_quote: "This includes $134.5 million of tariff refunds (1) which increased gross margin by 560 basis points"
 ---
 
 ### Lululemon's gross margin rose while its sales fell

@@ -15,6 +15,27 @@ source_fetched_at: 2026-11-03T19:40:12.527Z
 source_http_status: 200
 source_sha256: 9bdb2af25eb809f2a3cc2c8fb50174c03fdcb0396fd5e22c3a5496ab2f1c257d
 wayback_url:
+terms:
+  - slug: economies-of-scale
+    id: "936667a3-d44c-4891-8484-4b95c9e281cd"
+    role: primary
+  - slug: trade-off
+    id: "e52c669d-32ae-41bc-8e3d-251b847d2e25"
+    role: related
+term_reason: "Closing stores shrinks the base that fixed costs are spread over, the flip side of economies of scale."
+figures:
+  - value: "120"
+    unit: "stores"
+    label: "total planned store closures this fiscal year (approximately)"
+    source_quote: "bringing total planned stores closures to approximately 120 stores in fiscal 2026"
+  - value: "70"
+    unit: "stores"
+    label: "additional stores added to the closing list (approximately)"
+    source_quote: "plan to close approximately 70 additional underperforming stores"
+  - value: "one more year"
+    unit: "years"
+    label: "past practice of renewing marginal stores; source says 'an additional year'"
+    source_quote: "marginal stores were renewed for an additional year to give the store more time"
 ---
 
 ### Cato is closing more stores as their leases run out
