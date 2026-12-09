@@ -1,0 +1,141 @@
+SOURCE URL: https://www.sec.gov/Archives/edgar/data/1345016/000134501626000077/yelp-20261118.htm
+FETCHED AT: 2026-12-09T06:04:47.324Z
+HTTP STATUS: 200
+
+--- extracted text below; evidence only, never rendered or republished ---
+yelp-20261118 0001345016 false 0001345016 2026-11-18 2026-11-18 
+ 
+ 
+ 
+
+ d  
+   
+ UNITED STATES 
+ SECURITIES AND EXCHANGE COMMISSION 
+ WASHINGTON, D.C. 20549 
+ 
+ 
+ FORM 8-K 
+ 
+ 
+ CURRENT REPORT 
+ Pursuant to Section 13 or 15(d) 
+ of the Securities Exchange Act of 1934 
+ 
+ 
+ Date of Report (Date of earliest event reported): November 18, 2026 
+ 
+ 
+ YELP INC. 
+ (Exact name of registrant as specified in its charter) 
+ 
+ Delaware 001-35444 20-1854266 
+ (State of incorporation) (Commission File No.) (IRS Employer Identification No.) 
+
+ 350 Mission Street , 10th Floor 
+ San Francisco , California 94105 
+ (Address of principal executive offices) (Zip Code) 
+ 
+ 
+ Registrant’s telephone number, including area code: ( 415 ) 908-3801 
+ 
+ 
+ Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: 
+ 
+ 
+ ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) 
+ 
+ 
+ ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) 
+ 
+ 
+ ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) 
+ 
+ 
+ ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) 
+ 
+ 
+ Securities registered pursuant to Section 12(b) of the Act: 
+ Title of Each Class Trading Symbol(s) Name of Each Exchange on Which Registered 
+ Common Stock, par value $0.000001 per share YELP New York Stock Exchange LLC 
+
+ Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). 
+ 
+ 
+ Emerging growth company ☐ 
+ 
+ 
+ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ 
+ 
+ 
+
+ 
+ 
+ 
+
+ Item 8.01. Other Events. 
+ 
+ 
+ On November 18, 2026, Yelp Inc. (the “Company,” “Yelp,” “we” and “our”) notified employees of a workforce reduction that is expected to impact nearly 5% of our full-time employees. Consistent with our disciplined approach to expense management, we are taking these actions in support of our long-term strategic objectives and expect to reinvest the substantial majority of the resulting cash savings back into the business. We intend to focus resources on the high-return opportunities that we believe will transform Yelp and drive shareholder value, including the AI-powered offerings in our other revenue line. 
+ 
+ 
+ We estimate charges related to the workforce reduction of approximately $14 million to $16 million, substantially all of which we expect to incur in the fourth quarter of 2026 and first quarter of 2027. The charges include cash expenditures for the payment of severance and related benefits costs. We expect these charges will impact net income, but will not affect adjusted EBITDA. 1 We continue to expect net revenue will be in the range of $1.455 billion to $1.460 billion and adjusted EBITDA 1 will be in the range of $320 million to $325 million for the full year 2026. 
+ 
+ 
+ The charges that we expect to incur in connection with the workforce reduction are estimates and subject to a number of assumptions, and actual results may differ materially. In addition, we may incur other charges not currently contemplated due to unanticipated events that may occur, including in connection with the implementation of the workforce reduction. We intend to exclude the charges associated with such reduction from our non-GAAP financial measures, including adjusted EBITDA. 
+ 
+ 
+ Cautionary Statement Regarding Forward-Looking Statements 
+ 
+ 
+ This Current Report on Form 8-K contains forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Securities Exchange Act of 1934, as amended. Specific forward-looking statements include, without limitation, statements regarding the workforce reduction; the estimated total charges and the timing thereof in connection with the workforce reduction; our expected financial results for 2026; our plans for reinvesting cash savings from the workforce reduction and allocating resources; and our expectations with respect to the return on investment and the performance of our other revenue line. Forward-looking statements involve risks, uncertainties, assumptions and other factors that are difficult to predict and that could cause actual results to vary materially from those predicted or implied by such forward-looking statements. 
+ 
+ 
+ Factors that could cause or contribute to such differences include, among others, (i) the risk that the workforce reduction may not achieve the intended benefits; our ability to attract and retain qualified employees and maintain our corporate culture; our ability to execute on our strategic initiatives, including our AI transformation, and the effectiveness thereof; adverse macroeconomic conditions—particularly those affecting local economies—and their impact on consumer behavior and advertiser spending; and (ii) those factors that could affect our business, operating results and stock price included under the captions “Risk Factors” and “Management’s Discussion and Analysis of Financial Condition and Results of Operations” in our Annual Report on Form 10-K for the year ended December 31, 2025. Undue reliance should not be placed on the forward-looking statements in this report, which are based on information available to the Company as of the date hereof. 
+ 
+ 
+ Non-GAAP Financial Measures 
+ 
+ 
+ This Form 8-K includes information relating to Adjusted EBITDA, which the Securities and Exchange Commission has defined as a “non-GAAP financial measure.” 
+ 
+ 1 The Company has not reconciled its adjusted EBITDA outlook to net income (loss) under generally accepted accounting principles in the U.S. (“GAAP”) because it does not provide an outlook for GAAP net income (loss) due to the uncertainty and potential variability of other income (expense), net and provision for (benefit from) income taxes, which are reconciling items between adjusted EBITDA and GAAP net income (loss). Because the Company cannot reasonably predict such items, a reconciliation of the non-GAAP financial measure outlook to the corresponding GAAP measure is not available without unreasonable effort. The Company cautions, however, that such items could have a significant impact on the calculation of GAAP net income (loss). 
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+ We define Adjusted EBITDA as net income (loss), adjusted to exclude: provision for (benefit from) income taxes; other income (expense), net; depreciation and amortization; stock-based compensation expense; and, in certain periods, certain other operating income and expense items, such as expenses for which we expect to be indemnified, acquisition and integration costs, restructuring costs and other items that we deem not to be indicative of our ongoing operating performance. 
+ 
+ 
+ Adjusted EBITDA, which is not prepared under any comprehensive set of accounting rules or principles, has limitations as an analytical tool and you should not consider it in isolation or as a substitute for analysis of the Company’s financial results as reported in accordance with GAAP. In particular, Adjusted EBITDA should not be viewed as a substitute for, or superior to, net income (loss) prepared in accordance with GAAP as a measure of profitability or liquidity. Some of these limitations are: 
+ 
+ 
+ ● although depreciation and amortization are non-cash charges, the assets being depreciated and amortized may have to be replaced in the future, and Adjusted EBITDA does not reflect all cash capital expenditure requirements for such replacements or for new capital expenditure requirements; 
+ ● Adjusted EBITDA does not reflect changes in, or cash requirements for, the Company’s working capital needs; 
+ ● Adjusted EBITDA does not reflect the impact of the recording or release of valuation allowances or tax payments that may represent a reduction in cash available to Yelp; 
+ ● Adjusted EBITDA does not consider the potentially dilutive impact of equity-based compensation; 
+ ● Adjusted EBITDA does not take into account certain income and expense items, such as indemnifiable expenses, acquisition and integration costs, restructuring costs or other costs that management determines are not indicative of ongoing operating performance; and 
+ ● other companies, including those in the Company’s industry, may calculate Adjusted EBITDA differently, which reduces its usefulness as a comparative measure. 
+ 
+ 
+ Because of these limitations, you should consider Adjusted EBITDA alongside other financial performance measures, including net income (loss) and the Company’s other GAAP results. 
+ 
+ 
+
+ 
+ 
+ 
+
+ SIGNATURES 
+ 
+ 
+ Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized. 
+ 
+ Date: November 18, 2026 YELP INC. 
+ By: /s/ David Schwarzbach 
+ David Schwarzbach 
+ Chief Financial Officer
