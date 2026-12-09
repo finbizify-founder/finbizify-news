@@ -3,7 +3,12 @@
 // Framer "News items" collection. Read-only on the repo: it never edits an item file.
 //
 // Usage:
-//   node scripts/export-news-csv.mjs <out.csv> [--proposals <proposals.json>]
+//   node scripts/export-news-csv.mjs <out.csv> [--from YYYY-MM-DD] [--proposals <proposals.json>]
+//
+// --from YYYY-MM-DD: only items dated on or after this date.
+//
+// Multi-paragraph fields are joined with " ¶ " so every row is one line (spreadsheet viewers
+// truncate rows with embedded line breaks).
 //
 // --proposals: optional JSON array of {file, terms, figures} for items that don't yet carry
 // `terms`/`figures` in frontmatter. Those rows are marked tags_status=proposed.
@@ -17,11 +22,13 @@ import path from "node:path";
 const args = process.argv.slice(2);
 const out = args[0];
 if (!out) {
-  console.error("usage: export-news-csv.mjs <out.csv> [--proposals file.json]");
+  console.error("usage: export-news-csv.mjs <out.csv> [--from YYYY-MM-DD] [--proposals file.json]");
   process.exit(1);
 }
 const pIdx = args.indexOf("--proposals");
 const proposals = pIdx > -1 ? JSON.parse(fs.readFileSync(args[pIdx + 1], "utf8")) : [];
+const fIdx = args.indexOf("--from");
+const fromDate = fIdx > -1 ? args[fIdx + 1] : "";
 const propByFile = new Map(proposals.map((p) => [path.basename(p.file), p]));
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
@@ -89,7 +96,7 @@ function parseBody(body) {
   const [whatRaw, rest = ""] = afterHead.split(/\*\*Concept:\*\*/);
   const conceptName = (rest.match(/^\s*([^\n]*)/) || [])[1]?.trim() ?? "";
   const [conceptRaw, whyRaw = ""] = rest.slice(rest.indexOf("\n")).split(/\*\*Why it matters:\*\*/);
-  const clean = (s) => s.trim().split(/\n\s*\n/).map((p) => p.replace(/\s+/g, " ").trim()).filter(Boolean).join("\n\n");
+  const clean = (s) => s.trim().split(/\n\s*\n/).map((p) => p.replace(/\s+/g, " ").trim()).filter(Boolean).join(" ¶ ");
   return { headline, what: clean(whatRaw), conceptName, conceptPara: clean(conceptRaw), why: clean(whyRaw) };
 }
 
@@ -108,7 +115,7 @@ const csvCell = (v) => {
 };
 
 // ---------- build rows ----------
-const files = fs.readdirSync(NEWS).filter((f) => /^\d{4}-\d{2}-\d{2}-.*\.md$/.test(f)).sort();
+const files = fs.readdirSync(NEWS).filter((f) => /^\d{4}-\d{2}-\d{2}-.*\.md$/.test(f) && f.slice(0, 10) >= fromDate).sort();
 const slugCount = new Map();
 const rows = [];
 for (const f of files) {

@@ -61,7 +61,8 @@ a company another week would also want, it's fine, the cross-check will catch du
 ### Sourcing (non-negotiable)
 
 - ONE source per item. Tier A: SEC EDGAR (use the 8-K exhibit 99.1 URL, not the index page; send a
-  User-Agent like "FinBizify news desk joe@finbizify.com" or EDGAR rejects you; if a filing index
+  User-Agent from the `SEC_USER_AGENT` environment variable, e.g. `curl -A "$SEC_USER_AGENT"`, or
+  EDGAR rejects you; never type a contact address yourself; if a filing index
   JSON is incomplete, read the `-index.htm` page for real exhibit filenames, which often do not match
   the primary document's name). Tier B: the company's own newsroom or IR page, for events with no
   filing. A news outlet is NEVER the source.
@@ -147,6 +148,11 @@ something a student may have studied.
 
 - The first term is `primary`: the one the item most directly illustrates. Any others are `related`.
 - Copy `term_slug` and `term_id` exactly from the CSV. Never invent a term or an id.
+- Rows with `topic_status` `news-only` (ids like `news:share-buyback`) are concepts that recur in
+  the news but aren't in a lesson yet. They're allowed, as primary or related. If a story needs a
+  concept that's on neither list, use the closest fit and name the missing concept in your final
+  message under "Missing terms". That's how new terms get added.
+- Add `term_reason`: one plain sentence on why the primary term fits this item.
 - The `pairs_with_lenses` column is a hint, not a rule. Pick the term that fits the story.
 - Within your week, no primary term twice. Across the backfill, spread out: prefer terms that are
   less obvious over defaulting to revenue, profit or price.
@@ -197,6 +203,7 @@ terms:
   - slug: <optional>
     id: <optional>
     role: related
+term_reason: "<one sentence>"
 figures:
   - value: "<number as written>"
     unit: <unit>
@@ -233,4 +240,4 @@ concept slug exists.
 
 Write the item files and their `sources/` archives directly into the working tree. Then reply with
 one line per date: `YYYY-MM-DD | company | concept | primary term | headline`, or `YYYY-MM-DD | EMPTY | reason`.
-Then a "Screened out" list, max 10 lines.
+Then a "Screened out" list, max 10 lines, and a "Missing terms" list if any.

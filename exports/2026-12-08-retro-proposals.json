@@ -1,2125 +1,2106 @@
 [
-  {
-    "file": "content/news/2026-08-11-cava-cost-leverage.md",
-    "date": "2026-08-11",
-    "company": "Cava Group",
-    "concept": "fixed-vs-variable-cost",
-    "terms": [
-      {
-        "slug": "economies-of-scale",
-        "id": "936667a3-d44c-4891-8484-4b95c9e281cd",
-        "role": "primary"
-      },
-      {
-        "slug": "fixed-vs-variable-expenses",
-        "id": "d0781e03-9ba6-4796-8cab-df3980f4e61a",
-        "role": "related"
-      },
-      {
-        "slug": "profit-margin",
-        "id": "b8515527-9973-4831-8253-b0f3314bca31",
-        "role": "related"
-      }
-    ],
-    "term_reason": "General and administrative costs fell as a share of revenue as sales grew, the spreading-costs-over-more-sales idea behind economies of scale.",
-    "figures": [
-      {
-        "value": "$368.4 million",
-        "unit": "USD",
-        "label": "second-quarter revenue; source table is in thousands ($368,436 thousand), converted to millions",
-        "source_quote": "Revenue $ 368,436 $ 280,615",
-        "found": true
-      },
-      {
-        "value": "$280.6 million",
-        "unit": "USD",
-        "label": "prior-year second-quarter revenue; source table is in thousands ($280,615 thousand), converted to millions",
-        "source_quote": "Revenue $ 368,436 $ 280,615",
-        "found": true
-      },
-      {
-        "value": "$39.8 million",
-        "unit": "USD",
-        "label": "general and administrative expenses, second quarter",
-        "source_quote": "General and administrative expenses were $39.8 million, or 10.8% of revenue",
-        "found": true
-      },
-      {
-        "value": "$32.1 million",
-        "unit": "USD",
-        "label": "general and administrative expenses, prior-year quarter",
-        "source_quote": "as compared to $32.1 million, or 11.4% of revenue, in the second quarter of fiscal 2025",
-        "found": true
-      },
-      {
-        "value": "10.8%",
-        "unit": "percent",
-        "label": "general and administrative expenses as a share of revenue",
-        "source_quote": "General and administrative expenses were $39.8 million, or 10.8% of revenue",
-        "found": true
-      },
-      {
-        "value": "11.4%",
-        "unit": "percent",
-        "label": "general and administrative expenses as a share of revenue, prior-year quarter",
-        "source_quote": "as compared to $32.1 million, or 11.4% of revenue, in the second quarter of fiscal 2025",
-        "found": true
-      }
-    ]
-  },
-  {
-    "file": "content/news/2026-08-18-home-depot-comparable-sales.md",
-    "date": "2026-08-18",
-    "company": "Home Depot",
-    "concept": "comparable-sales",
-    "terms": [
-      {
-        "slug": "revenue",
-        "id": "e491dbdb-204f-42e7-bba5-af69e2619db8",
-        "role": "primary"
-      },
-      {
-        "slug": "demand",
-        "id": "4fa06f6d-7652-4574-936b-29d8ecdb9492",
-        "role": "related"
-      }
-    ],
-    "term_reason": "The item separates total sales from comparable sales, two ways of counting revenue.",
-    "figures": [
-      {
-        "value": "$47.9 billion",
-        "unit": "USD",
-        "label": "second-quarter sales",
-        "source_quote": "today reported sales of $47.9 billion for the second quarter of fiscal 2026",
-        "found": true
-      },
-      {
-        "value": "5.7%",
-        "unit": "percent",
-        "label": "sales growth year over year",
-        "source_quote": "an increase of $2.6 billion, or 5.7% from the second quarter of fiscal 2025",
-        "found": true
-      },
-      {
-        "value": "1.7%",
-        "unit": "percent",
-        "label": "comparable sales growth",
-        "source_quote": "Comparable sales for the second quarter of fiscal 2026 increased 1.7%",
-        "found": true
-      }
-    ]
-  },
-  {
-    "file": "content/news/2026-08-19-lowes-acquisitions.md",
-    "date": "2026-08-19",
-    "company": "Lowe's",
-    "concept": "buying-vs-building-growth",
-    "terms": [
-      {
-        "slug": "make-vs-buy",
-        "id": "78e2cbc0-90d8-4b95-8cfd-27e00badee6d",
-        "role": "primary"
-      },
-      {
-        "slug": "revenue",
-        "id": "e491dbdb-204f-42e7-bba5-af69e2619db8",
-        "role": "related"
-      },
-      {
-        "slug": "opportunity-cost",
-        "id": "f1c5113c-c79c-4138-9c20-4f427fef2c35",
-        "role": "related"
-      }
-    ],
-    "term_reason": "Lowe's grew by buying two businesses rather than building the capability itself, with acquisition costs called out.",
-    "figures": [
-      {
-        "value": "two",
-        "unit": "count",
-        "label": "number of companies bought (headline); source names both acquisitions (FBM and ADG) but never states the count",
-        "source_quote": "",
-        "found": false
-      },
-      {
-        "value": "$26.0 billion",
-        "unit": "USD",
-        "label": "total sales for the quarter",
-        "source_quote": "Total sales for the quarter were $26.0 billion",
-        "found": true
-      },
-      {
-        "value": "0.2%",
-        "unit": "percent",
-        "label": "comparable sales growth",
-        "source_quote": "Comparable sales for the quarter increased 0.2%",
-        "found": true
-      },
-      {
-        "value": "$96 million",
-        "unit": "USD",
-        "label": "pre-tax expenses tied to the acquisitions",
-        "source_quote": "the company recognized $96 million in pre-tax expenses associated with the acquisitions of Foundation Building Materials (FBM) and Artisan Design Group (ADG)",
-        "found": true
-      }
-    ]
-  },
-  {
-    "file": "content/news/2026-08-19-target-traffic.md",
-    "date": "2026-08-19",
-    "company": "Target",
-    "concept": "traffic-vs-ticket",
-    "terms": [
-      {
-        "slug": "purchasing-patterns",
-        "id": "918d2ed8-2fce-479e-b720-749a66ec4121",
-        "role": "primary"
-      },
-      {
-        "slug": "demand",
-        "id": "4fa06f6d-7652-4574-936b-29d8ecdb9492",
-        "role": "related"
-      },
-      {
-        "slug": "revenue",
-        "id": "e491dbdb-204f-42e7-bba5-af69e2619db8",
-        "role": "related"
-      }
-    ],
-    "term_reason": "Growth came from more shopper trips (traffic) rather than bigger baskets, a direct read on how often customers buy.",
-    "figures": [
-      {
-        "value": "$26.5 billion",
-        "unit": "USD",
-        "label": "second-quarter net sales",
-        "source_quote": "Net Sales of $26.5 billion in the second quarter were 5.3 percent higher than last year",
-        "found": true
-      },
-      {
-        "value": "5.3%",
-        "unit": "percent",
-        "label": "net sales growth; source writes 5.3 percent",
-        "source_quote": "Net Sales of $26.5 billion in the second quarter were 5.3 percent higher than last year",
-        "found": true
-      },
-      {
-        "value": "3.8 percent",
-        "unit": "percent",
-        "label": "comparable sales growth",
-        "source_quote": "with comparable sales growth of 3.8 percent driven by a 3.6 percent increase in comparable traffic",
-        "found": true
-      },
-      {
-        "value": "3.6 percent",
-        "unit": "percent",
-        "label": "comparable traffic growth",
-        "source_quote": "with comparable sales growth of 3.8 percent driven by a 3.6 percent increase in comparable traffic",
-        "found": true
-      }
-    ]
-  },
-  {
-    "file": "content/news/2026-08-19-tjx-gross-margin.md",
-    "date": "2026-08-19",
-    "company": "TJX Companies",
-    "concept": "gross-margin",
-    "terms": [
-      {
-        "slug": "profit-margin",
-        "id": "b8515527-9973-4831-8253-b0f3314bca31",
-        "role": "primary"
-      },
-      {
-        "slug": "cost",
-        "id": "cf471bfd-e192-4845-b105-c4c8425bc9f7",
-        "role": "related"
-      },
-      {
-        "slug": "supplier-power",
-        "id": "4c17c06b-8e0e-443c-ab46-b86eb9e75e69",
-        "role": "related"
-      }
-    ],
-    "term_reason": "The item is about the share of each sales dollar TJX kept, with and without a tariff refund.",
-    "figures": [
-      {
-        "value": "$15.2 billion",
-        "unit": "USD",
-        "label": "second-quarter net sales",
-        "source_quote": "Net sales for the second quarter of Fiscal 2027 were $15.2 billion",
-        "found": true
-      },
-      {
-        "value": "33.4%",
-        "unit": "percent",
-        "label": "gross profit margin",
-        "source_quote": "Gross profit margin for the second quarter of Fiscal 2027 was 33.4%",
-        "found": true
-      },
-      {
-        "value": "30.7%",
-        "unit": "percent",
-        "label": "prior-year gross profit margin",
-        "source_quote": "up 2.7 percentage points versus last year’s 30.7%",
-        "found": true
-      },
-      {
-        "value": "2.0 percentage point",
-        "unit": "percentage points",
-        "label": "net benefit from tariff refunds to gross margin",
-        "source_quote": "Excluding a 2.0 percentage point net benefit from tariff refunds, adjusted gross profit margin was 31.4%",
-        "found": true
-      },
-      {
-        "value": "31.4%",
-        "unit": "percent",
-        "label": "adjusted gross profit margin excluding tariff refunds",
-        "source_quote": "Excluding a 2.0 percentage point net benefit from tariff refunds, adjusted gross profit margin was 31.4%",
-        "found": true
-      },
-      {
-        "value": "0.7 percentage points",
-        "unit": "percentage points",
-        "label": "change in adjusted gross profit margin",
-        "source_quote": "adjusted gross profit margin was 31.4%, up 0.7 percentage points versus the prior year",
-        "found": true
-      }
-    ]
-  },
-  {
-    "file": "content/news/2026-08-20-ross-tariff-refund.md",
-    "date": "2026-08-20",
-    "company": "Ross Stores",
-    "concept": "one-time-vs-ongoing",
-    "terms": [
-      {
-        "slug": "profit",
-        "id": "67a319c2-3ca6-4000-aeb6-30909d3968fa",
-        "role": "primary"
-      },
-      {
-        "slug": "revenue-vs-profit",
-        "id": "7273d785-62d3-4a5c-b0b7-6e2d569a33ba",
-        "role": "related"
-      }
-    ],
-    "term_reason": "A one-time tariff refund lifted reported profit, so the item is about what made up profit rather than sales.",
-    "figures": [
-      {
-        "value": "13%",
-        "unit": "percent",
-        "label": "second-quarter total sales growth",
-        "source_quote": "Total sales for the second quarter of fiscal 2026 increased 13% versus last year",
-        "found": true
-      },
-      {
-        "value": "10%",
-        "unit": "percent",
-        "label": "comparable store sales growth",
-        "source_quote": "with comparable store sales up a very strong 10%, primarily driven by customer traffic",
-        "found": true
-      },
-      {
-        "value": "$253 million",
-        "unit": "USD",
-        "label": "IEEPA tariff refunds included in operating profit (approximately)",
-        "source_quote": "which includes approximately $253 million from IEEPA tariff refunds",
-        "found": true
-      },
-      {
-        "value": "$0.60",
-        "unit": "USD per share",
-        "label": "earnings per share benefit from tariff refunds (approximately)",
-        "source_quote": "which includes an approximate $0.60 per share benefit from the tariff refunds",
-        "found": true
-      },
-      {
-        "value": "$2.66",
-        "unit": "USD per share",
-        "label": "reported second-quarter earnings per share",
-        "source_quote": "Earnings per share for the second quarter were $2.66",
-        "found": true
-      }
-    ]
-  },
-  {
-    "file": "content/news/2026-08-20-spotify-buyback.md",
-    "date": "2026-08-20",
-    "company": "Spotify Technology",
-    "concept": "dividends-and-buybacks",
-    "terms": [
-      {
-        "slug": "dividend",
-        "id": "99c92ab2-6d41-4238-b387-2e6e746f3fc6",
-        "role": "primary"
-      },
-      {
-        "slug": "reinvestment",
-        "id": "e6767cc4-a652-4760-ba2e-481e217ed4a1",
-        "role": "related"
-      },
-      {
-        "slug": "corporation",
-        "id": "01ba872a-d51a-4ce1-b2e9-ce42c3233b79",
-        "role": "related"
-      }
-    ],
-    "term_reason": "The concept contrasts buybacks with dividends as the two ways to return cash to shareholders.",
-    "figures": [
-      {
-        "value": "$1.5 billion",
-        "unit": "USD",
-        "label": "increase to share repurchase program",
-        "source_quote": "has approved an increase in its share repurchase program by an additional $1.5 billion",
-        "found": true
-      },
-      {
-        "value": "$723 million",
-        "unit": "USD",
-        "label": "amount remaining under the existing program",
-        "source_quote": "With $723 million remaining under the current repurchase program",
-        "found": true
-      },
-      {
-        "value": "$2.223 billion",
-        "unit": "USD",
-        "label": "total authorization after the increase (approximately)",
-        "source_quote": "the total authorization under the share repurchase program to approximately $2.223 billion",
-        "found": true
-      }
-    ]
-  },
-  {
-    "file": "content/news/2026-08-20-walmart-segments.md",
-    "date": "2026-08-20",
-    "company": "Walmart",
-    "concept": "segment-mix",
-    "terms": [
-      {
-        "slug": "customer-vs-consumer",
-        "id": "98d3b1ed-fde3-4dee-81da-b7e6a635cc94",
-        "role": "primary"
-      },
-      {
-        "slug": "revenue",
-        "id": "e491dbdb-204f-42e7-bba5-af69e2619db8",
-        "role": "related"
-      },
-      {
-        "slug": "market-segmentation",
-        "id": "a97ed388-c6e1-4dbf-a291-845920ee9b30",
-        "role": "related"
-      }
-    ],
-    "term_reason": "Walmart's advertising arm sells to brands (customers) to reach shoppers (consumers), a different buyer than its stores serve.",
-    "figures": [
-      {
-        "value": "5.9%",
-        "unit": "percent",
-        "label": "revenue growth",
-        "source_quote": "Revenue of $187.9 billion, up 5.9%",
-        "found": true
-      },
-      {
-        "value": "2.6%",
-        "unit": "percent",
-        "label": "Walmart US comparable sales growth",
-        "source_quote": "Walmart U.S. comp sales 2 grew 2.6%",
-        "found": true
-      },
-      {
-        "value": "23%",
-        "unit": "percent",
-        "label": "global e-commerce growth",
-        "source_quote": "Global eCommerce sales grew 23%",
-        "found": true
-      },
-      {
-        "value": "43%",
-        "unit": "percent",
-        "label": "Walmart Connect growth excluding VIZIO",
-        "source_quote": "including 43% increase in Walmart Connect (ex-VIZIO)",
-        "found": true
-      }
-    ]
-  },
-  {
-    "file": "content/news/2026-08-25-dicks-sporting-goods-segment-mix.md",
-    "date": "2026-08-25",
-    "company": "Dick's Sporting Goods",
-    "concept": "segment-mix",
-    "terms": [
-      {
-        "slug": "target-market",
-        "id": "993cfed6-bbaf-4e87-ab4d-03e1a1652ec8",
-        "role": "primary"
-      },
-      {
-        "slug": "demand",
-        "id": "4fa06f6d-7652-4574-936b-29d8ecdb9492",
-        "role": "related"
-      },
-      {
-        "slug": "competition-and-market-share",
-        "id": "fc0b8cc4-013e-46d1-b941-f67dc73c47fc",
-        "role": "related"
-      }
-    ],
-    "term_reason": "Dick's and Foot Locker sell into different customer groups, and the footwear-heavy one fell while the other grew.",
-    "figures": [
-      {
-        "value": "4.9%",
-        "unit": "percent",
-        "label": "DICK'S Business comparable sales growth",
-        "source_quote": "DICK’S Business delivered 4.9% comp sales growth",
-        "found": true
-      },
-      {
-        "value": "3.6%",
-        "unit": "percent",
-        "label": "Foot Locker Business comparable sales decline (pro forma)",
-        "source_quote": "Proforma comps for the Foot Locker Business (C) declined 3.6%, impacted by challenging conditions in the athletic footwear marketplace",
-        "found": true
-      }
-    ]
-  },
-  {
-    "file": "content/news/2026-08-26-abercrombie-segment-mix.md",
-    "date": "2026-08-26",
-    "company": "Abercrombie & Fitch",
-    "concept": "segment-mix",
-    "terms": [
-      {
-        "slug": "market-segmentation",
-        "id": "a97ed388-c6e1-4dbf-a291-845920ee9b30",
-        "role": "primary"
-      },
-      {
-        "slug": "target-market",
-        "id": "993cfed6-bbaf-4e87-ab4d-03e1a1652ec8",
-        "role": "related"
-      }
-    ],
-    "term_reason": "One parent runs two brands aimed at different shoppers, and their sales grew at different rates.",
-    "figures": [
-      {
-        "value": "two",
-        "unit": "count",
-        "label": "number of brands (headline); source says 'Both brands' rather than 'two'",
-        "source_quote": "Both brands achieved record second quarter net sales",
-        "found": true
-      },
-      {
-        "value": "$1.3 billion",
-        "unit": "USD",
-        "label": "record second-quarter net sales",
-        "source_quote": "Net sales of $1.3 billion, up 5% as compared to last year",
-        "found": true
-      },
-      {
-        "value": "5%",
-        "unit": "percent",
-        "label": "net sales growth",
-        "source_quote": "Net sales of $1.3 billion, up 5% as compared to last year",
-        "found": true
-      },
-      {
-        "value": "8%",
-        "unit": "percent",
-        "label": "Abercrombie brands sales growth",
-        "source_quote": "led by Abercrombie brands up 8%, with Hollister up 2%",
-        "found": true
-      },
-      {
-        "value": "2%",
-        "unit": "percent",
-        "label": "Hollister sales growth",
-        "source_quote": "led by Abercrombie brands up 8%, with Hollister up 2%",
-        "found": true
-      }
-    ]
-  },
-  {
-    "file": "content/news/2026-08-26-kohls-comparable-sales.md",
-    "date": "2026-08-26",
-    "company": "Kohl's",
-    "concept": "comparable-sales",
-    "terms": [
-      {
-        "slug": "demand",
-        "id": "4fa06f6d-7652-4574-936b-29d8ecdb9492",
-        "role": "primary"
-      },
-      {
-        "slug": "revenue",
-        "id": "e491dbdb-204f-42e7-bba5-af69e2619db8",
-        "role": "related"
-      }
-    ],
-    "term_reason": "With total and comparable sales down by the same amount, the item reads as softer demand at existing stores.",
-    "figures": [
-      {
-        "value": "$3.3 billion",
-        "unit": "USD",
-        "label": "second-quarter net sales",
-        "source_quote": "Net sales decreased 0.9% year-over-year, to $3.3 billion, with comparable sales also down 0.9%",
-        "found": true
-      },
-      {
-        "value": "0.9%",
-        "unit": "percent",
-        "label": "net sales decline",
-        "source_quote": "Net sales decreased 0.9% year-over-year, to $3.3 billion",
-        "found": true
-      },
-      {
-        "value": "0.9%",
-        "unit": "percent",
-        "label": "comparable sales decline (also down 0.9%)",
-        "source_quote": "with comparable sales also down 0.9%",
-        "found": true
-      }
-    ]
-  },
-  {
-    "file": "content/news/2026-09-02-yum-brands-pizza-hut-sale.md",
-    "date": "2026-09-02",
-    "company": "Yum Brands",
-    "concept": "segment-mix",
-    "terms": [
-      {
-        "slug": "core-competency",
-        "id": "1461f699-9418-4264-8057-586940d7423d",
-        "role": "primary"
-      },
-      {
-        "slug": "trade-off",
-        "id": "e52c669d-32ae-41bc-8e3d-251b847d2e25",
-        "role": "related"
-      },
-      {
-        "slug": "market-segmentation",
-        "id": "a97ed388-c6e1-4dbf-a291-845920ee9b30",
-        "role": "related"
-      }
-    ],
-    "term_reason": "Selling Pizza Hut leaves Yum with fewer brands; the item asks what a parent keeps when it narrows to some businesses.",
-    "figures": [
-      {
-        "value": "$1.5 billion",
-        "unit": "USD",
-        "label": "approximate price for Pizza Hut outside mainland China",
-        "source_quote": "to LongRange Capital (“LongRange”) for approximately $1.5 billion, subject to certain adjustments",
-        "found": true
-      },
-      {
-        "value": "two",
-        "unit": "count",
-        "label": "number of Pizza Hut sale transactions",
-        "source_quote": "completes Yum!’s sale of Pizza Hut through two separate transactions for $2.7 billion in the aggregate",
-        "found": true
-      },
-      {
-        "value": "$2.7 billion",
-        "unit": "USD",
-        "label": "aggregate proceeds across both transactions",
-        "source_quote": "completes Yum!’s sale of Pizza Hut through two separate transactions for $2.7 billion in the aggregate",
-        "found": true
-      },
-      {
-        "value": "44,000",
-        "unit": "restaurants",
-        "label": "restaurant count (more than)",
-        "source_quote": "franchise or operate more than 44,000 restaurants in 151 countries and territories",
-        "found": true
-      }
-    ]
-  },
-  {
-    "file": "content/news/2026-09-03-five-below-comparable-sales.md",
-    "date": "2026-09-03",
-    "company": "Five Below",
-    "concept": "comparable-sales",
-    "terms": [
-      {
-        "slug": "revenue",
-        "id": "e491dbdb-204f-42e7-bba5-af69e2619db8",
-        "role": "primary"
-      },
-      {
-        "slug": "capital",
-        "id": "80353384-b0d5-48cb-bb1a-39245a29acee",
-        "role": "related"
-      },
-      {
-        "slug": "demand",
-        "id": "4fa06f6d-7652-4574-936b-29d8ecdb9492",
-        "role": "related"
-      }
-    ],
-    "term_reason": "Total sales grew from both new stores and existing ones, the two sources of revenue the item separates.",
-    "figures": [
-      {
-        "value": "double digits",
-        "unit": "percent",
-        "label": "comparable sales growth described as double-digit (hook)",
-        "source_quote": "double-digit comparable sales growth for the past five quarters",
-        "found": true
-      },
-      {
-        "value": "five",
-        "unit": "quarters",
-        "label": "number of straight quarters of double-digit comparable growth (hook)",
-        "source_quote": "double-digit comparable sales growth for the past five quarters",
-        "found": true
-      },
-      {
-        "value": "$1.26 billion",
-        "unit": "USD",
-        "label": "second-quarter net sales",
-        "source_quote": "Net sales increased by 22.9% to $1.26 billion",
-        "found": true
-      },
-      {
-        "value": "22.9%",
-        "unit": "percent",
-        "label": "net sales growth",
-        "source_quote": "Net sales increased by 22.9% to $1.26 billion",
-        "found": true
-      },
-      {
-        "value": "14.1%",
-        "unit": "percent",
-        "label": "comparable sales growth",
-        "source_quote": "comparable sales increased by 14.1%",
-        "found": true
-      },
-      {
-        "value": "2,022",
-        "unit": "stores",
-        "label": "store count at quarter end",
-        "source_quote": "ended the quarter with 2,022 stores in 46 states",
-        "found": true
-      }
-    ]
-  },
-  {
-    "file": "content/news/2026-09-04-lululemon-gross-margin.md",
-    "date": "2026-09-04",
-    "company": "Lululemon",
-    "concept": "gross-margin",
-    "terms": [
-      {
-        "slug": "cost",
-        "id": "cf471bfd-e192-4845-b105-c4c8425bc9f7",
-        "role": "primary"
-      },
-      {
-        "slug": "profit-margin",
-        "id": "b8515527-9973-4831-8253-b0f3314bca31",
-        "role": "related"
-      },
-      {
-        "slug": "supply-shifters",
-        "id": "b7e1138f-1684-435d-b0b9-ef7196b86ba6",
-        "role": "related"
-      }
-    ],
-    "term_reason": "Tariff refunds lowered cost of goods sold, which is what lifted the margin while sales fell.",
-    "figures": [
-      {
-        "value": "4%",
-        "unit": "percent",
-        "label": "net revenue decline",
-        "source_quote": "Net revenue decreased 4% to $2.4 billion",
-        "found": true
-      },
-      {
-        "value": "$2.4 billion",
-        "unit": "USD",
-        "label": "second-quarter net revenue",
-        "source_quote": "Net revenue decreased 4% to $2.4 billion",
-        "found": true
-      },
-      {
-        "value": "60.5%",
-        "unit": "percent",
-        "label": "gross margin",
-        "source_quote": "gross margin increased 200 basis points to 60.5%",
-        "found": true
-      },
-      {
-        "value": "$134.5 million",
-        "unit": "USD",
-        "label": "tariff refunds",
-        "source_quote": "This includes $134.5 million of tariff refunds (1) which increased gross margin by 560 basis points",
-        "found": true
-      }
-    ]
-  },
-  {
-    "file": "content/news/2026-09-08-chime-stride-bank.md",
-    "date": "2026-09-08",
-    "company": "Chime",
-    "concept": "buying-vs-building-growth",
-    "terms": [
-      {
-        "slug": "vertical-integration",
-        "id": "90880e27-d8c8-47ad-ab92-78fc2f7c5be7",
-        "role": "primary"
-      },
-      {
-        "slug": "make-vs-buy",
-        "id": "78e2cbc0-90d8-4b95-8cfd-27e00badee6d",
-        "role": "related"
-      },
-      {
-        "slug": "supplier-power",
-        "id": "4c17c06b-8e0e-443c-ab46-b86eb9e75e69",
-        "role": "related"
-      }
-    ],
-    "term_reason": "Chime is buying the partner bank it relied on, owning a step it used to buy from someone else.",
-    "figures": [
-      {
-        "value": "$590 million",
-        "unit": "USD",
-        "label": "cash purchase price for Stride Bank",
-        "source_quote": "to acquire Stride Bank, N.A. (“Stride”) for $590 million in cash",
-        "found": true
-      },
-      {
-        "value": "seven years",
-        "unit": "years",
-        "label": "length of the bank partnership (more than)",
-        "source_quote": "has been Chime’s bank partner for more than seven years",
-        "found": true
-      }
-    ]
-  },
-  {
-    "file": "content/news/2026-09-09-jersey-mikes-new-stores.md",
-    "date": "2026-09-09",
-    "company": "Jersey Mike's Subs",
-    "concept": "comparable-sales",
-    "terms": [
-      {
-        "slug": "purchasing-patterns",
-        "id": "918d2ed8-2fce-479e-b720-749a66ec4121",
-        "role": "primary"
-      },
-      {
-        "slug": "capital",
-        "id": "80353384-b0d5-48cb-bb1a-39245a29acee",
-        "role": "related"
-      },
-      {
-        "slug": "revenue",
-        "id": "e491dbdb-204f-42e7-bba5-af69e2619db8",
-        "role": "related"
-      }
-    ],
-    "term_reason": "Existing-shop growth came mostly from more transactions, alongside a wave of new shops.",
-    "figures": [
-      {
-        "value": "83",
-        "unit": "stores",
-        "label": "new stores opened in the quarter",
-        "source_quote": "Opened 83 new stores, driving net unit growth of 8.1% year over year",
-        "found": true
-      },
-      {
-        "value": "10%",
-        "unit": "percent",
-        "label": "systemwide sales growth",
-        "source_quote": "Systemwide sales increased 10% year over year to $1.210 billion",
-        "found": true
-      },
-      {
-        "value": "2.3%",
-        "unit": "percent",
-        "label": "same-store sales growth",
-        "source_quote": "Same-store sales increased 2.3%, primarily driven by transaction growth",
-        "found": true
-      }
-    ]
-  },
-  {
-    "file": "content/news/2026-09-10-bjs-wholesale-settlement.md",
-    "date": "2026-09-10",
-    "company": "BJ's Wholesale Club",
-    "concept": "one-time-vs-ongoing",
-    "terms": [
-      {
-        "slug": "interchange",
-        "id": "53285a2f-810a-441e-845c-93e6b3377ba0",
-        "role": "primary"
-      },
-      {
-        "slug": "merchant-fees",
-        "id": "8c421e42-d8fd-44f0-b12d-2fc6d2718d1a",
-        "role": "related"
-      },
-      {
-        "slug": "profit",
-        "id": "67a319c2-3ca6-4000-aeb6-30909d3968fa",
-        "role": "related"
-      }
-    ],
-    "term_reason": "The settlement was over interchange fees, the core piece of what a merchant pays per card swipe.",
-    "figures": [
-      {
-        "value": "$240 million",
-        "unit": "USD",
-        "label": "one-time pre-tax benefit, net of legal fees (approximately)",
-        "source_quote": "resulting in a one-time pre-tax benefit of approximately $240 million, net of associated legal fees",
-        "found": true
-      }
-    ]
-  },
-  {
-    "file": "content/news/2026-09-11-reformation-active-customers.md",
-    "date": "2026-09-11",
-    "company": "Reformation",
-    "concept": "traffic-vs-ticket",
-    "terms": [
-      {
-        "slug": "customer-lifetime-value",
-        "id": "262fdc1a-c6ff-46a7-82e5-903e8fc12b86",
-        "role": "primary"
-      },
-      {
-        "slug": "customer-loyalty-retention",
-        "id": "13171d18-e3a2-4762-a062-8047b495c524",
-        "role": "related"
-      },
-      {
-        "slug": "purchasing-patterns",
-        "id": "918d2ed8-2fce-479e-b720-749a66ec4121",
-        "role": "related"
-      }
-    ],
-    "term_reason": "New customers start out spending less, so the item invites thinking about what a customer is worth over time.",
-    "figures": [
-      {
-        "value": "21.2%",
-        "unit": "percent",
-        "label": "direct-to-consumer net revenue growth",
-        "source_quote": "DTC net revenue grew 21.2% to $135.3 million",
-        "found": true
-      },
-      {
-        "value": "22.9%",
-        "unit": "percent",
-        "label": "increase in active customers",
-        "source_quote": "primarily driven by a 22.9% increase in Active Customers",
-        "found": true
-      },
-      {
-        "value": "1.4%",
-        "unit": "percent",
-        "label": "decline in direct-to-consumer net revenue per customer",
-        "source_quote": "partially offset by a 1.4% decline in DTC Net Revenue per Customer",
-        "found": true
-      }
-    ]
-  },
-  {
-    "file": "content/news/2026-09-14-dave-and-busters-game-food-mix.md",
-    "date": "2026-09-14",
-    "company": "Dave & Buster's Entertainment",
-    "concept": "gross-margin",
-    "terms": [
-      {
-        "slug": "profit-margin",
-        "id": "b8515527-9973-4831-8253-b0f3314bca31",
-        "role": "primary"
-      },
-      {
-        "slug": "cost",
-        "id": "cf471bfd-e192-4845-b105-c4c8425bc9f7",
-        "role": "related"
-      }
-    ],
-    "term_reason": "Food and games keep different shares of each sale, so the mix shift changes what the company keeps.",
-    "figures": [
-      {
-        "value": "$332.6 million",
-        "unit": "USD",
-        "label": "entertainment revenues, second quarter",
-        "source_quote": "Entertainment revenues $ 332.6 61.1 % $ 364.5",
-        "found": true
-      },
-      {
-        "value": "$211.5 million",
-        "unit": "USD",
-        "label": "food and beverage revenues, second quarter",
-        "source_quote": "Food and beverage revenues 211.5 38.9 % 192.9",
-        "found": true
-      },
-      {
-        "value": "9.2%",
-        "unit": "percent",
-        "label": "cost of entertainment as a share of entertainment revenue",
-        "source_quote": "Cost of entertainment 30.7 9.2 %",
-        "found": true
-      },
-      {
-        "value": "24.8%",
-        "unit": "percent",
-        "label": "cost of food and beverage as a share of food and beverage revenue",
-        "source_quote": "Cost of food and beverage 52.5 24.8 %",
-        "found": true
-      }
-    ]
-  },
-  {
-    "file": "content/news/2026-09-16-lennar-incentives.md",
-    "date": "2026-09-16",
-    "company": "Lennar",
-    "concept": "pricing-power",
-    "terms": [
-      {
-        "slug": "price-taker-vs-price-maker",
-        "id": "6d9aad49-2516-4c28-bb37-de99649215b4",
-        "role": "primary"
-      },
-      {
-        "slug": "incentives",
-        "id": "ff39df63-b21b-4e46-ba5e-7299e184de4d",
-        "role": "related"
-      },
-      {
-        "slug": "demand",
-        "id": "4fa06f6d-7652-4574-936b-29d8ecdb9492",
-        "role": "related"
-      }
-    ],
-    "term_reason": "Lennar says it cut effective prices to keep homes selling, letting the market set what buyers would pay.",
-    "figures": [
-      {
-        "value": "12%",
-        "unit": "percent",
-        "label": "incentives reflected in average sales price (hook, rounded; source says approximately 12.0%)",
-        "source_quote": "reflecting approximately 12.0% in incentives",
-        "found": true
-      },
-      {
-        "value": "$372,000",
-        "unit": "USD",
-        "label": "average sales price of homes delivered",
-        "source_quote": "The average sales price of homes delivered was $372,000 in the third quarter of 2026",
-        "found": true
-      },
-      {
-        "value": "$383,000",
-        "unit": "USD",
-        "label": "prior-year average sales price",
-        "source_quote": "compared to $383,000 in the third quarter of 2025",
-        "found": true
-      },
-      {
-        "value": "12.0%",
-        "unit": "percent",
-        "label": "incentives reflected in average sales price (body; approximately)",
-        "source_quote": "reflecting approximately 12.0% in incentives",
-        "found": true
-      }
-    ]
-  },
-  {
-    "file": "content/news/2026-09-18-cato-store-closings.md",
-    "date": "2026-09-18",
-    "company": "Cato",
-    "concept": "fixed-vs-variable-cost",
-    "terms": [
-      {
-        "slug": "fixed-vs-variable-expenses",
-        "id": "d0781e03-9ba6-4796-8cab-df3980f4e61a",
-        "role": "primary"
-      },
-      {
-        "slug": "trade-off",
-        "id": "e52c669d-32ae-41bc-8e3d-251b847d2e25",
-        "role": "related"
-      }
-    ],
-    "term_reason": "Rent is a fixed cost that only goes away when a lease ends, which is when Cato closes weak stores.",
-    "figures": [
-      {
-        "value": "120",
-        "unit": "stores",
-        "label": "total planned store closures this fiscal year (approximately)",
-        "source_quote": "bringing total planned stores closures to approximately 120 stores in fiscal 2026",
-        "found": true
-      },
-      {
-        "value": "70",
-        "unit": "stores",
-        "label": "additional stores added to the closing list (approximately)",
-        "source_quote": "plan to close approximately 70 additional underperforming stores",
-        "found": true
-      },
-      {
-        "value": "one more year",
-        "unit": "years",
-        "label": "past practice of renewing marginal stores; source says 'an additional year'",
-        "source_quote": "marginal stores were renewed for an additional year to give the store more time",
-        "found": true
-      }
-    ]
-  },
-  {
-    "file": "content/news/2026-09-21-amc-entertainment-attendance.md",
-    "date": "2026-09-21",
-    "company": "AMC Entertainment",
-    "concept": "traffic-vs-ticket",
-    "terms": [
-      {
-        "slug": "capacity",
-        "id": "31e29b30-5fa5-43ee-b72d-5f8b926208a9",
-        "role": "primary"
-      },
-      {
-        "slug": "demand",
-        "id": "4fa06f6d-7652-4574-936b-29d8ecdb9492",
-        "role": "related"
-      },
-      {
-        "slug": "impulse-buying",
-        "id": "8c0e75da-beb4-4a17-a6dd-d0ec163ca152",
-        "role": "related"
-      }
-    ],
-    "term_reason": "Revenue rose mainly because more seats were filled, the unsold-seats-can't-be-stored idea behind capacity.",
-    "figures": [
-      {
-        "value": "35.9%",
-        "unit": "percent",
-        "label": "attendance growth",
-        "source_quote": "Attendance (in thousands) 58,203 42,840 15,363 35.9 %",
-        "found": true
-      },
-      {
-        "value": "42.2%",
-        "unit": "percent",
-        "label": "revenue growth",
-        "source_quote": "Company consolidated total revenue $ 1,334.8 $ 937.2 $ 397.6 42.2 %",
-        "found": true
-      },
-      {
-        "value": "$1,334.8 million",
-        "unit": "USD",
-        "label": "company consolidated total revenue, two months ended August 31",
-        "source_quote": "Company consolidated total revenue $ 1,334.8 $ 937.2",
-        "found": true
-      },
-      {
-        "value": "$22.93",
-        "unit": "USD",
-        "label": "total revenue per patron",
-        "source_quote": "Total revenue per patron $ 22.93 $ 21.88 $ 1.05 4.8 %",
-        "found": true
-      },
-      {
-        "value": "4.8%",
-        "unit": "percent",
-        "label": "growth in total revenue per patron",
-        "source_quote": "Total revenue per patron $ 22.93 $ 21.88 $ 1.05 4.8 %",
-        "found": true
-      }
-    ]
-  },
-  {
-    "file": "content/news/2026-09-22-beyond-meat-trademark-judgment.md",
-    "date": "2026-09-22",
-    "company": "Beyond Meat",
-    "concept": "one-time-vs-ongoing",
-    "terms": [
-      {
-        "slug": "commodity-vs-differentiated-products",
-        "id": "ce4be994-e234-4cd5-94fd-2b7a8db8827a",
-        "role": "primary"
-      },
-      {
-        "slug": "profit",
-        "id": "67a319c2-3ca6-4000-aeb6-30909d3968fa",
-        "role": "related"
-      }
-    ],
-    "term_reason": "The case turns on words many plant-based brands use, which raises how products set themselves apart.",
-    "figures": [
-      {
-        "value": "$37,500",
-        "unit": "USD",
-        "label": "actual damages after the judge's reduction",
-        "source_quote": "The Court reduced the jury award of actual damages from $23.5 million to $37,500",
-        "found": true
-      },
-      {
-        "value": "$23.5 million",
-        "unit": "USD",
-        "label": "original jury award of actual damages",
-        "source_quote": "The Court reduced the jury award of actual damages from $23.5 million to $37,500",
-        "found": true
-      },
-      {
-        "value": "$15.4 million",
-        "unit": "USD",
-        "label": "disgorgement of profits the court kept",
-        "source_quote": "accepted the jury’s finding of $15.4 million in disgorgement of the Company’s profits",
-        "found": true
-      }
-    ]
-  },
-  {
-    "file": "content/news/2026-09-23-royal-caribbean-sandals-stake.md",
-    "date": "2026-09-23",
-    "company": "Royal Caribbean Group",
-    "concept": "buying-vs-building-growth",
-    "terms": [
-      {
-        "slug": "trade-off",
-        "id": "e52c669d-32ae-41bc-8e3d-251b847d2e25",
-        "role": "primary"
-      },
-      {
-        "slug": "opportunity-cost",
-        "id": "f1c5113c-c79c-4138-9c20-4f427fef2c35",
-        "role": "related"
-      },
-      {
-        "slug": "core-competency",
-        "id": "1461f699-9418-4264-8057-586940d7423d",
-        "role": "related"
-      }
-    ],
-    "term_reason": "Buying a half stake trades full control for speed, the trade-off the concept paragraph names.",
-    "figures": [
-      {
-        "value": "$3 billion",
-        "unit": "USD",
-        "label": "price for the stake (approximately)",
-        "source_quote": "will acquire a 50% equity interest in Sandals and Beaches Resorts for approximately $3 billion",
-        "found": true
-      },
-      {
-        "value": "half / 50%",
-        "unit": "percent",
-        "label": "equity stake acquired (headline and hook say half; body says 50%)",
-        "source_quote": "will acquire a 50% equity interest in Sandals and Beaches Resorts for approximately $3 billion",
-        "found": true
-      }
-    ]
-  },
-  {
-    "file": "content/news/2026-09-24-starbucks-store-closings.md",
-    "date": "2026-09-24",
-    "company": "Starbucks",
-    "concept": "fixed-vs-variable-cost",
-    "terms": [
-      {
-        "slug": "fixed-vs-variable-expenses",
-        "id": "d0781e03-9ba6-4796-8cab-df3980f4e61a",
-        "role": "primary"
-      },
-      {
-        "slug": "cost",
-        "id": "cf471bfd-e192-4845-b105-c4c8425bc9f7",
-        "role": "related"
-      },
-      {
-        "slug": "trade-off",
-        "id": "e52c669d-32ae-41bc-8e3d-251b847d2e25",
-        "role": "related"
-      }
-    ],
-    "term_reason": "Rent stays the same whether a store is busy or not, which is why exiting leases is worth a one-time charge.",
-    "figures": [
-      {
-        "value": "$300 million",
-        "unit": "USD",
-        "label": "expected restructuring charges (approximately)",
-        "source_quote": "Of the approximately $300 million of restructuring charges to be incurred",
-        "found": true
-      },
-      {
-        "value": "250",
-        "unit": "coffeehouses",
-        "label": "planned North American closures (approximately)",
-        "source_quote": "This is based on approximately 250 closures in North America",
-        "found": true
-      },
-      {
-        "value": "18,000",
-        "unit": "coffeehouses",
-        "label": "North America coffeehouse count (more than)",
-        "source_quote": "approximately 1% of its more than 18,000 North America coffeehouses",
-        "found": true
-      }
-    ]
-  },
-  {
-    "file": "content/news/2026-09-25-costco-comparable-sales-gas.md",
-    "date": "2026-09-25",
-    "company": "Costco",
-    "concept": "comparable-sales",
-    "terms": [
-      {
-        "slug": "commodity-vs-differentiated-products",
-        "id": "ce4be994-e234-4cd5-94fd-2b7a8db8827a",
-        "role": "primary"
-      },
-      {
-        "slug": "price",
-        "id": "971424f5-ccbb-41ef-9f17-e0b79b02d585",
-        "role": "related"
-      },
-      {
-        "slug": "price-taker-vs-price-maker",
-        "id": "6d9aad49-2516-4c28-bb37-de99649215b4",
-        "role": "related"
-      }
-    ],
-    "term_reason": "Gasoline is a commodity whose price swings can move comparable sales regardless of how much people buy.",
-    "figures": [
-      {
-        "value": "10.7%",
-        "unit": "percent",
-        "label": "US comparable sales growth, 16-week fourth quarter (first column)",
-        "source_quote": "Adjusted* Adjusted* U.S. 10.7% 7.2% 8.2% 6.6%",
-        "found": true
-      },
-      {
-        "value": "7.2%",
-        "unit": "percent",
-        "label": "US comparable sales growth excluding gasoline prices and foreign exchange (adjusted column)",
-        "source_quote": "Adjusted* Adjusted* U.S. 10.7% 7.2% 8.2% 6.6%",
-        "found": true
-      }
-    ]
-  },
-  {
-    "file": "content/news/2026-09-28-vail-resorts-pass-sales.md",
-    "date": "2026-09-28",
-    "company": "Vail Resorts",
-    "concept": "traffic-vs-ticket",
-    "terms": [
-      {
-        "slug": "price",
-        "id": "971424f5-ccbb-41ef-9f17-e0b79b02d585",
-        "role": "primary"
-      },
-      {
-        "slug": "purchasing-patterns",
-        "id": "918d2ed8-2fce-479e-b720-749a66ec4121",
-        "role": "related"
-      },
-      {
-        "slug": "value",
-        "id": "1ef60c52-dbd8-434f-95bd-412b584b0c3a",
-        "role": "related"
-      }
-    ],
-    "term_reason": "Dollars fell less than units, so the average price per pass sold went up as buyers leaned toward unlimited passes.",
-    "figures": [
-      {
-        "value": "12%",
-        "unit": "percent",
-        "label": "decline in pass product units sold (approximately)",
-        "source_quote": "Pass product units sold through September 18, 2026 for the upcoming North American ski season decreased approximately 12%",
-        "found": true
-      },
-      {
-        "value": "6%",
-        "unit": "percent",
-        "label": "decline in pass sales dollars (approximately)",
-        "source_quote": "inclusive of sales and admissions taxes, decreased approximately 6%",
-        "found": true
-      }
-    ]
-  },
-  {
-    "file": "content/news/2026-09-29-alaska-air-group-revenue-mix.md",
-    "date": "2026-09-29",
-    "company": "Alaska Air Group",
-    "concept": "segment-mix",
-    "terms": [
-      {
-        "slug": "market-segmentation",
-        "id": "a97ed388-c6e1-4dbf-a291-845920ee9b30",
-        "role": "primary"
-      },
-      {
-        "slug": "customer-loyalty-retention",
-        "id": "13171d18-e3a2-4762-a062-8047b495c524",
-        "role": "related"
-      },
-      {
-        "slug": "card-rewards",
-        "id": "6d4e5675-7475-414c-ad1a-e0da64b13c7b",
-        "role": "related"
-      }
-    ],
-    "term_reason": "Premium seats, the loyalty program and cargo serve different buyer groups than the main cabin.",
-    "figures": [
-      {
-        "value": "53%",
-        "unit": "percent",
-        "label": "share of revenue from outside the main cabin",
-        "source_quote": "with a goal to grow that mix from 53% today to 60% over time",
-        "found": true
-      },
-      {
-        "value": "five points",
-        "unit": "percentage points",
-        "label": "increase in revenue share outside the main cabin",
-        "source_quote": "Increased revenue outside the main cabin by five points in two years",
-        "found": true
-      },
-      {
-        "value": "two years",
-        "unit": "years",
-        "label": "period over which the share rose five points",
-        "source_quote": "Increased revenue outside the main cabin by five points in two years",
-        "found": true
-      },
-      {
-        "value": "60%",
-        "unit": "percent",
-        "label": "goal for share of revenue outside the main cabin, over time",
-        "source_quote": "with a goal to grow that mix from 53% today to 60% over time",
-        "found": true
-      }
-    ]
-  },
-  {
-    "file": "content/news/2026-09-30-hormel-foods-brakebush-acquisition.md",
-    "date": "2026-09-30",
-    "company": "Hormel Foods",
-    "concept": "buying-vs-building-growth",
-    "terms": [
-      {
-        "slug": "capital",
-        "id": "80353384-b0d5-48cb-bb1a-39245a29acee",
-        "role": "primary"
-      },
-      {
-        "slug": "make-vs-buy",
-        "id": "78e2cbc0-90d8-4b95-8cfd-27e00badee6d",
-        "role": "related"
-      },
-      {
-        "slug": "vertical-integration",
-        "id": "90880e27-d8c8-47ad-ab92-78fc2f7c5be7",
-        "role": "related"
-      }
-    ],
-    "term_reason": "Buying Brakebush adds factories and customers at once, the productive assets the concept says a buyer gets up front.",
-    "figures": [
-      {
-        "value": "$1.055 billion",
-        "unit": "USD",
-        "label": "purchase price (approximately)",
-        "source_quote": "The purchase price is approximately $1.055 billion",
-        "found": true
-      },
-      {
-        "value": "$1.2 billion",
-        "unit": "USD",
-        "label": "Brakebush net sales over the last 12 months (approximately)",
-        "source_quote": "Brakebush generated approximately $1.2 billion in net sales over the last 12 months",
-        "found": true
-      },
-      {
-        "value": "12",
-        "unit": "months",
-        "label": "trailing period for Brakebush net sales",
-        "source_quote": "Brakebush generated approximately $1.2 billion in net sales over the last 12 months",
-        "found": true
-      }
-    ]
-  },
-  {
-    "file": "content/news/2026-10-01-nike-gross-margin.md",
-    "date": "2026-10-01",
-    "company": "Nike",
-    "concept": "gross-margin",
-    "terms": [
-      {
-        "slug": "logistics",
-        "id": "3d172790-8961-4cd7-afba-81a98f134780",
-        "role": "primary"
-      },
-      {
-        "slug": "profit-margin",
-        "id": "b8515527-9973-4831-8253-b0f3314bca31",
-        "role": "related"
-      },
-      {
-        "slug": "supply-chain",
-        "id": "048b18f3-b0bf-412c-a589-5ba5428ce38d",
-        "role": "related"
-      }
-    ],
-    "term_reason": "Nike attributes the margin gain mainly to lower warehousing and logistics costs.",
-    "figures": [
-      {
-        "value": "4%",
-        "unit": "percent",
-        "label": "revenue decline, reported basis (hook and body); source writes 4 percent",
-        "source_quote": "First quarter revenues were $11.2 billion, down 4 percent on a reported basis",
-        "found": true
-      },
-      {
-        "value": "$11.2 billion",
-        "unit": "USD",
-        "label": "revenues for the three months ended August 31",
-        "source_quote": "First quarter revenues were $11.2 billion, down 4 percent on a reported basis",
-        "found": true
-      },
-      {
-        "value": "42.8%",
-        "unit": "percent",
-        "label": "gross margin; source writes 42.8 percent",
-        "source_quote": "Gross margin expanded 60 basis points to 42.8 percent, primarily due to lower warehousing and logistics costs",
-        "found": true
-      },
-      {
-        "value": "60 basis points",
-        "unit": "basis points",
-        "label": "gross margin expansion",
-        "source_quote": "Gross margin expanded 60 basis points to 42.8 percent, primarily due to lower warehousing and logistics costs",
-        "found": true
-      },
-      {
-        "value": "0.6 of a percentage point",
-        "unit": "percentage points",
-        "label": "60 basis points restated by the item (unit conversion, 100 basis points = 1 percentage point); 0.6 itself not in source",
-        "source_quote": "Gross margin expanded 60 basis points to 42.8 percent",
-        "found": true
-      }
-    ]
-  },
-  {
-    "file": "content/news/2026-10-02-rivian-production-deliveries.md",
-    "date": "2026-10-02",
-    "company": "Rivian",
-    "concept": "inventory",
-    "terms": [
-      {
-        "slug": "inventory",
-        "id": "7d270630-c41f-43b6-a8fa-7cf3ca288815",
-        "role": "primary"
-      },
-      {
-        "slug": "stockout-and-overstock",
-        "id": "ae288f61-d417-47a9-8fd1-f42cd746c4f2",
-        "role": "related"
-      }
-    ],
-    "term_reason": "Building more vehicles than it delivered adds to unsold stock waiting for buyers.",
-    "figures": [
-      {
-        "value": "500",
-        "unit": "vehicles",
-        "label": "approximate gap between production and deliveries (hook and body); derived by the item from 19,751 minus 19,248 = 503, not stated in source",
-        "source_quote": "",
-        "found": false
-      },
-      {
-        "value": "19,751",
-        "unit": "vehicles",
-        "label": "vehicles produced in the quarter",
-        "source_quote": "The company produced 19,751 vehicles at its manufacturing facility in Normal, Illinois",
-        "found": true
-      },
-      {
-        "value": "19,248",
-        "unit": "vehicles",
-        "label": "vehicles delivered in the quarter",
-        "source_quote": "delivered 19,248 vehicles during the same period",
-        "found": true
-      }
-    ]
-  },
-  {
-    "file": "content/news/2026-10-05-ford-market-share.md",
-    "date": "2026-10-05",
-    "company": "Ford",
-    "concept": "market-share",
-    "terms": [
-      {
-        "slug": "competition-and-market-share",
-        "id": "fc0b8cc4-013e-46d1-b941-f67dc73c47fc",
-        "role": "primary"
-      },
-      {
-        "slug": "substitutes",
-        "id": "aa4498eb-d44c-49c0-bdb9-18beae1e4e56",
-        "role": "related"
-      }
-    ],
-    "term_reason": "Ford's sales fell while it says its slice of retail sales grew, the core market share idea.",
-    "figures": [
-      {
-        "value": "509,764",
-        "unit": "vehicles",
-        "label": "third-quarter vehicle sales",
-        "source_quote": "Third- quarter sales totaled 509,764 vehicles, down 6.6%",
-        "found": true
-      },
-      {
-        "value": "6.6%",
-        "unit": "percent",
-        "label": "decline in third-quarter sales",
-        "source_quote": "Third- quarter sales totaled 509,764 vehicles, down 6.6%",
-        "found": true
-      },
-      {
-        "value": "0.4 percentage points",
-        "unit": "percentage points",
-        "label": "estimated retail share gain excluding Escape and Corsair (approximately)",
-        "source_quote": "Ford estimates its retail share increased approximately 0.4 percentage points year over year to 12.1%",
-        "found": true
-      },
-      {
-        "value": "12.1%",
-        "unit": "percent",
-        "label": "estimated retail share excluding Escape and Corsair",
-        "source_quote": "Ford estimates its retail share increased approximately 0.4 percentage points year over year to 12.1%",
-        "found": true
-      },
-      {
-        "value": "1%",
-        "unit": "percent",
-        "label": "industry sales decline (about)",
-        "source_quote": "compared with an industry decline of about 1%",
-        "found": true
-      }
-    ]
-  },
-  {
-    "file": "content/news/2026-10-06-skydance-warner-bros-discovery-acquisition.md",
-    "date": "2026-10-06",
-    "company": "Skydance Corporation",
-    "concept": "buying-vs-building-growth",
-    "terms": [
-      {
-        "slug": "economies-of-scale",
-        "id": "936667a3-d44c-4891-8484-4b95c9e281cd",
-        "role": "primary"
-      },
-      {
-        "slug": "substitutes",
-        "id": "aa4498eb-d44c-49c0-bdb9-18beae1e4e56",
-        "role": "related"
-      },
-      {
-        "slug": "competitive-advantage",
-        "id": "2c78f734-52a2-479c-b3a9-7d2d720e61ec",
-        "role": "related"
-      }
-    ],
-    "term_reason": "Combining two studios and folding streaming into one service is a bet on spreading costs over a larger base.",
-    "figures": [
-      {
-        "value": "200+ million",
-        "unit": "subscribers",
-        "label": "streaming subscribers across platforms",
-        "source_quote": "200+ million streaming subscribers across platforms",
-        "found": true
-      }
-    ]
-  },
-  {
-    "file": "content/news/2026-10-08-pepsico-pricing-power.md",
-    "date": "2026-10-08",
-    "company": "PepsiCo",
-    "concept": "pricing-power",
-    "terms": [
-      {
-        "slug": "demand",
-        "id": "4fa06f6d-7652-4574-936b-29d8ecdb9492",
-        "role": "primary"
-      },
-      {
-        "slug": "price",
-        "id": "971424f5-ccbb-41ef-9f17-e0b79b02d585",
-        "role": "related"
-      },
-      {
-        "slug": "price-war",
-        "id": "466dc5c8-58f7-4ffa-b52d-682e0645a97a",
-        "role": "related"
-      }
-    ],
-    "term_reason": "Lower effective prices came with more snacks sold, the price-and-quantity link behind demand.",
-    "figures": [
-      {
-        "value": "$6,504 million",
-        "unit": "USD",
-        "label": "PepsiCo Foods North America reported net revenue, third quarter",
-        "source_quote": "Reported Net Revenue, GAAP measure $ 6,504 $ 7,706",
-        "found": true
-      },
-      {
-        "value": "$25,274 million",
-        "unit": "USD",
-        "label": "total company net revenue, third quarter",
-        "source_quote": "Net revenue $25,274 $23,937 5.6%",
-        "found": true
-      },
-      {
-        "value": "5.6%",
-        "unit": "percent",
-        "label": "total net revenue growth",
-        "source_quote": "Net revenue $25,274 $23,937 5.6%",
-        "found": true
-      }
-    ]
-  },
-  {
-    "file": "content/news/2026-10-12-delta-air-lines-fuel-and-fares.md",
-    "date": "2026-10-12",
-    "company": "Delta Air Lines",
-    "concept": "pricing-power",
-    "terms": [
-      {
-        "slug": "capacity",
-        "id": "31e29b30-5fa5-43ee-b72d-5f8b926208a9",
-        "role": "primary"
-      },
-      {
-        "slug": "price-taker-vs-price-maker",
-        "id": "6d9aad49-2516-4c28-bb37-de99649215b4",
-        "role": "related"
-      },
-      {
-        "slug": "supply-shifters",
-        "id": "b7e1138f-1684-435d-b0b9-ef7196b86ba6",
-        "role": "related"
-      }
-    ],
-    "term_reason": "Revenue grew on flat capacity, so higher fares per mile did the work rather than more seats flown.",
-    "figures": [
-      {
-        "value": "60%",
-        "unit": "percent",
-        "label": "increase in adjusted fuel price per gallon (hook and body); source writes 60 percent",
-        "source_quote": "Adjusted fuel price of $3.61 per gallon increased 60 percent year-over-year",
-        "found": true
-      },
-      {
-        "value": "14%",
-        "unit": "percent",
-        "label": "passenger mile yield growth",
-        "source_quote": "Passenger mile yield (cents) 22.80 19.97 14 %",
-        "found": true
-      },
-      {
-        "value": "16%",
-        "unit": "percent",
-        "label": "September quarter revenue growth per chief commercial officer (approximately); source writes 16 percent",
-        "source_quote": "September quarter revenue grew approximately 16 percent over prior year, on flat capacity",
-        "found": true
-      }
-    ]
-  },
-  {
-    "file": "content/news/2026-10-13-dominos-supply-chain-revenue.md",
-    "date": "2026-10-13",
-    "company": "Domino's Pizza",
-    "concept": "segment-mix",
-    "terms": [
-      {
-        "slug": "vertical-integration",
-        "id": "90880e27-d8c8-47ad-ab92-78fc2f7c5be7",
-        "role": "primary"
-      },
-      {
-        "slug": "supply-chain",
-        "id": "048b18f3-b0bf-412c-a589-5ba5428ce38d",
-        "role": "related"
-      },
-      {
-        "slug": "fee-income",
-        "id": "cfb980a5-71bb-430d-aa1f-b0f44a116f1b",
-        "role": "related"
-      }
-    ],
-    "term_reason": "Domino's owns the supply step that sells ingredients to its franchised stores, and that step is most of its revenue.",
-    "figures": [
-      {
-        "value": "$746.2 million",
-        "unit": "USD",
-        "label": "supply chain revenues; source table in thousands ($746,154 thousand), converted to millions",
-        "source_quote": "Supply chain 746,154 696,959",
-        "found": true
-      },
-      {
-        "value": "$1,185.6 million",
-        "unit": "USD",
-        "label": "total revenues",
-        "source_quote": "Total revenues $1,185.6 $1,147.1",
-        "found": true
-      },
-      {
-        "value": "$61.4 million",
-        "unit": "USD",
-        "label": "US company-owned stores revenues; source table in thousands ($61,432 thousand), converted to millions",
-        "source_quote": "U.S. Company-owned stores $ 61,432 $ 82,749",
-        "found": true
-      }
-    ]
-  },
-  {
-    "file": "content/news/2026-10-19-kimberly-clark-kenvue-debt.md",
-    "date": "2026-10-19",
-    "company": "Kimberly-Clark",
-    "concept": "buying-vs-building-growth",
-    "terms": [
-      {
-        "slug": "trade-off",
-        "id": "e52c669d-32ae-41bc-8e3d-251b847d2e25",
-        "role": "primary"
-      },
-      {
-        "slug": "opportunity-cost",
-        "id": "f1c5113c-c79c-4138-9c20-4f427fef2c35",
-        "role": "related"
-      }
-    ],
-    "term_reason": "Borrowing to buy Kenvue gets a bigger company now in exchange for a bill that comes due later.",
-    "figures": [
-      {
-        "value": "$4.9 billion",
-        "unit": "USD",
-        "label": "aggregate principal amount of senior unsecured notes priced",
-        "source_quote": "senior unsecured notes in a combined aggregate principal amount of $4.9 billion",
-        "found": true
-      }
-    ]
-  },
-  {
-    "file": "content/news/2026-10-20-netflix-price-changes.md",
-    "date": "2026-10-20",
-    "company": "Netflix",
-    "concept": "pricing-power",
-    "terms": [
-      {
-        "slug": "switching-costs",
-        "id": "c8d2a038-b328-486f-ab24-16c831a8eac5",
-        "role": "primary"
-      },
-      {
-        "slug": "customer-loyalty-retention",
-        "id": "13171d18-e3a2-4762-a062-8047b495c524",
-        "role": "related"
-      },
-      {
-        "slug": "price",
-        "id": "971424f5-ccbb-41ef-9f17-e0b79b02d585",
-        "role": "related"
-      }
-    ],
-    "term_reason": "Fewer US members canceled after price changes, a sign of how much members would give up by leaving.",
-    "figures": [
-      {
-        "value": "$12.9 billion",
-        "unit": "USD",
-        "label": "third-quarter revenue; source writes $12.9B",
-        "source_quote": "Q3 revenue grew 12% year over year (11% on a F/X neutral basis 1 ) to $12.9B",
-        "found": true
-      },
-      {
-        "value": "12%",
-        "unit": "percent",
-        "label": "revenue growth year over year",
-        "source_quote": "Q3 revenue grew 12% year over year",
-        "found": true
-      }
-    ]
-  },
-  {
-    "file": "content/news/2026-10-21-tesla-deliveries-inventory.md",
-    "date": "2026-10-21",
-    "company": "Tesla",
-    "concept": "inventory",
-    "terms": [
-      {
-        "slug": "stockout-and-overstock",
-        "id": "ae288f61-d417-47a9-8fd1-f42cd746c4f2",
-        "role": "primary"
-      },
-      {
-        "slug": "inventory",
-        "id": "7d270630-c41f-43b6-a8fa-7cf3ca288815",
-        "role": "related"
-      },
-      {
-        "slug": "lead-time",
-        "id": "fb7cfa34-a0d8-4657-b8cf-07632afc971c",
-        "role": "related"
-      }
-    ],
-    "term_reason": "Days of supply fell as deliveries outran production, moving inventory toward the too-little side.",
-    "figures": [
-      {
-        "value": "464,391",
-        "unit": "vehicles",
-        "label": "total production, third quarter",
-        "source_quote": "Total production(1) 447,450 434,358 408,386 451,758 464,391",
-        "found": true
-      },
-      {
-        "value": "486,532",
-        "unit": "vehicles",
-        "label": "total deliveries, third quarter",
-        "source_quote": "Total deliveries(1) 497,099 418,227 358,023 480,126 486,532",
-        "found": true
-      },
-      {
-        "value": "11",
-        "unit": "days of supply",
-        "label": "global vehicle inventory, third quarter (last column)",
-        "source_quote": "Global vehicle inventory (days of supply)(5) 10 15 27 15 11",
-        "found": true
-      },
-      {
-        "value": "15",
-        "unit": "days of supply",
-        "label": "global vehicle inventory, prior quarter (fourth column)",
-        "source_quote": "Global vehicle inventory (days of supply)(5) 10 15 27 15 11",
-        "found": true
-      }
-    ]
-  },
-  {
-    "file": "content/news/2026-10-22-ebay-layoffs.md",
-    "date": "2026-10-22",
-    "company": "eBay",
-    "concept": "one-time-vs-ongoing",
-    "terms": [
-      {
-        "slug": "reinvestment",
-        "id": "e6767cc4-a652-4760-ba2e-481e217ed4a1",
-        "role": "primary"
-      },
-      {
-        "slug": "fixed-vs-variable-expenses",
-        "id": "d0781e03-9ba6-4796-8cab-df3980f4e61a",
-        "role": "related"
-      },
-      {
-        "slug": "wages-tied-to-productivity",
-        "id": "1d8bcf95-1567-453f-8dab-99c7de4af80c",
-        "role": "related"
-      }
-    ],
-    "term_reason": "The one-time severance buys ongoing savings that eBay says go back into its own plans.",
-    "figures": [
-      {
-        "value": "9%",
-        "unit": "percent",
-        "label": "share of global workforce being cut (approximately)",
-        "source_quote": "a reduction of the Company’s current global workforce by approximately 9%",
-        "found": true
-      },
-      {
-        "value": "$130 million",
-        "unit": "USD",
-        "label": "low end of estimated pre-tax charges",
-        "source_quote": "GAAP pre-tax charges in the range of $130 million to $150 million",
-        "found": true
-      },
-      {
-        "value": "$150 million",
-        "unit": "USD",
-        "label": "high end of estimated pre-tax charges",
-        "source_quote": "GAAP pre-tax charges in the range of $130 million to $150 million",
-        "found": true
-      }
-    ]
-  },
-  {
-    "file": "content/news/2026-10-27-msg-knickerbockers-rangers-spinoff.md",
-    "date": "2026-10-27",
-    "company": "MSG Knickerbockers",
-    "concept": "segment-mix",
-    "terms": [
-      {
-        "slug": "corporation",
-        "id": "01ba872a-d51a-4ce1-b2e9-ce42c3233b79",
-        "role": "primary"
-      },
-      {
-        "slug": "market-segmentation",
-        "id": "a97ed388-c6e1-4dbf-a291-845920ee9b30",
-        "role": "related"
-      },
-      {
-        "slug": "revenue",
-        "id": "e491dbdb-204f-42e7-bba5-af69e2619db8",
-        "role": "related"
-      }
-    ],
-    "term_reason": "A spin-off creates a separate corporation with its own shares, which is the event the item explains.",
-    "figures": [
-      {
-        "value": "$1,153.8 million",
-        "unit": "USD",
-        "label": "combined company revenue, fiscal year ended June 30, 2026; source in thousands ($1,153,822 thousand), converted to millions and rounded",
-        "source_quote": "Revenues $ 1,153,822 $ 337,270",
-        "found": true
-      },
-      {
-        "value": "$337.3 million",
-        "unit": "USD",
-        "label": "revenue in the Distribution of MSGR (Rangers) column; source in thousands ($337,270 thousand), converted to millions and rounded",
-        "source_quote": "Revenues $ 1,153,822 $ 337,270",
-        "found": true
-      }
-    ]
-  },
-  {
-    "file": "content/news/2026-10-28-dropbox-layoffs.md",
-    "date": "2026-10-28",
-    "company": "Dropbox",
-    "concept": "fixed-vs-variable-cost",
-    "terms": [
-      {
-        "slug": "fixed-vs-variable-expenses",
-        "id": "d0781e03-9ba6-4796-8cab-df3980f4e61a",
-        "role": "primary"
-      },
-      {
-        "slug": "service-supply-chain",
-        "id": "38fab827-f325-407c-b8c8-90068ce9b833",
-        "role": "related"
-      },
-      {
-        "slug": "functional-department",
-        "id": "cdebd176-cf9d-41f6-917b-431c6aee68f1",
-        "role": "related"
-      }
-    ],
-    "term_reason": "Salaries are a cost that stays put regardless of sales, which is what the workforce cut shrinks.",
-    "figures": [
-      {
-        "value": "$33 million",
-        "unit": "USD",
-        "label": "high end of estimated cash cost of the cuts (hook and body)",
-        "source_quote": "total cash expenditures of approximately $27 million to $33 million",
-        "found": true
-      },
-      {
-        "value": "9%",
-        "unit": "percent",
-        "label": "global workforce reduction (approximately)",
-        "source_quote": "Dropbox announced a reduction of its global workforce by approximately 9%",
-        "found": true
-      },
-      {
-        "value": "$27 million",
-        "unit": "USD",
-        "label": "low end of estimated cash cost of the cuts",
-        "source_quote": "total cash expenditures of approximately $27 million to $33 million",
-        "found": true
-      }
-    ]
-  },
-  {
-    "file": "content/news/2026-10-29-doordash-instacart-deal.md",
-    "date": "2026-10-29",
-    "company": "DoorDash",
-    "concept": "buying-vs-building-growth",
-    "terms": [
-      {
-        "slug": "make-vs-buy",
-        "id": "78e2cbc0-90d8-4b95-8cfd-27e00badee6d",
-        "role": "primary"
-      },
-      {
-        "slug": "core-competency",
-        "id": "1461f699-9418-4264-8057-586940d7423d",
-        "role": "related"
-      },
-      {
-        "slug": "competitive-advantage",
-        "id": "2c78f734-52a2-479c-b3a9-7d2d720e61ec",
-        "role": "related"
-      }
-    ],
-    "term_reason": "DoorDash chose to buy Instacart's grocery know-how rather than build it, per the release the item cites.",
-    "figures": [
-      {
-        "value": "$17 billion",
-        "unit": "USD",
-        "label": "equity value of the deal (approximately; hook and body)",
-        "source_quote": "or an equity value of approximately $17 billion",
-        "found": true
-      }
-    ]
-  },
-  {
-    "file": "content/news/2026-10-30-coca-cola-pricing-power.md",
-    "date": "2026-10-30",
-    "company": "Coca-Cola",
-    "concept": "pricing-power",
-    "terms": [
-      {
-        "slug": "price-taker-vs-price-maker",
-        "id": "6d9aad49-2516-4c28-bb37-de99649215b4",
-        "role": "primary"
-      },
-      {
-        "slug": "value",
-        "id": "1ef60c52-dbd8-434f-95bd-412b584b0c3a",
-        "role": "related"
-      },
-      {
-        "slug": "substitutes",
-        "id": "aa4498eb-d44c-49c0-bdb9-18beae1e4e56",
-        "role": "related"
-      }
-    ],
-    "term_reason": "Coca-Cola raised prices and still sold more, acting as a business that can set its own price.",
-    "figures": [
-      {
-        "value": "5%",
-        "unit": "percent",
-        "label": "unit case volume growth (hook and body)",
-        "source_quote": "Unit case volume grew 5%, led by India, China, Mexico and Brazil",
-        "found": true
-      },
-      {
-        "value": "$13.4 billion",
-        "unit": "USD",
-        "label": "third-quarter net revenues",
-        "source_quote": "Net revenues grew 7% to $13.4 billion",
-        "found": true
-      },
-      {
-        "value": "24",
-        "unit": "servings",
-        "label": "eight-ounce servings per unit case",
-        "source_quote": "(24 eight-ounce servings)",
-        "found": true
-      },
-      {
-        "value": "eight-ounce",
-        "unit": "fluid ounces",
-        "label": "serving size used to define a unit case",
-        "source_quote": "(24 eight-ounce servings)",
-        "found": true
-      },
-      {
-        "value": "1%",
-        "unit": "percent",
-        "label": "price/mix contribution",
-        "source_quote": "Price/mix grew 1%, primarily driven by pricing actions in the marketplace, partially offset by unfavorable mix",
-        "found": true
-      }
-    ]
-  }
+ {
+  "file": "content/news/2026-08-11-cava-cost-leverage.md",
+  "date": "2026-08-11",
+  "company": "Cava Group",
+  "concept": "fixed-vs-variable-cost",
+  "terms": [
+   {
+    "slug": "economies-of-scale",
+    "id": "936667a3-d44c-4891-8484-4b95c9e281cd",
+    "role": "primary"
+   },
+   {
+    "slug": "fixed-vs-variable-expenses",
+    "id": "d0781e03-9ba6-4796-8cab-df3980f4e61a",
+    "role": "related"
+   },
+   {
+    "slug": "profit-margin",
+    "id": "b8515527-9973-4831-8253-b0f3314bca31",
+    "role": "related"
+   }
+  ],
+  "term_reason": "General and administrative costs fell as a share of revenue as sales grew, the spreading-costs-over-more-sales idea behind economies of scale.",
+  "figures": [
+   {
+    "value": "$368.4 million",
+    "unit": "USD",
+    "label": "second-quarter revenue; source table is in thousands ($368,436 thousand), converted to millions",
+    "source_quote": "Revenue $ 368,436 $ 280,615",
+    "found": true
+   },
+   {
+    "value": "$280.6 million",
+    "unit": "USD",
+    "label": "prior-year second-quarter revenue; source table is in thousands ($280,615 thousand), converted to millions",
+    "source_quote": "Revenue $ 368,436 $ 280,615",
+    "found": true
+   },
+   {
+    "value": "$39.8 million",
+    "unit": "USD",
+    "label": "general and administrative expenses, second quarter",
+    "source_quote": "General and administrative expenses were $39.8 million, or 10.8% of revenue",
+    "found": true
+   },
+   {
+    "value": "$32.1 million",
+    "unit": "USD",
+    "label": "general and administrative expenses, prior-year quarter",
+    "source_quote": "as compared to $32.1 million, or 11.4% of revenue, in the second quarter of fiscal 2025",
+    "found": true
+   },
+   {
+    "value": "10.8%",
+    "unit": "percent",
+    "label": "general and administrative expenses as a share of revenue",
+    "source_quote": "General and administrative expenses were $39.8 million, or 10.8% of revenue",
+    "found": true
+   },
+   {
+    "value": "11.4%",
+    "unit": "percent",
+    "label": "general and administrative expenses as a share of revenue, prior-year quarter",
+    "source_quote": "as compared to $32.1 million, or 11.4% of revenue, in the second quarter of fiscal 2025",
+    "found": true
+   }
+  ]
+ },
+ {
+  "file": "content/news/2026-08-18-home-depot-comparable-sales.md",
+  "date": "2026-08-18",
+  "company": "Home Depot",
+  "concept": "comparable-sales",
+  "terms": [
+   {
+    "slug": "revenue",
+    "id": "e491dbdb-204f-42e7-bba5-af69e2619db8",
+    "role": "primary"
+   },
+   {
+    "slug": "demand",
+    "id": "4fa06f6d-7652-4574-936b-29d8ecdb9492",
+    "role": "related"
+   }
+  ],
+  "term_reason": "The item separates total sales from comparable sales, two ways of counting revenue.",
+  "figures": [
+   {
+    "value": "$47.9 billion",
+    "unit": "USD",
+    "label": "second-quarter sales",
+    "source_quote": "today reported sales of $47.9 billion for the second quarter of fiscal 2026",
+    "found": true
+   },
+   {
+    "value": "5.7%",
+    "unit": "percent",
+    "label": "sales growth year over year",
+    "source_quote": "an increase of $2.6 billion, or 5.7% from the second quarter of fiscal 2025",
+    "found": true
+   },
+   {
+    "value": "1.7%",
+    "unit": "percent",
+    "label": "comparable sales growth",
+    "source_quote": "Comparable sales for the second quarter of fiscal 2026 increased 1.7%",
+    "found": true
+   }
+  ]
+ },
+ {
+  "file": "content/news/2026-08-19-lowes-acquisitions.md",
+  "date": "2026-08-19",
+  "company": "Lowe's",
+  "concept": "buying-vs-building-growth",
+  "terms": [
+   {
+    "slug": "make-vs-buy",
+    "id": "78e2cbc0-90d8-4b95-8cfd-27e00badee6d",
+    "role": "primary"
+   },
+   {
+    "slug": "revenue",
+    "id": "e491dbdb-204f-42e7-bba5-af69e2619db8",
+    "role": "related"
+   },
+   {
+    "slug": "opportunity-cost",
+    "id": "f1c5113c-c79c-4138-9c20-4f427fef2c35",
+    "role": "related"
+   }
+  ],
+  "term_reason": "Lowe's grew by buying two businesses rather than building the capability itself, with acquisition costs called out.",
+  "figures": [
+   {
+    "value": "$26.0 billion",
+    "unit": "USD",
+    "label": "total sales for the quarter",
+    "source_quote": "Total sales for the quarter were $26.0 billion",
+    "found": true
+   },
+   {
+    "value": "0.2%",
+    "unit": "percent",
+    "label": "comparable sales growth",
+    "source_quote": "Comparable sales for the quarter increased 0.2%",
+    "found": true
+   },
+   {
+    "value": "$96 million",
+    "unit": "USD",
+    "label": "pre-tax expenses tied to the acquisitions",
+    "source_quote": "the company recognized $96 million in pre-tax expenses associated with the acquisitions of Foundation Building Materials (FBM) and Artisan Design Group (ADG)",
+    "found": true
+   }
+  ]
+ },
+ {
+  "file": "content/news/2026-08-19-target-traffic.md",
+  "date": "2026-08-19",
+  "company": "Target",
+  "concept": "traffic-vs-ticket",
+  "terms": [
+   {
+    "slug": "purchasing-patterns",
+    "id": "918d2ed8-2fce-479e-b720-749a66ec4121",
+    "role": "primary"
+   },
+   {
+    "slug": "demand",
+    "id": "4fa06f6d-7652-4574-936b-29d8ecdb9492",
+    "role": "related"
+   },
+   {
+    "slug": "revenue",
+    "id": "e491dbdb-204f-42e7-bba5-af69e2619db8",
+    "role": "related"
+   }
+  ],
+  "term_reason": "Growth came from more shopper trips (traffic) rather than bigger baskets, a direct read on how often customers buy.",
+  "figures": [
+   {
+    "value": "$26.5 billion",
+    "unit": "USD",
+    "label": "second-quarter net sales",
+    "source_quote": "Net Sales of $26.5 billion in the second quarter were 5.3 percent higher than last year",
+    "found": true
+   },
+   {
+    "value": "5.3%",
+    "unit": "percent",
+    "label": "net sales growth; source writes 5.3 percent",
+    "source_quote": "Net Sales of $26.5 billion in the second quarter were 5.3 percent higher than last year",
+    "found": true
+   },
+   {
+    "value": "3.8 percent",
+    "unit": "percent",
+    "label": "comparable sales growth",
+    "source_quote": "with comparable sales growth of 3.8 percent driven by a 3.6 percent increase in comparable traffic",
+    "found": true
+   },
+   {
+    "value": "3.6 percent",
+    "unit": "percent",
+    "label": "comparable traffic growth",
+    "source_quote": "with comparable sales growth of 3.8 percent driven by a 3.6 percent increase in comparable traffic",
+    "found": true
+   }
+  ]
+ },
+ {
+  "file": "content/news/2026-08-19-tjx-gross-margin.md",
+  "date": "2026-08-19",
+  "company": "TJX Companies",
+  "concept": "gross-margin",
+  "terms": [
+   {
+    "slug": "profit-margin",
+    "id": "b8515527-9973-4831-8253-b0f3314bca31",
+    "role": "primary"
+   },
+   {
+    "slug": "cost",
+    "id": "cf471bfd-e192-4845-b105-c4c8425bc9f7",
+    "role": "related"
+   },
+   {
+    "slug": "supplier-power",
+    "id": "4c17c06b-8e0e-443c-ab46-b86eb9e75e69",
+    "role": "related"
+   }
+  ],
+  "term_reason": "The item is about the share of each sales dollar TJX kept, with and without a tariff refund.",
+  "figures": [
+   {
+    "value": "$15.2 billion",
+    "unit": "USD",
+    "label": "second-quarter net sales",
+    "source_quote": "Net sales for the second quarter of Fiscal 2027 were $15.2 billion",
+    "found": true
+   },
+   {
+    "value": "33.4%",
+    "unit": "percent",
+    "label": "gross profit margin",
+    "source_quote": "Gross profit margin for the second quarter of Fiscal 2027 was 33.4%",
+    "found": true
+   },
+   {
+    "value": "30.7%",
+    "unit": "percent",
+    "label": "prior-year gross profit margin",
+    "source_quote": "up 2.7 percentage points versus last year\u2019s 30.7%",
+    "found": true
+   },
+   {
+    "value": "2.0 percentage point",
+    "unit": "percentage points",
+    "label": "net benefit from tariff refunds to gross margin",
+    "source_quote": "Excluding a 2.0 percentage point net benefit from tariff refunds, adjusted gross profit margin was 31.4%",
+    "found": true
+   },
+   {
+    "value": "31.4%",
+    "unit": "percent",
+    "label": "adjusted gross profit margin excluding tariff refunds",
+    "source_quote": "Excluding a 2.0 percentage point net benefit from tariff refunds, adjusted gross profit margin was 31.4%",
+    "found": true
+   },
+   {
+    "value": "0.7 percentage points",
+    "unit": "percentage points",
+    "label": "change in adjusted gross profit margin",
+    "source_quote": "adjusted gross profit margin was 31.4%, up 0.7 percentage points versus the prior year",
+    "found": true
+   }
+  ]
+ },
+ {
+  "file": "content/news/2026-08-20-ross-tariff-refund.md",
+  "date": "2026-08-20",
+  "company": "Ross Stores",
+  "concept": "one-time-vs-ongoing",
+  "terms": [
+   {
+    "slug": "profit",
+    "id": "67a319c2-3ca6-4000-aeb6-30909d3968fa",
+    "role": "primary"
+   },
+   {
+    "slug": "revenue-vs-profit",
+    "id": "7273d785-62d3-4a5c-b0b7-6e2d569a33ba",
+    "role": "related"
+   }
+  ],
+  "term_reason": "A one-time tariff refund lifted reported profit, so the item is about what made up profit rather than sales.",
+  "figures": [
+   {
+    "value": "13%",
+    "unit": "percent",
+    "label": "second-quarter total sales growth",
+    "source_quote": "Total sales for the second quarter of fiscal 2026 increased 13% versus last year",
+    "found": true
+   },
+   {
+    "value": "10%",
+    "unit": "percent",
+    "label": "comparable store sales growth",
+    "source_quote": "with comparable store sales up a very strong 10%, primarily driven by customer traffic",
+    "found": true
+   },
+   {
+    "value": "$253 million",
+    "unit": "USD",
+    "label": "IEEPA tariff refunds included in operating profit (approximately)",
+    "source_quote": "which includes approximately $253 million from IEEPA tariff refunds",
+    "found": true
+   },
+   {
+    "value": "$0.60",
+    "unit": "USD per share",
+    "label": "earnings per share benefit from tariff refunds (approximately)",
+    "source_quote": "which includes an approximate $0.60 per share benefit from the tariff refunds",
+    "found": true
+   },
+   {
+    "value": "$2.66",
+    "unit": "USD per share",
+    "label": "reported second-quarter earnings per share",
+    "source_quote": "Earnings per share for the second quarter were $2.66",
+    "found": true
+   }
+  ]
+ },
+ {
+  "file": "content/news/2026-08-20-spotify-buyback.md",
+  "date": "2026-08-20",
+  "company": "Spotify Technology",
+  "concept": "dividends-and-buybacks",
+  "terms": [
+   {
+    "slug": "share-buyback",
+    "id": "news:share-buyback",
+    "role": "primary"
+   },
+   {
+    "slug": "dividend",
+    "id": "99c92ab2-6d41-4238-b387-2e6e746f3fc6",
+    "role": "related"
+   },
+   {
+    "slug": "reinvestment",
+    "id": "e6767cc4-a652-4760-ba2e-481e217ed4a1",
+    "role": "related"
+   }
+  ],
+  "term_reason": "The item is a share repurchase; dividends are the other way a company hands cash back.",
+  "figures": [
+   {
+    "value": "$1.5 billion",
+    "unit": "USD",
+    "label": "increase to share repurchase program",
+    "source_quote": "has approved an increase in its share repurchase program by an additional $1.5 billion",
+    "found": true
+   },
+   {
+    "value": "$723 million",
+    "unit": "USD",
+    "label": "amount remaining under the existing program",
+    "source_quote": "With $723 million remaining under the current repurchase program",
+    "found": true
+   },
+   {
+    "value": "$2.223 billion",
+    "unit": "USD",
+    "label": "total authorization after the increase (approximately)",
+    "source_quote": "the total authorization under the share repurchase program to approximately $2.223 billion",
+    "found": true
+   }
+  ]
+ },
+ {
+  "file": "content/news/2026-08-20-walmart-segments.md",
+  "date": "2026-08-20",
+  "company": "Walmart",
+  "concept": "segment-mix",
+  "terms": [
+   {
+    "slug": "customer-vs-consumer",
+    "id": "98d3b1ed-fde3-4dee-81da-b7e6a635cc94",
+    "role": "primary"
+   },
+   {
+    "slug": "revenue",
+    "id": "e491dbdb-204f-42e7-bba5-af69e2619db8",
+    "role": "related"
+   },
+   {
+    "slug": "market-segmentation",
+    "id": "a97ed388-c6e1-4dbf-a291-845920ee9b30",
+    "role": "related"
+   }
+  ],
+  "term_reason": "Walmart's advertising arm sells to brands (customers) to reach shoppers (consumers), a different buyer than its stores serve.",
+  "figures": [
+   {
+    "value": "5.9%",
+    "unit": "percent",
+    "label": "revenue growth",
+    "source_quote": "Revenue of $187.9 billion, up 5.9%",
+    "found": true
+   },
+   {
+    "value": "2.6%",
+    "unit": "percent",
+    "label": "Walmart US comparable sales growth",
+    "source_quote": "Walmart U.S. comp sales 2 grew 2.6%",
+    "found": true
+   },
+   {
+    "value": "23%",
+    "unit": "percent",
+    "label": "global e-commerce growth",
+    "source_quote": "Global eCommerce sales grew 23%",
+    "found": true
+   },
+   {
+    "value": "43%",
+    "unit": "percent",
+    "label": "Walmart Connect growth excluding VIZIO",
+    "source_quote": "including 43% increase in Walmart Connect (ex-VIZIO)",
+    "found": true
+   }
+  ]
+ },
+ {
+  "file": "content/news/2026-08-25-dicks-sporting-goods-segment-mix.md",
+  "date": "2026-08-25",
+  "company": "Dick's Sporting Goods",
+  "concept": "segment-mix",
+  "terms": [
+   {
+    "slug": "target-market",
+    "id": "993cfed6-bbaf-4e87-ab4d-03e1a1652ec8",
+    "role": "primary"
+   },
+   {
+    "slug": "demand",
+    "id": "4fa06f6d-7652-4574-936b-29d8ecdb9492",
+    "role": "related"
+   },
+   {
+    "slug": "competition-and-market-share",
+    "id": "fc0b8cc4-013e-46d1-b941-f67dc73c47fc",
+    "role": "related"
+   }
+  ],
+  "term_reason": "Dick's and Foot Locker sell into different customer groups, and the footwear-heavy one fell while the other grew.",
+  "figures": [
+   {
+    "value": "4.9%",
+    "unit": "percent",
+    "label": "DICK'S Business comparable sales growth",
+    "source_quote": "DICK\u2019S Business delivered 4.9% comp sales growth",
+    "found": true
+   },
+   {
+    "value": "3.6%",
+    "unit": "percent",
+    "label": "Foot Locker Business comparable sales decline (pro forma)",
+    "source_quote": "Proforma comps for the Foot Locker Business (C) declined 3.6%, impacted by challenging conditions in the athletic footwear marketplace",
+    "found": true
+   }
+  ]
+ },
+ {
+  "file": "content/news/2026-08-26-abercrombie-segment-mix.md",
+  "date": "2026-08-26",
+  "company": "Abercrombie & Fitch",
+  "concept": "segment-mix",
+  "terms": [
+   {
+    "slug": "market-segmentation",
+    "id": "a97ed388-c6e1-4dbf-a291-845920ee9b30",
+    "role": "primary"
+   },
+   {
+    "slug": "target-market",
+    "id": "993cfed6-bbaf-4e87-ab4d-03e1a1652ec8",
+    "role": "related"
+   }
+  ],
+  "term_reason": "One parent runs two brands aimed at different shoppers, and their sales grew at different rates.",
+  "figures": [
+   {
+    "value": "two",
+    "unit": "count",
+    "label": "number of brands (headline); source says 'Both brands' rather than 'two'",
+    "source_quote": "Both brands achieved record second quarter net sales",
+    "found": true
+   },
+   {
+    "value": "$1.3 billion",
+    "unit": "USD",
+    "label": "record second-quarter net sales",
+    "source_quote": "Net sales of $1.3 billion, up 5% as compared to last year",
+    "found": true
+   },
+   {
+    "value": "5%",
+    "unit": "percent",
+    "label": "net sales growth",
+    "source_quote": "Net sales of $1.3 billion, up 5% as compared to last year",
+    "found": true
+   },
+   {
+    "value": "8%",
+    "unit": "percent",
+    "label": "Abercrombie brands sales growth",
+    "source_quote": "led by Abercrombie brands up 8%, with Hollister up 2%",
+    "found": true
+   },
+   {
+    "value": "2%",
+    "unit": "percent",
+    "label": "Hollister sales growth",
+    "source_quote": "led by Abercrombie brands up 8%, with Hollister up 2%",
+    "found": true
+   }
+  ]
+ },
+ {
+  "file": "content/news/2026-08-26-kohls-comparable-sales.md",
+  "date": "2026-08-26",
+  "company": "Kohl's",
+  "concept": "comparable-sales",
+  "terms": [
+   {
+    "slug": "demand",
+    "id": "4fa06f6d-7652-4574-936b-29d8ecdb9492",
+    "role": "primary"
+   },
+   {
+    "slug": "revenue",
+    "id": "e491dbdb-204f-42e7-bba5-af69e2619db8",
+    "role": "related"
+   }
+  ],
+  "term_reason": "With total and comparable sales down by the same amount, the item reads as softer demand at existing stores.",
+  "figures": [
+   {
+    "value": "$3.3 billion",
+    "unit": "USD",
+    "label": "second-quarter net sales",
+    "source_quote": "Net sales decreased 0.9% year-over-year, to $3.3 billion, with comparable sales also down 0.9%",
+    "found": true
+   },
+   {
+    "value": "0.9%",
+    "unit": "percent",
+    "label": "net sales decline",
+    "source_quote": "Net sales decreased 0.9% year-over-year, to $3.3 billion",
+    "found": true
+   },
+   {
+    "value": "0.9%",
+    "unit": "percent",
+    "label": "comparable sales decline (also down 0.9%)",
+    "source_quote": "with comparable sales also down 0.9%",
+    "found": true
+   }
+  ]
+ },
+ {
+  "file": "content/news/2026-09-02-yum-brands-pizza-hut-sale.md",
+  "date": "2026-09-02",
+  "company": "Yum Brands",
+  "concept": "segment-mix",
+  "terms": [
+   {
+    "slug": "core-competency",
+    "id": "1461f699-9418-4264-8057-586940d7423d",
+    "role": "primary"
+   },
+   {
+    "slug": "trade-off",
+    "id": "e52c669d-32ae-41bc-8e3d-251b847d2e25",
+    "role": "related"
+   },
+   {
+    "slug": "market-segmentation",
+    "id": "a97ed388-c6e1-4dbf-a291-845920ee9b30",
+    "role": "related"
+   }
+  ],
+  "term_reason": "Selling Pizza Hut leaves Yum with fewer brands; the item asks what a parent keeps when it narrows to some businesses.",
+  "figures": [
+   {
+    "value": "$1.5 billion",
+    "unit": "USD",
+    "label": "approximate price for Pizza Hut outside mainland China",
+    "source_quote": "to LongRange Capital (\u201cLongRange\u201d) for approximately $1.5 billion, subject to certain adjustments",
+    "found": true
+   },
+   {
+    "value": "two",
+    "unit": "count",
+    "label": "number of Pizza Hut sale transactions",
+    "source_quote": "completes Yum!\u2019s sale of Pizza Hut through two separate transactions for $2.7 billion in the aggregate",
+    "found": true
+   },
+   {
+    "value": "$2.7 billion",
+    "unit": "USD",
+    "label": "aggregate proceeds across both transactions",
+    "source_quote": "completes Yum!\u2019s sale of Pizza Hut through two separate transactions for $2.7 billion in the aggregate",
+    "found": true
+   },
+   {
+    "value": "44,000",
+    "unit": "restaurants",
+    "label": "restaurant count (more than)",
+    "source_quote": "franchise or operate more than 44,000 restaurants in 151 countries and territories",
+    "found": true
+   }
+  ]
+ },
+ {
+  "file": "content/news/2026-09-03-five-below-comparable-sales.md",
+  "date": "2026-09-03",
+  "company": "Five Below",
+  "concept": "comparable-sales",
+  "terms": [
+   {
+    "slug": "revenue",
+    "id": "e491dbdb-204f-42e7-bba5-af69e2619db8",
+    "role": "primary"
+   },
+   {
+    "slug": "capital",
+    "id": "80353384-b0d5-48cb-bb1a-39245a29acee",
+    "role": "related"
+   },
+   {
+    "slug": "demand",
+    "id": "4fa06f6d-7652-4574-936b-29d8ecdb9492",
+    "role": "related"
+   }
+  ],
+  "term_reason": "Total sales grew from both new stores and existing ones, the two sources of revenue the item separates.",
+  "figures": [
+   {
+    "value": "double digits",
+    "unit": "percent",
+    "label": "comparable sales growth described as double-digit (hook)",
+    "source_quote": "double-digit comparable sales growth for the past five quarters",
+    "found": true
+   },
+   {
+    "value": "five",
+    "unit": "quarters",
+    "label": "number of straight quarters of double-digit comparable growth (hook)",
+    "source_quote": "double-digit comparable sales growth for the past five quarters",
+    "found": true
+   },
+   {
+    "value": "$1.26 billion",
+    "unit": "USD",
+    "label": "second-quarter net sales",
+    "source_quote": "Net sales increased by 22.9% to $1.26 billion",
+    "found": true
+   },
+   {
+    "value": "22.9%",
+    "unit": "percent",
+    "label": "net sales growth",
+    "source_quote": "Net sales increased by 22.9% to $1.26 billion",
+    "found": true
+   },
+   {
+    "value": "14.1%",
+    "unit": "percent",
+    "label": "comparable sales growth",
+    "source_quote": "comparable sales increased by 14.1%",
+    "found": true
+   },
+   {
+    "value": "2,022",
+    "unit": "stores",
+    "label": "store count at quarter end",
+    "source_quote": "ended the quarter with 2,022 stores in 46 states",
+    "found": true
+   }
+  ]
+ },
+ {
+  "file": "content/news/2026-09-04-lululemon-gross-margin.md",
+  "date": "2026-09-04",
+  "company": "Lululemon",
+  "concept": "gross-margin",
+  "terms": [
+   {
+    "slug": "cost",
+    "id": "cf471bfd-e192-4845-b105-c4c8425bc9f7",
+    "role": "primary"
+   },
+   {
+    "slug": "profit-margin",
+    "id": "b8515527-9973-4831-8253-b0f3314bca31",
+    "role": "related"
+   },
+   {
+    "slug": "supply-shifters",
+    "id": "b7e1138f-1684-435d-b0b9-ef7196b86ba6",
+    "role": "related"
+   }
+  ],
+  "term_reason": "Tariff refunds lowered cost of goods sold, which is what lifted the margin while sales fell.",
+  "figures": [
+   {
+    "value": "4%",
+    "unit": "percent",
+    "label": "net revenue decline",
+    "source_quote": "Net revenue decreased 4% to $2.4 billion",
+    "found": true
+   },
+   {
+    "value": "$2.4 billion",
+    "unit": "USD",
+    "label": "second-quarter net revenue",
+    "source_quote": "Net revenue decreased 4% to $2.4 billion",
+    "found": true
+   },
+   {
+    "value": "60.5%",
+    "unit": "percent",
+    "label": "gross margin",
+    "source_quote": "gross margin increased 200 basis points to 60.5%",
+    "found": true
+   },
+   {
+    "value": "$134.5 million",
+    "unit": "USD",
+    "label": "tariff refunds",
+    "source_quote": "This includes $134.5 million of tariff refunds (1) which increased gross margin by 560 basis points",
+    "found": true
+   }
+  ]
+ },
+ {
+  "file": "content/news/2026-09-08-chime-stride-bank.md",
+  "date": "2026-09-08",
+  "company": "Chime",
+  "concept": "buying-vs-building-growth",
+  "terms": [
+   {
+    "slug": "vertical-integration",
+    "id": "90880e27-d8c8-47ad-ab92-78fc2f7c5be7",
+    "role": "primary"
+   },
+   {
+    "slug": "make-vs-buy",
+    "id": "78e2cbc0-90d8-4b95-8cfd-27e00badee6d",
+    "role": "related"
+   },
+   {
+    "slug": "supplier-power",
+    "id": "4c17c06b-8e0e-443c-ab46-b86eb9e75e69",
+    "role": "related"
+   }
+  ],
+  "term_reason": "Chime is buying the partner bank it relied on, owning a step it used to buy from someone else.",
+  "figures": [
+   {
+    "value": "$590 million",
+    "unit": "USD",
+    "label": "cash purchase price for Stride Bank",
+    "source_quote": "to acquire Stride Bank, N.A. (\u201cStride\u201d) for $590 million in cash",
+    "found": true
+   },
+   {
+    "value": "seven years",
+    "unit": "years",
+    "label": "length of the bank partnership (more than)",
+    "source_quote": "has been Chime\u2019s bank partner for more than seven years",
+    "found": true
+   }
+  ]
+ },
+ {
+  "file": "content/news/2026-09-09-jersey-mikes-new-stores.md",
+  "date": "2026-09-09",
+  "company": "Jersey Mike's Subs",
+  "concept": "comparable-sales",
+  "terms": [
+   {
+    "slug": "purchasing-patterns",
+    "id": "918d2ed8-2fce-479e-b720-749a66ec4121",
+    "role": "primary"
+   },
+   {
+    "slug": "capital",
+    "id": "80353384-b0d5-48cb-bb1a-39245a29acee",
+    "role": "related"
+   },
+   {
+    "slug": "revenue",
+    "id": "e491dbdb-204f-42e7-bba5-af69e2619db8",
+    "role": "related"
+   }
+  ],
+  "term_reason": "Existing-shop growth came mostly from more transactions, alongside a wave of new shops.",
+  "figures": [
+   {
+    "value": "83",
+    "unit": "stores",
+    "label": "new stores opened in the quarter",
+    "source_quote": "Opened 83 new stores, driving net unit growth of 8.1% year over year",
+    "found": true
+   },
+   {
+    "value": "10%",
+    "unit": "percent",
+    "label": "systemwide sales growth",
+    "source_quote": "Systemwide sales increased 10% year over year to $1.210 billion",
+    "found": true
+   },
+   {
+    "value": "2.3%",
+    "unit": "percent",
+    "label": "same-store sales growth",
+    "source_quote": "Same-store sales increased 2.3%, primarily driven by transaction growth",
+    "found": true
+   }
+  ]
+ },
+ {
+  "file": "content/news/2026-09-10-bjs-wholesale-settlement.md",
+  "date": "2026-09-10",
+  "company": "BJ's Wholesale Club",
+  "concept": "one-time-vs-ongoing",
+  "terms": [
+   {
+    "slug": "interchange",
+    "id": "53285a2f-810a-441e-845c-93e6b3377ba0",
+    "role": "primary"
+   },
+   {
+    "slug": "merchant-fees",
+    "id": "8c421e42-d8fd-44f0-b12d-2fc6d2718d1a",
+    "role": "related"
+   },
+   {
+    "slug": "profit",
+    "id": "67a319c2-3ca6-4000-aeb6-30909d3968fa",
+    "role": "related"
+   }
+  ],
+  "term_reason": "The settlement was over interchange fees, the core piece of what a merchant pays per card swipe.",
+  "figures": [
+   {
+    "value": "$240 million",
+    "unit": "USD",
+    "label": "one-time pre-tax benefit, net of legal fees (approximately)",
+    "source_quote": "resulting in a one-time pre-tax benefit of approximately $240 million, net of associated legal fees",
+    "found": true
+   }
+  ]
+ },
+ {
+  "file": "content/news/2026-09-11-reformation-active-customers.md",
+  "date": "2026-09-11",
+  "company": "Reformation",
+  "concept": "traffic-vs-ticket",
+  "terms": [
+   {
+    "slug": "customer-lifetime-value",
+    "id": "262fdc1a-c6ff-46a7-82e5-903e8fc12b86",
+    "role": "primary"
+   },
+   {
+    "slug": "customer-loyalty-retention",
+    "id": "13171d18-e3a2-4762-a062-8047b495c524",
+    "role": "related"
+   },
+   {
+    "slug": "purchasing-patterns",
+    "id": "918d2ed8-2fce-479e-b720-749a66ec4121",
+    "role": "related"
+   }
+  ],
+  "term_reason": "New customers start out spending less, so the item invites thinking about what a customer is worth over time.",
+  "figures": [
+   {
+    "value": "21.2%",
+    "unit": "percent",
+    "label": "direct-to-consumer net revenue growth",
+    "source_quote": "DTC net revenue grew 21.2% to $135.3 million",
+    "found": true
+   },
+   {
+    "value": "22.9%",
+    "unit": "percent",
+    "label": "increase in active customers",
+    "source_quote": "primarily driven by a 22.9% increase in Active Customers",
+    "found": true
+   },
+   {
+    "value": "1.4%",
+    "unit": "percent",
+    "label": "decline in direct-to-consumer net revenue per customer",
+    "source_quote": "partially offset by a 1.4% decline in DTC Net Revenue per Customer",
+    "found": true
+   }
+  ]
+ },
+ {
+  "file": "content/news/2026-09-14-dave-and-busters-game-food-mix.md",
+  "date": "2026-09-14",
+  "company": "Dave & Buster's Entertainment",
+  "concept": "gross-margin",
+  "terms": [
+   {
+    "slug": "profit-margin",
+    "id": "b8515527-9973-4831-8253-b0f3314bca31",
+    "role": "primary"
+   },
+   {
+    "slug": "cost",
+    "id": "cf471bfd-e192-4845-b105-c4c8425bc9f7",
+    "role": "related"
+   }
+  ],
+  "term_reason": "Food and games keep different shares of each sale, so the mix shift changes what the company keeps.",
+  "figures": [
+   {
+    "value": "$332.6 million",
+    "unit": "USD",
+    "label": "entertainment revenues, second quarter",
+    "source_quote": "Entertainment revenues $ 332.6 61.1 % $ 364.5",
+    "found": true
+   },
+   {
+    "value": "$211.5 million",
+    "unit": "USD",
+    "label": "food and beverage revenues, second quarter",
+    "source_quote": "Food and beverage revenues 211.5 38.9 % 192.9",
+    "found": true
+   },
+   {
+    "value": "9.2%",
+    "unit": "percent",
+    "label": "cost of entertainment as a share of entertainment revenue",
+    "source_quote": "Cost of entertainment 30.7 9.2 %",
+    "found": true
+   },
+   {
+    "value": "24.8%",
+    "unit": "percent",
+    "label": "cost of food and beverage as a share of food and beverage revenue",
+    "source_quote": "Cost of food and beverage 52.5 24.8 %",
+    "found": true
+   }
+  ]
+ },
+ {
+  "file": "content/news/2026-09-16-lennar-incentives.md",
+  "date": "2026-09-16",
+  "company": "Lennar",
+  "concept": "pricing-power",
+  "terms": [
+   {
+    "slug": "price-taker-vs-price-maker",
+    "id": "6d9aad49-2516-4c28-bb37-de99649215b4",
+    "role": "primary"
+   },
+   {
+    "slug": "incentives",
+    "id": "ff39df63-b21b-4e46-ba5e-7299e184de4d",
+    "role": "related"
+   },
+   {
+    "slug": "demand",
+    "id": "4fa06f6d-7652-4574-936b-29d8ecdb9492",
+    "role": "related"
+   }
+  ],
+  "term_reason": "Lennar says it cut effective prices to keep homes selling, letting the market set what buyers would pay.",
+  "figures": [
+   {
+    "value": "12%",
+    "unit": "percent",
+    "label": "incentives reflected in average sales price (hook, rounded; source says approximately 12.0%)",
+    "source_quote": "reflecting approximately 12.0% in incentives",
+    "found": true
+   },
+   {
+    "value": "$372,000",
+    "unit": "USD",
+    "label": "average sales price of homes delivered",
+    "source_quote": "The average sales price of homes delivered was $372,000 in the third quarter of 2026",
+    "found": true
+   },
+   {
+    "value": "$383,000",
+    "unit": "USD",
+    "label": "prior-year average sales price",
+    "source_quote": "compared to $383,000 in the third quarter of 2025",
+    "found": true
+   },
+   {
+    "value": "12.0%",
+    "unit": "percent",
+    "label": "incentives reflected in average sales price (body; approximately)",
+    "source_quote": "reflecting approximately 12.0% in incentives",
+    "found": true
+   }
+  ]
+ },
+ {
+  "file": "content/news/2026-09-18-cato-store-closings.md",
+  "date": "2026-09-18",
+  "company": "Cato",
+  "concept": "fixed-vs-variable-cost",
+  "terms": [
+   {
+    "slug": "economies-of-scale",
+    "id": "936667a3-d44c-4891-8484-4b95c9e281cd",
+    "role": "primary"
+   },
+   {
+    "slug": "trade-off",
+    "id": "e52c669d-32ae-41bc-8e3d-251b847d2e25",
+    "role": "related"
+   }
+  ],
+  "term_reason": "Closing stores shrinks the base that fixed costs are spread over, the flip side of economies of scale.",
+  "figures": [
+   {
+    "value": "120",
+    "unit": "stores",
+    "label": "total planned store closures this fiscal year (approximately)",
+    "source_quote": "bringing total planned stores closures to approximately 120 stores in fiscal 2026",
+    "found": true
+   },
+   {
+    "value": "70",
+    "unit": "stores",
+    "label": "additional stores added to the closing list (approximately)",
+    "source_quote": "plan to close approximately 70 additional underperforming stores",
+    "found": true
+   },
+   {
+    "value": "one more year",
+    "unit": "years",
+    "label": "past practice of renewing marginal stores; source says 'an additional year'",
+    "source_quote": "marginal stores were renewed for an additional year to give the store more time",
+    "found": true
+   }
+  ]
+ },
+ {
+  "file": "content/news/2026-09-21-amc-entertainment-attendance.md",
+  "date": "2026-09-21",
+  "company": "AMC Entertainment",
+  "concept": "traffic-vs-ticket",
+  "terms": [
+   {
+    "slug": "capacity",
+    "id": "31e29b30-5fa5-43ee-b72d-5f8b926208a9",
+    "role": "primary"
+   },
+   {
+    "slug": "demand",
+    "id": "4fa06f6d-7652-4574-936b-29d8ecdb9492",
+    "role": "related"
+   },
+   {
+    "slug": "impulse-buying",
+    "id": "8c0e75da-beb4-4a17-a6dd-d0ec163ca152",
+    "role": "related"
+   }
+  ],
+  "term_reason": "Revenue rose mainly because more seats were filled, the unsold-seats-can't-be-stored idea behind capacity.",
+  "figures": [
+   {
+    "value": "35.9%",
+    "unit": "percent",
+    "label": "attendance growth",
+    "source_quote": "Attendance (in thousands) 58,203 42,840 15,363 35.9 %",
+    "found": true
+   },
+   {
+    "value": "42.2%",
+    "unit": "percent",
+    "label": "revenue growth",
+    "source_quote": "Company consolidated total revenue $ 1,334.8 $ 937.2 $ 397.6 42.2 %",
+    "found": true
+   },
+   {
+    "value": "$1,334.8 million",
+    "unit": "USD",
+    "label": "company consolidated total revenue, two months ended August 31",
+    "source_quote": "Company consolidated total revenue $ 1,334.8 $ 937.2",
+    "found": true
+   },
+   {
+    "value": "$22.93",
+    "unit": "USD",
+    "label": "total revenue per patron",
+    "source_quote": "Total revenue per patron $ 22.93 $ 21.88 $ 1.05 4.8 %",
+    "found": true
+   },
+   {
+    "value": "4.8%",
+    "unit": "percent",
+    "label": "growth in total revenue per patron",
+    "source_quote": "Total revenue per patron $ 22.93 $ 21.88 $ 1.05 4.8 %",
+    "found": true
+   }
+  ]
+ },
+ {
+  "file": "content/news/2026-09-22-beyond-meat-trademark-judgment.md",
+  "date": "2026-09-22",
+  "company": "Beyond Meat",
+  "concept": "one-time-vs-ongoing",
+  "terms": [
+   {
+    "slug": "commodity-vs-differentiated-products",
+    "id": "ce4be994-e234-4cd5-94fd-2b7a8db8827a",
+    "role": "primary"
+   },
+   {
+    "slug": "profit",
+    "id": "67a319c2-3ca6-4000-aeb6-30909d3968fa",
+    "role": "related"
+   }
+  ],
+  "term_reason": "The case turns on words many plant-based brands use, which raises how products set themselves apart.",
+  "figures": [
+   {
+    "value": "$37,500",
+    "unit": "USD",
+    "label": "actual damages after the judge's reduction",
+    "source_quote": "The Court reduced the jury award of actual damages from $23.5 million to $37,500",
+    "found": true
+   },
+   {
+    "value": "$23.5 million",
+    "unit": "USD",
+    "label": "original jury award of actual damages",
+    "source_quote": "The Court reduced the jury award of actual damages from $23.5 million to $37,500",
+    "found": true
+   },
+   {
+    "value": "$15.4 million",
+    "unit": "USD",
+    "label": "disgorgement of profits the court kept",
+    "source_quote": "accepted the jury\u2019s finding of $15.4 million in disgorgement of the Company\u2019s profits",
+    "found": true
+   }
+  ]
+ },
+ {
+  "file": "content/news/2026-09-23-royal-caribbean-sandals-stake.md",
+  "date": "2026-09-23",
+  "company": "Royal Caribbean Group",
+  "concept": "buying-vs-building-growth",
+  "terms": [
+   {
+    "slug": "trade-off",
+    "id": "e52c669d-32ae-41bc-8e3d-251b847d2e25",
+    "role": "primary"
+   },
+   {
+    "slug": "opportunity-cost",
+    "id": "f1c5113c-c79c-4138-9c20-4f427fef2c35",
+    "role": "related"
+   },
+   {
+    "slug": "core-competency",
+    "id": "1461f699-9418-4264-8057-586940d7423d",
+    "role": "related"
+   }
+  ],
+  "term_reason": "Buying a half stake trades full control for speed, the trade-off the concept paragraph names.",
+  "figures": [
+   {
+    "value": "$3 billion",
+    "unit": "USD",
+    "label": "price for the stake (approximately)",
+    "source_quote": "will acquire a 50% equity interest in Sandals and Beaches Resorts for approximately $3 billion",
+    "found": true
+   },
+   {
+    "value": "half / 50%",
+    "unit": "percent",
+    "label": "equity stake acquired (headline and hook say half; body says 50%)",
+    "source_quote": "will acquire a 50% equity interest in Sandals and Beaches Resorts for approximately $3 billion",
+    "found": true
+   }
+  ]
+ },
+ {
+  "file": "content/news/2026-09-24-starbucks-store-closings.md",
+  "date": "2026-09-24",
+  "company": "Starbucks",
+  "concept": "fixed-vs-variable-cost",
+  "terms": [
+   {
+    "slug": "economies-of-scale",
+    "id": "936667a3-d44c-4891-8484-4b95c9e281cd",
+    "role": "primary"
+   },
+   {
+    "slug": "cost",
+    "id": "cf471bfd-e192-4845-b105-c4c8425bc9f7",
+    "role": "related"
+   },
+   {
+    "slug": "trade-off",
+    "id": "e52c669d-32ae-41bc-8e3d-251b847d2e25",
+    "role": "related"
+   }
+  ],
+  "term_reason": "Each store carries costs that don't shrink with sales, so fewer, busier stores spread them further.",
+  "figures": [
+   {
+    "value": "$300 million",
+    "unit": "USD",
+    "label": "expected restructuring charges (approximately)",
+    "source_quote": "Of the approximately $300 million of restructuring charges to be incurred",
+    "found": true
+   },
+   {
+    "value": "250",
+    "unit": "coffeehouses",
+    "label": "planned North American closures (approximately)",
+    "source_quote": "This is based on approximately 250 closures in North America",
+    "found": true
+   },
+   {
+    "value": "18,000",
+    "unit": "coffeehouses",
+    "label": "North America coffeehouse count (more than)",
+    "source_quote": "approximately 1% of its more than 18,000 North America coffeehouses",
+    "found": true
+   }
+  ]
+ },
+ {
+  "file": "content/news/2026-09-25-costco-comparable-sales-gas.md",
+  "date": "2026-09-25",
+  "company": "Costco",
+  "concept": "comparable-sales",
+  "terms": [
+   {
+    "slug": "commodity-vs-differentiated-products",
+    "id": "ce4be994-e234-4cd5-94fd-2b7a8db8827a",
+    "role": "primary"
+   },
+   {
+    "slug": "price",
+    "id": "971424f5-ccbb-41ef-9f17-e0b79b02d585",
+    "role": "related"
+   },
+   {
+    "slug": "price-taker-vs-price-maker",
+    "id": "6d9aad49-2516-4c28-bb37-de99649215b4",
+    "role": "related"
+   }
+  ],
+  "term_reason": "Gasoline is a commodity whose price swings can move comparable sales regardless of how much people buy.",
+  "figures": [
+   {
+    "value": "10.7%",
+    "unit": "percent",
+    "label": "US comparable sales growth, 16-week fourth quarter (first column)",
+    "source_quote": "Adjusted* Adjusted* U.S. 10.7% 7.2% 8.2% 6.6%",
+    "found": true
+   },
+   {
+    "value": "7.2%",
+    "unit": "percent",
+    "label": "US comparable sales growth excluding gasoline prices and foreign exchange (adjusted column)",
+    "source_quote": "Adjusted* Adjusted* U.S. 10.7% 7.2% 8.2% 6.6%",
+    "found": true
+   }
+  ]
+ },
+ {
+  "file": "content/news/2026-09-28-vail-resorts-pass-sales.md",
+  "date": "2026-09-28",
+  "company": "Vail Resorts",
+  "concept": "traffic-vs-ticket",
+  "terms": [
+   {
+    "slug": "price",
+    "id": "971424f5-ccbb-41ef-9f17-e0b79b02d585",
+    "role": "primary"
+   },
+   {
+    "slug": "purchasing-patterns",
+    "id": "918d2ed8-2fce-479e-b720-749a66ec4121",
+    "role": "related"
+   },
+   {
+    "slug": "value",
+    "id": "1ef60c52-dbd8-434f-95bd-412b584b0c3a",
+    "role": "related"
+   }
+  ],
+  "term_reason": "Dollars fell less than units, so the average price per pass sold went up as buyers leaned toward unlimited passes.",
+  "figures": [
+   {
+    "value": "12%",
+    "unit": "percent",
+    "label": "decline in pass product units sold (approximately)",
+    "source_quote": "Pass product units sold through September 18, 2026 for the upcoming North American ski season decreased approximately 12%",
+    "found": true
+   },
+   {
+    "value": "6%",
+    "unit": "percent",
+    "label": "decline in pass sales dollars (approximately)",
+    "source_quote": "inclusive of sales and admissions taxes, decreased approximately 6%",
+    "found": true
+   }
+  ]
+ },
+ {
+  "file": "content/news/2026-09-29-alaska-air-group-revenue-mix.md",
+  "date": "2026-09-29",
+  "company": "Alaska Air Group",
+  "concept": "segment-mix",
+  "terms": [
+   {
+    "slug": "market-segmentation",
+    "id": "a97ed388-c6e1-4dbf-a291-845920ee9b30",
+    "role": "primary"
+   },
+   {
+    "slug": "customer-loyalty-retention",
+    "id": "13171d18-e3a2-4762-a062-8047b495c524",
+    "role": "related"
+   },
+   {
+    "slug": "card-rewards",
+    "id": "6d4e5675-7475-414c-ad1a-e0da64b13c7b",
+    "role": "related"
+   }
+  ],
+  "term_reason": "Premium seats, the loyalty program and cargo serve different buyer groups than the main cabin.",
+  "figures": [
+   {
+    "value": "53%",
+    "unit": "percent",
+    "label": "share of revenue from outside the main cabin",
+    "source_quote": "with a goal to grow that mix from 53% today to 60% over time",
+    "found": true
+   },
+   {
+    "value": "five points",
+    "unit": "percentage points",
+    "label": "increase in revenue share outside the main cabin",
+    "source_quote": "Increased revenue outside the main cabin by five points in two years",
+    "found": true
+   },
+   {
+    "value": "two years",
+    "unit": "years",
+    "label": "period over which the share rose five points",
+    "source_quote": "Increased revenue outside the main cabin by five points in two years",
+    "found": true
+   },
+   {
+    "value": "60%",
+    "unit": "percent",
+    "label": "goal for share of revenue outside the main cabin, over time",
+    "source_quote": "with a goal to grow that mix from 53% today to 60% over time",
+    "found": true
+   }
+  ]
+ },
+ {
+  "file": "content/news/2026-09-30-hormel-foods-brakebush-acquisition.md",
+  "date": "2026-09-30",
+  "company": "Hormel Foods",
+  "concept": "buying-vs-building-growth",
+  "terms": [
+   {
+    "slug": "capital",
+    "id": "80353384-b0d5-48cb-bb1a-39245a29acee",
+    "role": "primary"
+   },
+   {
+    "slug": "make-vs-buy",
+    "id": "78e2cbc0-90d8-4b95-8cfd-27e00badee6d",
+    "role": "related"
+   },
+   {
+    "slug": "vertical-integration",
+    "id": "90880e27-d8c8-47ad-ab92-78fc2f7c5be7",
+    "role": "related"
+   }
+  ],
+  "term_reason": "Buying Brakebush adds factories and customers at once, the productive assets the concept says a buyer gets up front.",
+  "figures": [
+   {
+    "value": "$1.055 billion",
+    "unit": "USD",
+    "label": "purchase price (approximately)",
+    "source_quote": "The purchase price is approximately $1.055 billion",
+    "found": true
+   },
+   {
+    "value": "$1.2 billion",
+    "unit": "USD",
+    "label": "Brakebush net sales over the last 12 months (approximately)",
+    "source_quote": "Brakebush generated approximately $1.2 billion in net sales over the last 12 months",
+    "found": true
+   },
+   {
+    "value": "12",
+    "unit": "months",
+    "label": "trailing period for Brakebush net sales",
+    "source_quote": "Brakebush generated approximately $1.2 billion in net sales over the last 12 months",
+    "found": true
+   }
+  ]
+ },
+ {
+  "file": "content/news/2026-10-01-nike-gross-margin.md",
+  "date": "2026-10-01",
+  "company": "Nike",
+  "concept": "gross-margin",
+  "terms": [
+   {
+    "slug": "logistics",
+    "id": "3d172790-8961-4cd7-afba-81a98f134780",
+    "role": "primary"
+   },
+   {
+    "slug": "profit-margin",
+    "id": "b8515527-9973-4831-8253-b0f3314bca31",
+    "role": "related"
+   },
+   {
+    "slug": "supply-chain",
+    "id": "048b18f3-b0bf-412c-a589-5ba5428ce38d",
+    "role": "related"
+   }
+  ],
+  "term_reason": "Nike attributes the margin gain mainly to lower warehousing and logistics costs.",
+  "figures": [
+   {
+    "value": "4%",
+    "unit": "percent",
+    "label": "revenue decline, reported basis (hook and body); source writes 4 percent",
+    "source_quote": "First quarter revenues were $11.2 billion, down 4 percent on a reported basis",
+    "found": true
+   },
+   {
+    "value": "$11.2 billion",
+    "unit": "USD",
+    "label": "revenues for the three months ended August 31",
+    "source_quote": "First quarter revenues were $11.2 billion, down 4 percent on a reported basis",
+    "found": true
+   },
+   {
+    "value": "42.8%",
+    "unit": "percent",
+    "label": "gross margin; source writes 42.8 percent",
+    "source_quote": "Gross margin expanded 60 basis points to 42.8 percent, primarily due to lower warehousing and logistics costs",
+    "found": true
+   },
+   {
+    "value": "60 basis points",
+    "unit": "basis points",
+    "label": "gross margin expansion",
+    "source_quote": "Gross margin expanded 60 basis points to 42.8 percent, primarily due to lower warehousing and logistics costs",
+    "found": true
+   },
+   {
+    "value": "0.6 of a percentage point",
+    "unit": "percentage points",
+    "label": "60 basis points restated by the item (unit conversion, 100 basis points = 1 percentage point); 0.6 itself not in source",
+    "source_quote": "Gross margin expanded 60 basis points to 42.8 percent",
+    "found": true
+   }
+  ]
+ },
+ {
+  "file": "content/news/2026-10-02-rivian-production-deliveries.md",
+  "date": "2026-10-02",
+  "company": "Rivian",
+  "concept": "inventory",
+  "terms": [
+   {
+    "slug": "inventory",
+    "id": "7d270630-c41f-43b6-a8fa-7cf3ca288815",
+    "role": "primary"
+   },
+   {
+    "slug": "stockout-and-overstock",
+    "id": "ae288f61-d417-47a9-8fd1-f42cd746c4f2",
+    "role": "related"
+   }
+  ],
+  "term_reason": "Building more vehicles than it delivered adds to unsold stock waiting for buyers.",
+  "figures": [
+   {
+    "value": "19,751",
+    "unit": "vehicles",
+    "label": "vehicles produced in the quarter",
+    "source_quote": "The company produced 19,751 vehicles at its manufacturing facility in Normal, Illinois",
+    "found": true
+   },
+   {
+    "value": "19,248",
+    "unit": "vehicles",
+    "label": "vehicles delivered in the quarter",
+    "source_quote": "delivered 19,248 vehicles during the same period",
+    "found": true
+   }
+  ]
+ },
+ {
+  "file": "content/news/2026-10-05-ford-market-share.md",
+  "date": "2026-10-05",
+  "company": "Ford",
+  "concept": "market-share",
+  "terms": [
+   {
+    "slug": "competition-and-market-share",
+    "id": "fc0b8cc4-013e-46d1-b941-f67dc73c47fc",
+    "role": "primary"
+   },
+   {
+    "slug": "substitutes",
+    "id": "aa4498eb-d44c-49c0-bdb9-18beae1e4e56",
+    "role": "related"
+   }
+  ],
+  "term_reason": "Ford's sales fell while it says its slice of retail sales grew, the core market share idea.",
+  "figures": [
+   {
+    "value": "509,764",
+    "unit": "vehicles",
+    "label": "third-quarter vehicle sales",
+    "source_quote": "Third- quarter sales totaled 509,764 vehicles, down 6.6%",
+    "found": true
+   },
+   {
+    "value": "6.6%",
+    "unit": "percent",
+    "label": "decline in third-quarter sales",
+    "source_quote": "Third- quarter sales totaled 509,764 vehicles, down 6.6%",
+    "found": true
+   },
+   {
+    "value": "0.4 percentage points",
+    "unit": "percentage points",
+    "label": "estimated retail share gain excluding Escape and Corsair (approximately)",
+    "source_quote": "Ford estimates its retail share increased approximately 0.4 percentage points year over year to 12.1%",
+    "found": true
+   },
+   {
+    "value": "12.1%",
+    "unit": "percent",
+    "label": "estimated retail share excluding Escape and Corsair",
+    "source_quote": "Ford estimates its retail share increased approximately 0.4 percentage points year over year to 12.1%",
+    "found": true
+   },
+   {
+    "value": "1%",
+    "unit": "percent",
+    "label": "industry sales decline (about)",
+    "source_quote": "compared with an industry decline of about 1%",
+    "found": true
+   }
+  ]
+ },
+ {
+  "file": "content/news/2026-10-06-skydance-warner-bros-discovery-acquisition.md",
+  "date": "2026-10-06",
+  "company": "Skydance Corporation",
+  "concept": "buying-vs-building-growth",
+  "terms": [
+   {
+    "slug": "economies-of-scale",
+    "id": "936667a3-d44c-4891-8484-4b95c9e281cd",
+    "role": "primary"
+   },
+   {
+    "slug": "substitutes",
+    "id": "aa4498eb-d44c-49c0-bdb9-18beae1e4e56",
+    "role": "related"
+   },
+   {
+    "slug": "competitive-advantage",
+    "id": "2c78f734-52a2-479c-b3a9-7d2d720e61ec",
+    "role": "related"
+   }
+  ],
+  "term_reason": "Combining two studios and folding streaming into one service is a bet on spreading costs over a larger base.",
+  "figures": [
+   {
+    "value": "200+ million",
+    "unit": "subscribers",
+    "label": "streaming subscribers across platforms",
+    "source_quote": "200+ million streaming subscribers across platforms",
+    "found": true
+   }
+  ]
+ },
+ {
+  "file": "content/news/2026-10-08-pepsico-pricing-power.md",
+  "date": "2026-10-08",
+  "company": "PepsiCo",
+  "concept": "pricing-power",
+  "terms": [
+   {
+    "slug": "demand",
+    "id": "4fa06f6d-7652-4574-936b-29d8ecdb9492",
+    "role": "primary"
+   },
+   {
+    "slug": "price",
+    "id": "971424f5-ccbb-41ef-9f17-e0b79b02d585",
+    "role": "related"
+   },
+   {
+    "slug": "price-war",
+    "id": "466dc5c8-58f7-4ffa-b52d-682e0645a97a",
+    "role": "related"
+   }
+  ],
+  "term_reason": "Lower effective prices came with more snacks sold, the price-and-quantity link behind demand.",
+  "figures": [
+   {
+    "value": "$6,504 million",
+    "unit": "USD",
+    "label": "PepsiCo Foods North America reported net revenue, third quarter",
+    "source_quote": "Reported Net Revenue, GAAP measure $ 6,504 $ 7,706",
+    "found": true
+   },
+   {
+    "value": "$25,274 million",
+    "unit": "USD",
+    "label": "total company net revenue, third quarter",
+    "source_quote": "Net revenue $25,274 $23,937 5.6%",
+    "found": true
+   },
+   {
+    "value": "5.6%",
+    "unit": "percent",
+    "label": "total net revenue growth",
+    "source_quote": "Net revenue $25,274 $23,937 5.6%",
+    "found": true
+   }
+  ]
+ },
+ {
+  "file": "content/news/2026-10-12-delta-air-lines-fuel-and-fares.md",
+  "date": "2026-10-12",
+  "company": "Delta Air Lines",
+  "concept": "pricing-power",
+  "terms": [
+   {
+    "slug": "capacity",
+    "id": "31e29b30-5fa5-43ee-b72d-5f8b926208a9",
+    "role": "primary"
+   },
+   {
+    "slug": "price-taker-vs-price-maker",
+    "id": "6d9aad49-2516-4c28-bb37-de99649215b4",
+    "role": "related"
+   },
+   {
+    "slug": "supply-shifters",
+    "id": "b7e1138f-1684-435d-b0b9-ef7196b86ba6",
+    "role": "related"
+   }
+  ],
+  "term_reason": "Revenue grew on flat capacity, so higher fares per mile did the work rather than more seats flown.",
+  "figures": [
+   {
+    "value": "60%",
+    "unit": "percent",
+    "label": "increase in adjusted fuel price per gallon (hook and body); source writes 60 percent",
+    "source_quote": "Adjusted fuel price of $3.61 per gallon increased 60 percent year-over-year",
+    "found": true
+   },
+   {
+    "value": "14%",
+    "unit": "percent",
+    "label": "passenger mile yield growth",
+    "source_quote": "Passenger mile yield (cents) 22.80 19.97 14 %",
+    "found": true
+   },
+   {
+    "value": "16%",
+    "unit": "percent",
+    "label": "September quarter revenue growth per chief commercial officer (approximately); source writes 16 percent",
+    "source_quote": "September quarter revenue grew approximately 16 percent over prior year, on flat capacity",
+    "found": true
+   }
+  ]
+ },
+ {
+  "file": "content/news/2026-10-13-dominos-supply-chain-revenue.md",
+  "date": "2026-10-13",
+  "company": "Domino's Pizza",
+  "concept": "segment-mix",
+  "terms": [
+   {
+    "slug": "vertical-integration",
+    "id": "90880e27-d8c8-47ad-ab92-78fc2f7c5be7",
+    "role": "primary"
+   },
+   {
+    "slug": "supply-chain",
+    "id": "048b18f3-b0bf-412c-a589-5ba5428ce38d",
+    "role": "related"
+   },
+   {
+    "slug": "fee-income",
+    "id": "cfb980a5-71bb-430d-aa1f-b0f44a116f1b",
+    "role": "related"
+   }
+  ],
+  "term_reason": "Domino's owns the supply step that sells ingredients to its franchised stores, and that step is most of its revenue.",
+  "figures": [
+   {
+    "value": "$746.2 million",
+    "unit": "USD",
+    "label": "supply chain revenues; source table in thousands ($746,154 thousand), converted to millions",
+    "source_quote": "Supply chain 746,154 696,959",
+    "found": true
+   },
+   {
+    "value": "$1,185.6 million",
+    "unit": "USD",
+    "label": "total revenues",
+    "source_quote": "Total revenues $1,185.6 $1,147.1",
+    "found": true
+   },
+   {
+    "value": "$61.4 million",
+    "unit": "USD",
+    "label": "US company-owned stores revenues; source table in thousands ($61,432 thousand), converted to millions",
+    "source_quote": "U.S. Company-owned stores $ 61,432 $ 82,749",
+    "found": true
+   }
+  ]
+ },
+ {
+  "file": "content/news/2026-10-19-kimberly-clark-kenvue-debt.md",
+  "date": "2026-10-19",
+  "company": "Kimberly-Clark",
+  "concept": "buying-vs-building-growth",
+  "terms": [
+   {
+    "slug": "trade-off",
+    "id": "e52c669d-32ae-41bc-8e3d-251b847d2e25",
+    "role": "primary"
+   },
+   {
+    "slug": "opportunity-cost",
+    "id": "f1c5113c-c79c-4138-9c20-4f427fef2c35",
+    "role": "related"
+   }
+  ],
+  "term_reason": "Borrowing to buy Kenvue gets a bigger company now in exchange for a bill that comes due later.",
+  "figures": [
+   {
+    "value": "$4.9 billion",
+    "unit": "USD",
+    "label": "aggregate principal amount of senior unsecured notes priced",
+    "source_quote": "senior unsecured notes in a combined aggregate principal amount of $4.9 billion",
+    "found": true
+   }
+  ]
+ },
+ {
+  "file": "content/news/2026-10-20-netflix-price-changes.md",
+  "date": "2026-10-20",
+  "company": "Netflix",
+  "concept": "pricing-power",
+  "terms": [
+   {
+    "slug": "switching-costs",
+    "id": "c8d2a038-b328-486f-ab24-16c831a8eac5",
+    "role": "primary"
+   },
+   {
+    "slug": "customer-loyalty-retention",
+    "id": "13171d18-e3a2-4762-a062-8047b495c524",
+    "role": "related"
+   },
+   {
+    "slug": "price",
+    "id": "971424f5-ccbb-41ef-9f17-e0b79b02d585",
+    "role": "related"
+   }
+  ],
+  "term_reason": "Fewer US members canceled after price changes, a sign of how much members would give up by leaving.",
+  "figures": [
+   {
+    "value": "$12.9 billion",
+    "unit": "USD",
+    "label": "third-quarter revenue; source writes $12.9B",
+    "source_quote": "Q3 revenue grew 12% year over year (11% on a F/X neutral basis 1 ) to $12.9B",
+    "found": true
+   },
+   {
+    "value": "12%",
+    "unit": "percent",
+    "label": "revenue growth year over year",
+    "source_quote": "Q3 revenue grew 12% year over year",
+    "found": true
+   }
+  ]
+ },
+ {
+  "file": "content/news/2026-10-21-tesla-deliveries-inventory.md",
+  "date": "2026-10-21",
+  "company": "Tesla",
+  "concept": "inventory",
+  "terms": [
+   {
+    "slug": "stockout-and-overstock",
+    "id": "ae288f61-d417-47a9-8fd1-f42cd746c4f2",
+    "role": "primary"
+   },
+   {
+    "slug": "inventory",
+    "id": "7d270630-c41f-43b6-a8fa-7cf3ca288815",
+    "role": "related"
+   },
+   {
+    "slug": "lead-time",
+    "id": "fb7cfa34-a0d8-4657-b8cf-07632afc971c",
+    "role": "related"
+   }
+  ],
+  "term_reason": "Days of supply fell as deliveries outran production, moving inventory toward the too-little side.",
+  "figures": [
+   {
+    "value": "464,391",
+    "unit": "vehicles",
+    "label": "total production, third quarter",
+    "source_quote": "Total production(1) 447,450 434,358 408,386 451,758 464,391",
+    "found": true
+   },
+   {
+    "value": "486,532",
+    "unit": "vehicles",
+    "label": "total deliveries, third quarter",
+    "source_quote": "Total deliveries(1) 497,099 418,227 358,023 480,126 486,532",
+    "found": true
+   },
+   {
+    "value": "11",
+    "unit": "days of supply",
+    "label": "global vehicle inventory, third quarter (last column)",
+    "source_quote": "Global vehicle inventory (days of supply)(5) 10 15 27 15 11",
+    "found": true
+   },
+   {
+    "value": "15",
+    "unit": "days of supply",
+    "label": "global vehicle inventory, prior quarter (fourth column)",
+    "source_quote": "Global vehicle inventory (days of supply)(5) 10 15 27 15 11",
+    "found": true
+   }
+  ]
+ },
+ {
+  "file": "content/news/2026-10-22-ebay-layoffs.md",
+  "date": "2026-10-22",
+  "company": "eBay",
+  "concept": "one-time-vs-ongoing",
+  "terms": [
+   {
+    "slug": "one-time-vs-ongoing",
+    "id": "news:one-time-vs-ongoing",
+    "role": "primary"
+   },
+   {
+    "slug": "reinvestment",
+    "id": "e6767cc4-a652-4760-ba2e-481e217ed4a1",
+    "role": "related"
+   }
+  ],
+  "term_reason": "A one-time severance charge buys ongoing savings, which eBay says go back into its own plans.",
+  "figures": [
+   {
+    "value": "9%",
+    "unit": "percent",
+    "label": "share of global workforce being cut (approximately)",
+    "source_quote": "a reduction of the Company\u2019s current global workforce by approximately 9%",
+    "found": true
+   },
+   {
+    "value": "$130 million",
+    "unit": "USD",
+    "label": "low end of estimated pre-tax charges",
+    "source_quote": "GAAP pre-tax charges in the range of $130 million to $150 million",
+    "found": true
+   },
+   {
+    "value": "$150 million",
+    "unit": "USD",
+    "label": "high end of estimated pre-tax charges",
+    "source_quote": "GAAP pre-tax charges in the range of $130 million to $150 million",
+    "found": true
+   }
+  ]
+ },
+ {
+  "file": "content/news/2026-10-27-msg-knickerbockers-rangers-spinoff.md",
+  "date": "2026-10-27",
+  "company": "MSG Knickerbockers",
+  "concept": "segment-mix",
+  "terms": [
+   {
+    "slug": "corporation",
+    "id": "01ba872a-d51a-4ce1-b2e9-ce42c3233b79",
+    "role": "primary"
+   },
+   {
+    "slug": "market-segmentation",
+    "id": "a97ed388-c6e1-4dbf-a291-845920ee9b30",
+    "role": "related"
+   },
+   {
+    "slug": "revenue",
+    "id": "e491dbdb-204f-42e7-bba5-af69e2619db8",
+    "role": "related"
+   }
+  ],
+  "term_reason": "A spin-off creates a separate corporation with its own shares, which is the event the item explains.",
+  "figures": [
+   {
+    "value": "$1,153.8 million",
+    "unit": "USD",
+    "label": "combined company revenue, fiscal year ended June 30, 2026; source in thousands ($1,153,822 thousand), converted to millions and rounded",
+    "source_quote": "Revenues $ 1,153,822 $ 337,270",
+    "found": true
+   },
+   {
+    "value": "$337.3 million",
+    "unit": "USD",
+    "label": "revenue in the Distribution of MSGR (Rangers) column; source in thousands ($337,270 thousand), converted to millions and rounded",
+    "source_quote": "Revenues $ 1,153,822 $ 337,270",
+    "found": true
+   }
+  ]
+ },
+ {
+  "file": "content/news/2026-10-28-dropbox-layoffs.md",
+  "date": "2026-10-28",
+  "company": "Dropbox",
+  "concept": "fixed-vs-variable-cost",
+  "terms": [
+   {
+    "slug": "economies-of-scale",
+    "id": "936667a3-d44c-4891-8484-4b95c9e281cd",
+    "role": "primary"
+   },
+   {
+    "slug": "service-supply-chain",
+    "id": "38fab827-f325-407c-b8c8-90068ce9b833",
+    "role": "related"
+   },
+   {
+    "slug": "functional-department",
+    "id": "cdebd176-cf9d-41f6-917b-431c6aee68f1",
+    "role": "related"
+   }
+  ],
+  "term_reason": "Software costs mostly stay flat as users grow, so cutting staff changes the cost spread across every user.",
+  "figures": [
+   {
+    "value": "$33 million",
+    "unit": "USD",
+    "label": "high end of estimated cash cost of the cuts (hook and body)",
+    "source_quote": "total cash expenditures of approximately $27 million to $33 million",
+    "found": true
+   },
+   {
+    "value": "9%",
+    "unit": "percent",
+    "label": "global workforce reduction (approximately)",
+    "source_quote": "Dropbox announced a reduction of its global workforce by approximately 9%",
+    "found": true
+   },
+   {
+    "value": "$27 million",
+    "unit": "USD",
+    "label": "low end of estimated cash cost of the cuts",
+    "source_quote": "total cash expenditures of approximately $27 million to $33 million",
+    "found": true
+   }
+  ]
+ },
+ {
+  "file": "content/news/2026-10-29-doordash-instacart-deal.md",
+  "date": "2026-10-29",
+  "company": "DoorDash",
+  "concept": "buying-vs-building-growth",
+  "terms": [
+   {
+    "slug": "make-vs-buy",
+    "id": "78e2cbc0-90d8-4b95-8cfd-27e00badee6d",
+    "role": "primary"
+   },
+   {
+    "slug": "core-competency",
+    "id": "1461f699-9418-4264-8057-586940d7423d",
+    "role": "related"
+   },
+   {
+    "slug": "competitive-advantage",
+    "id": "2c78f734-52a2-479c-b3a9-7d2d720e61ec",
+    "role": "related"
+   }
+  ],
+  "term_reason": "DoorDash chose to buy Instacart's grocery know-how rather than build it, per the release the item cites.",
+  "figures": [
+   {
+    "value": "$17 billion",
+    "unit": "USD",
+    "label": "equity value of the deal (approximately; hook and body)",
+    "source_quote": "or an equity value of approximately $17 billion",
+    "found": true
+   }
+  ]
+ },
+ {
+  "file": "content/news/2026-10-30-coca-cola-pricing-power.md",
+  "date": "2026-10-30",
+  "company": "Coca-Cola",
+  "concept": "pricing-power",
+  "terms": [
+   {
+    "slug": "price-taker-vs-price-maker",
+    "id": "6d9aad49-2516-4c28-bb37-de99649215b4",
+    "role": "primary"
+   },
+   {
+    "slug": "value",
+    "id": "1ef60c52-dbd8-434f-95bd-412b584b0c3a",
+    "role": "related"
+   },
+   {
+    "slug": "substitutes",
+    "id": "aa4498eb-d44c-49c0-bdb9-18beae1e4e56",
+    "role": "related"
+   }
+  ],
+  "term_reason": "Coca-Cola raised prices and still sold more, acting as a business that can set its own price.",
+  "figures": [
+   {
+    "value": "5%",
+    "unit": "percent",
+    "label": "unit case volume growth (hook and body)",
+    "source_quote": "Unit case volume grew 5%, led by India, China, Mexico and Brazil",
+    "found": true
+   },
+   {
+    "value": "$13.4 billion",
+    "unit": "USD",
+    "label": "third-quarter net revenues",
+    "source_quote": "Net revenues grew 7% to $13.4 billion",
+    "found": true
+   },
+   {
+    "value": "24",
+    "unit": "servings",
+    "label": "eight-ounce servings per unit case",
+    "source_quote": "(24 eight-ounce servings)",
+    "found": true
+   },
+   {
+    "value": "eight-ounce",
+    "unit": "fluid ounces",
+    "label": "serving size used to define a unit case",
+    "source_quote": "(24 eight-ounce servings)",
+    "found": true
+   },
+   {
+    "value": "1%",
+    "unit": "percent",
+    "label": "price/mix contribution",
+    "source_quote": "Price/mix grew 1%, primarily driven by pricing actions in the marketplace, partially offset by unfavorable mix",
+    "found": true
+   }
+  ]
+ }
 ]

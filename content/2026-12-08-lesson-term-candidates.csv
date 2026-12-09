@@ -57,7 +57,6 @@ a93d0149-e1af-448c-bfb0-d371ab803080,2.1,Know Your Buyer,locked,marketing-mix,Th
 f68edec6-2055-4748-b13e-caa779fdf185,2.2,The Buying Brain,locked,convenience-switching-costs,Convenience and switching costs,pricing-power; market-share,Convenience pulls a buyer in; switching costs keep them.
 918d2ed8-2fce-479e-b720-749a66ec4121,2.2,The Buying Brain,locked,purchasing-patterns,Purchasing patterns,traffic-vs-ticket; discretionary-vs-staple; comparable-sales,"How often, when and how much a customer buys."
 a3eb97ce-4c57-4766-8072-97a7c294f744,2.2,The Buying Brain,locked,social-proof,Social proof,market-share,"Ratings, review counts and best-seller badges."
-d0781e03-9ba6-4796-8cab-df3980f4e61a,5.2,Pay Yourself First,published,fixed-vs-variable-expenses,Fixed vs variable expenses,fixed-vs-variable-cost,Fixed costs stay about the same; variable costs move around.
 24875b89-dd8c-41ef-b8b2-ef47c6fccce4,5.2,Pay Yourself First,published,net-interest-margin,Net interest margin (NIM),gross-margin,The gap between interest a bank earns on loans and pays on deposits.
 cfb980a5-71bb-430d-aa1f-b0f44a116f1b,5.2,Pay Yourself First,published,fee-income,Fee income,segment-mix; one-time-vs-ongoing,Money a bank makes from fees instead of lending.
 8c421e42-d8fd-44f0-b12d-2fc6d2718d1a,5.3,Credit Where It's Due,published,merchant-fees,Merchant fees,gross-margin,What a business pays every time it accepts a card.
@@ -66,3 +65,16 @@ cfb980a5-71bb-430d-aa1f-b0f44a116f1b,5.2,Pay Yourself First,published,fee-income
 5a7cf73a-47ab-47b0-944b-ed0df8251960,5.3,Credit Where It's Due,published,risk-based-pricing,Risk-based pricing,pricing-power,Different borrowers pay different rates for the same product.
 601fa457-101a-4d56-8212-7f52d70aaea7,5.3,Credit Where It's Due,published,delinquency,Delinquency,one-time-vs-ongoing,The stage after a borrower misses a payment.
 99c92ab2-6d41-4238-b387-2e6e746f3fc6,5.4,Grow the Money,published,dividend,Dividend,dividends-and-buybacks,"Cash a company pays its shareholders, usually per share each quarter."
+news:comparable-sales,news,News concepts (not in a lesson yet),news-only,comparable-sales,Comparable sales,comparable-sales,"Same-store sales. Counting only locations open at least a year, so the existing business can be seen on its own."
+news:traffic-vs-ticket,news,News concepts (not in a lesson yet),news-only,traffic-vs-ticket,Traffic vs. ticket,traffic-vs-ticket,Sales are how many people came in times how much each spent. Which one moved.
+news:gross-margin,news,News concepts (not in a lesson yet),news-only,gross-margin,Gross margin,gross-margin,What is left from a sale after the cost of the thing sold.
+news:segment-mix,news,News concepts (not in a lesson yet),news-only,segment-mix,Segment mix,segment-mix,"A large company is several businesses reported together, moving at different speeds."
+news:pricing-power,news,News concepts (not in a lesson yet),news-only,pricing-power,Pricing power,pricing-power,Whether a company can raise prices without losing customers.
+news:market-share,news,News concepts (not in a lesson yet),news-only,market-share,Market share,market-share,One company's slice of everything sold in its category.
+news:fixed-vs-variable-cost,news,News concepts (not in a lesson yet),news-only,fixed-vs-variable-cost,Fixed vs. variable cost,fixed-vs-variable-cost,"Costs that stay the same regardless of volume, against costs that scale with it."
+news:inventory,news,News concepts (not in a lesson yet),news-only,inventory,Inventory,inventory,"Goods bought or made and not yet sold, and what happens when there is too much or too little."
+news:discretionary-vs-staple,news,News concepts (not in a lesson yet),news-only,discretionary-vs-staple,Discretionary vs. staple spending,discretionary-vs-staple,Purchases that happen on a schedule against purchases that can wait.
+news:buying-vs-building-growth,news,News concepts (not in a lesson yet),news-only,buying-vs-building-growth,Buying growth vs. building it,buying-vs-building-growth,"Growing by selling more through the existing business, or by purchasing another one."
+news:dividends-and-buybacks,news,News concepts (not in a lesson yet),news-only,dividends-and-buybacks,Dividends and buybacks,dividends-and-buybacks,Two ways a company returns money to shareholders.
+news:one-time-vs-ongoing,news,News concepts (not in a lesson yet),news-only,one-time-vs-ongoing,One-time items vs. ongoing business,one-time-vs-ongoing,Separating money from running the business from money from a separate event.
+news:share-buyback,news,News concepts (not in a lesson yet),news-only,share-buyback,Share buyback (share repurchase),dividends-and-buybacks,"A company uses its own cash to buy back some of its shares from investors, so each remaining share is a bigger slice of the company."
