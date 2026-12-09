@@ -1,0 +1,63 @@
+SOURCE URL: https://www.sec.gov/Archives/edgar/data/1594805/000159480526000075/a2026bfcmpressrelease.htm
+FETCHED AT: 2026-12-09T06:07:32.966Z
+HTTP STATUS: 200
+
+--- extracted text below; evidence only, never rendered or republished ---
+EX-99.1
+ 2
+ a2026bfcmpressrelease.htm
+ EX-99.1
+ 
+ 
+ 
+ 
+ Document 
+ 
+
+ Entrepreneurship in action: Shopify merchants power $18.1 billion in sales over Black Friday Cyber Monday 
+ December 1, 2026 - Shopify Inc. announced today that Shopify merchants achieved $18.1 billion in sales* this Black Friday Cyber Monday (BFCM), up 24% from last year (25% on a constant currency basis). 
+ From the first orders on Black Friday in New Zealand to the last checkouts in California, 94+ million shoppers bought from businesses powered by Shopify. 
+ Shopping peaked at 12:01 EST on Black Friday, when sales hit $6.8 million per minute. 
+ “Once again, our merchants smashed records this BFCM weekend. $18.1 billion in global sales is phenomenal,” said Shopify President, Harley Finkelstein. “It also shows the sheer velocity of entrepreneurship in 2026. Seeing over 25,500 new founders get their very first sale over a single weekend is remarkable. This year, we saw the incredible potential of entrepreneurs when they’re powered by great technology.” 
+ BFCM 2026 weekend in numbers: 
+ 
+ 
+ • $18.1 billion in global sales, up 24% from 2025 (25% on a constant currency basis) 
+ • 94+ million shoppers bought from Shopify brands 
+ • 25,500+ entrepreneurs made their very first sale 
+ • 127,600+ merchants had their best sales day ever 
+ • Top product categories: T-shirts & tanks; Hoodies & sweatshirts; Books; Coats & jackets; Blouses & tops 
+ • Average cart: $118.11 USD ($119.60 constant currency) 
+ • Top selling countries: US, UK, Australia, Germany, Canada 
+ • Top selling cities: Los Angeles, New York, London, San Francisco, Philadelphia 
+ • Peak sales per minute: $6.8 million at 12:01 PM EST on Black Friday 
+ • Cross-border orders made up 17% of global orders 
+ • Shop Pay** sales grew 44% year over year and was used for 46% of orders 
+ • 185+ million packages globally tracked on the Shop app 
+ • AI-driven traffic to Shopify merchant storefronts was up 5.8x 
+ • Orders from AI channels were up 6.6x from 2025, with Electronics, Home & Garden, and Sporting Goods outperforming compared to online channels 
+ • New buyer orders from AI channels occurred at nearly 2x the rate of other online channels 
+ 
+ 
+ From Black Friday through Cyber Monday, Shopify handled 117PB of data, 3.6 trillion edge requests, 20.8 trillion database queries, and 3.5 trillion database writes. 
+ Traffic peaked at 13.1 million requests per second on edge, with our edge serving 3.42 terabits per second on Black Friday. 
+ 
+ 
+ 1 
+
+ 
+
+ About Shopify 
+ Shopify provides essential internet infrastructure for commerce. Shopify’s all-in-one platform makes it easier to start, run, and grow a business, powering sales online, in-store, and everywhere in between. Millions of businesses in 175+ countries use Shopify—from entrepreneurs to brands like Aldo, BarkBox, Carrier, Meta, SKIMS, Supreme, and Vuori. 
+ For more information, visit www.shopify.com . 
+ *Shopify's 2026 Black Friday-Cyber Monday sales is based on gross merchandise volume (GMV) by Shopify merchants around the world. GMV represents the total dollar value of orders facilitated through the Shopify platform including certain apps and channels for which a revenue-sharing arrangement is in place in the period, net of refunds, and inclusive of shipping and handling, duty and value-added taxes. 
+ ** The methodology used to calculate Shop Pay metrics has been updated to align with Shopify's earnings disclosures. Shop Pay order share reflects the final payment method used at checkout, including Apple Pay and local payment methods used within Shop Pay, and excludes POS orders. Using this methodology, Shop Pay represented 39% of online orders during BFCM 2025 and GMV accelerated through Shop Pay during BFCM 2025 increased 51%. 
+ All data presented here (including worldwide sales) is approximate and is based on various assumptions. All data is unaudited and is subject to adjustment. The methodology underlying the data may vary year-on-year and prior year results are not directly comparable to current results. All financial figures are in USD. Data represents online and offline sales made by Shopify's global merchants. 
+ 
+ CONTACT INVESTORS: Shane Kleinstein CONTACT MEDIA: Jackie Warren 
+ Director, Investor Relations Senior Lead, Communications 
+ IR@shopify.com press@shopify.com 
+
+ 
+ 
+ 2

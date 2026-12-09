@@ -1,0 +1,144 @@
+SOURCE URL: https://www.sec.gov/Archives/edgar/data/1581760/000158176026000200/lifx-20261130.htm
+FETCHED AT: 2026-12-09T06:09:08.335Z
+HTTP STATUS: 200
+
+--- extracted text below; evidence only, never rendered or republished ---
+lifx-20261130 0001581760 False 0001581760 2026-11-30 2026-11-30 
+ 
+ 
+ 
+
+ 
+ 
+
+ UNITED STATES 
+ SECURITIES AND EXCHANGE COMMISSION 
+ Washington, D.C. 20549 
+ ______________ 
+ 
+ 
+ FORM 8-K 
+ 
+ 
+ CURRENT REPORT 
+ Pursuant to Section 13 or 15(d) of the 
+ Securities Exchange Act of 1934 
+ 
+ 
+ Date of Report (Date of earliest event reported): November 30, 2026 
+ 
+ 
+ Life360, Inc. 
+ (Exact name of registrant as specified in its charter)
+ 
+ 
+ Delaware 001-42120 
+ 26-0197666 
+ (State or other jurisdiction of 
+ incorporation or organization) 
+ (Commission File Number) (I.R.S. Employer 
+ Identification No.) 
+ 
+
+ 
+ 
+ 
+ 2261 Market Street, Suite 82184 
+ San Francisco, CA 94114 
+ 
+ (Address of principal executive office, including zip code) (1) 
+ 
+ 
+ ( 415 ) 484-5244 
+ 
+ (Registrant’s telephone number, including area code) 
+ 
+ Not applicable. 
+ (Former name or former address, if changed since last report) 
+
+ ______________ 
+ 
+ 
+ Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:
+
+ 
+ ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) 
+ 
+ ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) 
+ 
+ ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) 
+ 
+ ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) 
+
+ 
+ 
+ 
+ Title of each class Trading Symbol(s) Name of each exchange on which registered 
+ Common Stock, $0.001 par value per share 
+ LIF 
+ The Nasdaq Stock Market LLC 
+ 
+
+ 
+ 
+ Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). 
+ 
+ 
+ 
+ Emerging growth company ☐ 
+ 
+ 
+ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ 
+ 
+ 
+
+ ____________________ 
+ (1) We are a Delaware corporation with a globally distributed workforce and no corporate headquarters. Under the Securities and Exchange Commission's rules, we are required to designate a “principal executive office.” For purposes of this report, we have designated our mailing address in San Francisco, California as our principal executive office. 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Item 1.01     Entry into a Material Definitive Agreement 
+ On November 30, 2026, Life360, Inc. (the “ Company ”) entered into an AWS Private Pricing Addendum (the " Addendum ") with Amazon Web Services, Inc. (“ AWS ”). The Addendum is governed by AWS’s standard Customer Agreement and AWS Service Terms (together, the “ Underlying Agreement ”). The Addendum replaces the AWS Private Pricing Addendum between parties effective December 29, 2022 (the “ Prior Addendum ”), which terminated as of the first day of the Discount Term (as defined below) term under the Addendum. 
+ The Addendum provides the Company with discounted pricing on eligible AWS services for the period from December 1, 2026 through December 31, 2031 (the “ Discount Term ”). In exchange, the Company has agreed to spend an aggregate of $260.40 million on eligible AWS services during the Discount Term, consisting of annual commitments of $47.70 million for the period from December 1, 2026 through December 31, 2027, and $46.50 million, $50.70 million, $55.50 million and $60.00 million for calendar years 2028, 2029, 2030 and 2031, respectively. If the Company's eligible spend in any contract year is less than the commitment for that year, the Company is required to pay AWS the shortfall. 
+ The Addendum also provides for upfront payments by the Company to AWS, which count toward the spend commitment and entitle the Company to an additional discount. The Company is required to make a $23.85 million upfront payment for the first contract year by January 31, 2027, and may elect to make upfront payments for each subsequent contract year. 
+ Neither party may terminate the Underlying Agreement for convenience during the term of the Addendum. The Addendum terminates automatically upon termination of the Underlying Agreement. 
+ Except for the Addendum and the Company's existing commercial relationship with AWS, there is no material relationship between the Company and AWS 
+ The foregoing description of the Addendum does not purport to be complete and is qualified in its entirety by reference to the full text of the Addendum. The Company intends to file a copy of the Addendum as an exhibit to its Annual Report on Form 10-K for the fiscal year ending December 31, 2026. 
+ 
+ 
+ Item 1.02     Termination of a Material Definitive Agreement 
+ The information set forth in Item 1.01 of this Current Report on Form 8-K regarding the Prior Addendum is incorporated by reference into this Item 1.02. The Prior Addendum provided the Company with discounted pricing on eligible AWS services in exchange for a minimum spend commitment of $125 million over its term. The Prior Addendum terminated as of December 1, 2026 in connection with the parties’ entry into the Addendum. The Company did not incur any material early termination penalties in connection with the termination of the Prior Addendum. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+SIGNATURES 
+ 
+ Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.
+
+ 
+ LIFE360, INC. 
+ 
+ Dated: December 4, 2026 By: /s/ Russell Burke 
+ Russell Burke 
+ 
+ Chief Financial Officer
