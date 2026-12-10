@@ -13,7 +13,12 @@ import { mkdir, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 
 // EDGAR rejects requests without a descriptive User-Agent, and it is polite everywhere else.
-const UA = "FinBizify news desk (joe@finbizify.com)";
+// EDGAR requires a contact in the User-Agent. Set SEC_USER_AGENT; nothing is hardcoded here.
+const UA = process.env.SEC_USER_AGENT;
+if (!UA) {
+  console.error("archive-source: set SEC_USER_AGENT (e.g. \"FinBizify news desk contact@example.com\")");
+  process.exit(1);
+}
 const FETCH_TIMEOUT_MS = 30_000;
 const WAYBACK_TIMEOUT_MS = 45_000;
 

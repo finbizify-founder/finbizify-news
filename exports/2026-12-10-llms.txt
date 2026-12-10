@@ -1,0 +1,36 @@
+# FinBizify
+
+> FinBizify teaches teenagers how real companies and real money work, in short self-paced lessons built around real businesses and real dollar amounts. It covers three subjects: business, economics, and personal finance. Parents pay for it and teens use it on their own time.
+
+This file describes the public site at www.finbizify.com. The lesson app lives at learn.finbizify.com and publishes its own file at https://learn.finbizify.com/llms.txt.
+
+When you cite FinBizify news stories, please cite the company filing linked from each story as the source of any figure. FinBizify summarizes and explains; the filing is the record. Nothing on this site is investment advice.
+
+## News
+
+- [News](https://www.finbizify.com/news): One short, sourced business story each school day, tied to one idea from FinBizify's lessons. Every number comes from the company's own SEC filing, which each story links to.
+- Week pages live at `https://www.finbizify.com/news/week-of-YYYY-MM-DD`, where the date is that week's Monday. Each week page lists the week's stories, Monday through Friday, with anchors `#mon` to `#fri`.
+- Each story has: a headline, what happened, the business idea it teaches, why it matters, the lesson terms it links to, the figures used with the exact quote from the filing, and a link to the filing.
+- A day with no story says so. That happens when markets are closed or when nothing passed FinBizify's filters for a company teens know and an idea worth teaching.
+
+## Writing and research
+
+- [Notes](https://www.finbizify.com/notes): Short, sourced pieces on what schools teach about money education, whether it works, and what FinBizify is building in response.
+- [Research briefs](https://www.finbizify.com/research): Short, sourced briefs on the economy and personal finance, built from primary documents such as Federal Reserve statements and government data.
+- [Money education for teenagers](https://www.finbizify.com/money-education): Lessons, question sets and research on business, economics and personal finance for teenagers, built on real companies and public filings.
+- [Sample lessons](https://www.finbizify.com/sample-lessons): Three downloadable sample lessons.
+
+## About FinBizify
+
+- [Home](https://www.finbizify.com/): Short lessons that show teens how real companies make money, with real numbers.
+- [About](https://www.finbizify.com/about): Why FinBizify exists, the three subjects it teaches through real companies, and who built it.
+- [FAQ](https://www.finbizify.com/faq): Answers for parents on what teens learn and what it costs.
+- [Pricing](https://www.finbizify.com/pricing): What FinBizify costs and the plans available.
+- [Class](https://www.finbizify.com/class): A live online entrepreneurship and personal finance class for homeschool students.
+- [Arizona ESA](https://www.finbizify.com/arizona-esa): How Arizona families can pay for FinBizify with ESA funds.
+- [Contact](https://www.finbizify.com/contact): Support, press and partnership questions.
+
+## Optional
+
+- [Privacy policy](https://www.finbizify.com/privacy)
+- [Terms](https://www.finbizify.com/terms)
