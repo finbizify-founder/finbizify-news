@@ -17,7 +17,7 @@ The August Home Depot item, rewritten. This is the target.
 ```
 ### Home Depot's total sales grew faster than its existing stores
 
-$47.9 billion. That's what Home Depot sold in its second quarter, up 5.7% from a year earlier.
+Home Depot sold $47.9 billion in its second quarter, up 5.7% from a year earlier.
 
 But the stores that were already open a year ago grew 1.7%.
 
@@ -51,11 +51,12 @@ usable as the first line of a social video. Implied contrast only, never a state
 
 ## The three parts
 
-**What happened.** 2-3 short sentences, 1-2 per paragraph, mostly under 20 words. Open on the number
-or the dated fact, then give the relationship. Uneven rhythm is good. Fragments are fine. And, But
+**What happened.** 2-3 short sentences, 1-2 per paragraph, mostly under 20 words. Open with who did
+what, with the number inside that sentence, then give the relationship. Never lead with a bare figure
+and explain it in the next sentence (see Hard bans). Uneven rhythm is good. Fragments are fine. And, But
 and So are fine openers. Every figure comes from the one cited source.
 
-**Concept.** 2-4 short sentences, no numbers. State the idea flat, with confidence, in second person
+**Concept.** 2-4 short sentences, no numbers, 25-50 words. Over 50 means cut. State the idea flat, with confidence, in second person
 ("the store you shop at," "your phone bill," "the app on your phone"). Explain it so it transfers to
 the next company, not just this one. This is the part that makes the item worth publishing, because
 the event itself is available in a thousand other places.
@@ -82,7 +83,8 @@ sentence ever cut from this project for overreach was in it. So:
 
 ## Numbers
 
-2-3 figures per item. Exact company financials stay exact. Round small incidental numbers. Digits,
+2-3 figures per item, never more than 3 shown. List the most relevant first: the page shows the first
+three in frontmatter order. Exact company financials stay exact. Round small incidental numbers. Digits,
 never words. No numbers in the headline or the concept paragraph.
 
 A reader who remembers the idea and forgets every figure got what the item was for.
@@ -95,6 +97,10 @@ One hit fails the item.
 - **Negative parallelisms and reframes**, every variant: "It's not X, it's Y," "Not X. Y.," "Less X,
   more Y," "not only X but also Y," sentences ending "X, not Y," "While X seems..., Y actually,"
   "Sure X, but Y is where."
+- **The figure-first reveal:** a bare number as its own sentence, explained by the next one. "$3.79
+  billion. That's what Grand Theft Auto VI sold on day one." "About 250. That's how many stores..."
+  "19,751 vehicles built. Those are Rivian's numbers." Write "Grand Theft Auto VI sold $3.79 billion at
+  retail on day one." Same rule for "That was," "Those are" and any fragment that withholds the subject.
 - **Inflated verbs** in place of is or has: serves as, stands as, marks a, represents a, boasts,
   features a.
 - **Dead vocabulary:** delve, realm, harness, unlock, tapestry, paradigm, cutting-edge, revolutionize,

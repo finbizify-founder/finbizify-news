@@ -7,8 +7,8 @@
 //   node scripts/2026-12-10-export-news-framer.mjs <out.json> [--from YYYY-MM-DD]
 //
 // It reuses scripts/export-news-csv.mjs for parsing and figure checks, so both exports agree.
-// Lesson codes are never exported: each term carries only a track label ("Operator Lesson",
-// "Investor Lesson", "Rainmaker Lesson", or "News concept").
+// Lesson codes are never exported: each term carries only a short track label ("Operator",
+// "Investor", "Rainmaker", or "News" for news-only terms).
 //
 // Company names stay in item text only. Week titles, descriptions and keywords are built from
 // concept names so no third-party mark reaches page metadata (AGENTS.md, Naming and compliance).
@@ -29,7 +29,7 @@ if (!out) {
 const fIdx = args.indexOf("--from");
 const from = fIdx > -1 ? args[fIdx + 1] : "2026-09-02";
 
-// Days the market was closed. An empty weekday not listed here reads "Nothing passed our filters".
+// Days the market was closed. An empty weekday not listed here reads "No notable company news".
 const MARKET_HOLIDAYS = { "2026-09-07": "Labor Day", "2026-11-26": "Thanksgiving" };
 
 function parseCsv(text) {
@@ -59,9 +59,9 @@ const rows = parseCsv(fs.readFileSync(tmp, "utf8"));
 const termFile = fs.readdirSync(path.join(ROOT, "content")).find((f) => f.endsWith("lesson-term-candidates.csv"));
 const termById = new Map(parseCsv(fs.readFileSync(path.join(ROOT, "content", termFile), "utf8")).map((t) => [t.term_id, t]));
 
-const TRACKS = { "1": "Operator Lesson", "2": "Rainmaker Lesson", "5": "Investor Lesson" };
+const TRACKS = { "1": "Operator", "2": "Rainmaker", "5": "Investor" };
 function trackLabel(topicCode) {
-  if (topicCode === "news") return "News concept";
+  if (topicCode === "news") return "News";
   const label = TRACKS[topicCode.split(".")[0]];
   if (!label) throw new Error(`no track label for topic ${topicCode}`);
   return label;
@@ -133,7 +133,9 @@ const items = rows.map((r) => ({
     ...r.related_term_ids.split(";").map((s) => s.trim()).filter(Boolean).map((id) => term(id, "related")),
   ],
   term_reason: r.term_reason,
-  figures: JSON.parse(r.figures_json || "[]").map((f) => ({
+  // The page shows three figures at most: the first three in frontmatter order, so put the
+  // most relevant first. All of them stay in frontmatter for the source check.
+  figures: JSON.parse(r.figures_json || "[]").slice(0, 3).map((f) => ({
     value: f.value,
     unit: f.unit ?? "",
     display: displayValue(f.value, f.unit),
@@ -156,7 +158,7 @@ for (const r of rows.filter((x, i, a) => a.findIndex((y) => y.week_of === x.week
     if (d < from || d > lastFullWeekEnd || byDate.has(d)) continue;
     items.push({
       slug: d, date: d, weekday: WEEKDAYS[k], week_slug: r.framer_week_slug, empty: true,
-      empty_note: MARKET_HOLIDAYS[d] ? `Market closed for ${MARKET_HOLIDAYS[d]}` : "Nothing passed our filters",
+      empty_note: MARKET_HOLIDAYS[d] ? `Market closed for ${MARKET_HOLIDAYS[d]}` : "No notable company news",
       company: "", headline: "", hook: "", what_happened: [], concept_name: "", concept_paragraph: "",
       why_it_matters: "", terms: [], term_reason: "", figures: [], source_url: "", source_date: "", source_label: "", repo_path: "",
     });
