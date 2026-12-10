@@ -80,6 +80,22 @@ function term(id, role) {
 
 // Figure labels in frontmatter carry review notes ("(hook and body)", "; source writes 4 percent").
 // Keep the reader-facing part and real qualifiers such as "(approximately)".
+// Figure chip text. Most values are already written for readers ("$1.5 billion", "22.9%"), so
+// those pass through unchanged. A bare number gets its frontmatter unit applied, so "3.79" with
+// "billion USD" reads "$3.79 billion". Only formatting changes; the number itself never does.
+function displayValue(value, unit = "") {
+  const v = String(value ?? "").trim();
+  const u = String(unit ?? "").trim();
+  if (!/^[\d.,]+$/.test(v)) return v; // has $, %, words or a suffix already
+  if (u === "percent") return `${v}%`;
+  if (u === "USD") return `$${v}`;
+  const scaled = u.match(/^(thousand|million|billion|trillion) USD$/);
+  if (scaled) return `$${v} ${scaled[1]}`;
+  if (u === "rank") return `No. ${v}`;
+  if (!u || u === "count") return v;
+  return `${v} ${u}`;
+}
+
 const EDITORIAL = /\b(hook|body|headline|column|source|restated|rounded|converted|unit conversion|archive|quote)\b/i;
 function publicLabel(label) {
   let s = label.replace(/\(([^)]*)\)/g, (_, inner) => {
@@ -119,6 +135,8 @@ const items = rows.map((r) => ({
   term_reason: r.term_reason,
   figures: JSON.parse(r.figures_json || "[]").map((f) => ({
     value: f.value,
+    unit: f.unit ?? "",
+    display: displayValue(f.value, f.unit),
     label: publicLabel(f.label),
     quote: f.source_quote,
   })),
@@ -165,6 +183,10 @@ const weeks = weekSlugs.map((slug) => {
     latest: slug === weekSlugs.at(-1),
   };
 });
+
+// Framer can't filter a list through a reference field, so /news finds the current week's items
+// by this flag. It must always agree with the week's `latest`.
+for (const i of items) i.latest_week = i.week_slug === weekSlugs.at(-1);
 
 fs.writeFileSync(out, JSON.stringify({ generated_from: "content/news", from, weeks, items }, null, 2) + "\n");
 console.log(`wrote ${out}: ${weeks.length} weeks, ${items.filter((i) => !i.empty).length} stories, ${items.filter((i) => i.empty).length} empty days`);
