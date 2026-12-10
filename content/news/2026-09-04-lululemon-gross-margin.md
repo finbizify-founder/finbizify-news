@@ -27,10 +27,6 @@ terms:
     role: related
 term_reason: "Tariff refunds lowered cost of goods sold, which is what lifted the margin while sales fell."
 figures:
-  - value: "4%"
-    unit: "percent"
-    label: "net revenue decline"
-    source_quote: "Net revenue decreased 4% to $2.4 billion"
   - value: "$2.4 billion"
     unit: "USD"
     label: "second-quarter net revenue"
@@ -43,6 +39,10 @@ figures:
     unit: "USD"
     label: "tariff refunds"
     source_quote: "This includes $134.5 million of tariff refunds (1) which increased gross margin by 560 basis points"
+  - value: "4%"
+    unit: "percent"
+    label: "net revenue decline"
+    source_quote: "Net revenue decreased 4% to $2.4 billion"
 ---
 
 ### Lululemon's gross margin rose while its sales fell

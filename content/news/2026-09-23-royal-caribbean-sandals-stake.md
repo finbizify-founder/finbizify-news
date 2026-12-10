@@ -39,7 +39,7 @@ figures:
 
 ### Royal Caribbean is buying half of Sandals Resorts
 
-About $3 billion. That's what Royal Caribbean Group agreed on September 23 to pay for a 50% stake in Sandals and Beaches Resorts, the all-inclusive Caribbean resort brands.
+Royal Caribbean Group agreed on September 23 to pay about $3 billion for a 50% stake in Sandals and Beaches Resorts, the all-inclusive Caribbean resort brands.
 
 So the company behind Royal Caribbean, Celebrity Cruises and Silversea is buying into vacations on land. Sandals is adults-only. Beaches is for families. The deal is expected to close in early 2027.
 

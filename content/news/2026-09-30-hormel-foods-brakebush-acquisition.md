@@ -43,7 +43,7 @@ figures:
 
 ### Hormel Foods agreed to buy a chicken company
 
-About $1.055 billion. That's the price Hormel Foods, whose brands include SPAM, Skippy and Planters, agreed to pay for Brakebush, a chicken company based in Westfield, Wisconsin.
+Hormel Foods, whose brands include SPAM, Skippy and Planters, agreed to pay about $1.055 billion for Brakebush, a chicken company based in Westfield, Wisconsin.
 
 Brakebush brought in about $1.2 billion in net sales over its last 12 months. Hormel expects the deal to close in the first quarter of its 2027 fiscal year.
 

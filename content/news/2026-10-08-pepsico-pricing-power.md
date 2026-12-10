@@ -43,7 +43,7 @@ figures:
 
 ### PepsiCo's North American snack business sold more at lower prices
 
-$6,504 million. That's what PepsiCo Foods North America, the company's snack business here, brought in during the third quarter.
+PepsiCo Foods North America, the company's snack business here, brought in $6,504 million during the third quarter.
 
 PepsiCo says savory snacks sold more and gained market share. But lower effective net pricing offset it. The whole company's net revenue was $25,274 million, up 5.6%.
 

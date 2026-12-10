@@ -40,7 +40,7 @@ figures:
 
 ### Kontoor Brands sold Lee for cash now and possibly more later
 
-$750 million in cash. That's what Kontoor Brands received on November 2 when it finished selling its Lee business to an affiliate of Authentic Brands Group.
+Kontoor Brands received $750 million in cash on November 2 when it finished selling its Lee business to an affiliate of Authentic Brands Group.
 
 Another $250 million is possible. Whether Kontoor gets it depends on how the Lee business performs over five years.
 

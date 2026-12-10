@@ -39,7 +39,7 @@ figures:
 
 ### Costco reported its comparable sales with and without gas price swings
 
-10.7%. That's how much comparable sales grew at Costco's U.S. warehouses in the fourth quarter of its fiscal year, which ended August 30.
+Comparable sales at Costco's U.S. warehouses grew 10.7% in the fourth quarter of its fiscal year, which ended August 30.
 
 Take out changes in gasoline prices and foreign exchange, and the same number was 7.2%.
 

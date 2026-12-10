@@ -43,7 +43,7 @@ figures:
 
 ### Delta charged more per mile as its fuel bill climbed
 
-60%. That's how much more Delta paid per gallon of fuel in its September quarter than a year earlier, using the company's adjusted fuel price.
+Delta paid 60% more per gallon of fuel in its September quarter than a year earlier, using the company's adjusted fuel price.
 
 So it charged more. Delta's passenger mile yield, the money it collects for each mile a passenger flies, rose 14%. Its chief commercial officer said revenue grew about 16% on flat capacity, the airline term for how many seats it flew and how far.
 

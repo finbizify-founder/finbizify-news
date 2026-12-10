@@ -39,7 +39,7 @@ figures:
 
 ### Netflix raised prices, and fewer US members left
 
-$12.9 billion. That's what Netflix brought in during its third quarter, up 12% from a year earlier. The company said the growth came mainly from more members and higher prices, plus advertising.
+Netflix brought in $12.9 billion during its third quarter, up 12% from a year earlier. The company said the growth came mainly from more members and higher prices, plus advertising.
 
 And after this year's price changes, US churn (the share of members who cancel) improved from a year before.
 

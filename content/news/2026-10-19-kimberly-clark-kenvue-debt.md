@@ -32,7 +32,7 @@ figures:
 
 ### Kimberly-Clark is borrowing to help pay for buying Kenvue
 
-$4.9 billion. That's how much new debt Kimberly-Clark, the company behind Huggies and Kleenex, set terms on October 19.
+On October 19, Kimberly-Clark, the company behind Huggies and Kleenex, set terms on $4.9 billion of new debt.
 
 The money goes toward buying Kenvue, a deal it expects to close in the fourth quarter of 2026. And if the deal falls apart, the company has to pay the lenders back early.
 

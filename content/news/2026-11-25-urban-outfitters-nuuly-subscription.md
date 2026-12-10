@@ -40,7 +40,7 @@ figures:
 
 ### Urban Outfitters' rental subscription grew faster than its retail business
 
-$1.67 billion. That's what Urban Outfitters sold in its third quarter, a record. The company also runs Anthropologie and Free People.
+Urban Outfitters sold a record $1.67 billion in its third quarter. The company also runs Anthropologie and Free People.
 
 Its retail business, stores plus websites, grew sales 6.1%. Nuuly, its clothing rental subscription, grew 28.0%, mostly from more subscribers.
 

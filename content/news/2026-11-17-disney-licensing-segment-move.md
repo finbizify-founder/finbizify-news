@@ -36,7 +36,7 @@ figures:
 
 ### Disney is moving its character licensing to its entertainment segment
 
-$3,711 million. That's the fiscal 2026 revenue from Disney's merchandise licensing and publishing businesses, which license its characters to manufacturers, game developers, publishers and retailers.
+Disney's merchandise licensing and publishing businesses, which license its characters to manufacturers, game developers, publishers and retailers, brought in $3,711 million of revenue in fiscal 2026.
 
 Disney used to count it under Experiences, the side with the theme parks. Starting with the first quarter of fiscal 2027, it goes under Entertainment, home of Disney+ and Hulu. It brings $2,332 million of segment operating income along.
 

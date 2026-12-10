@@ -40,7 +40,7 @@ figures:
 
 ### Hershey agreed to buy the maker of BUILT protein bars
 
-$2.8 billion in cash. That's what Hershey, the company behind Hershey's and Reese's, said on December 3 it agreed to pay for BUILT Brands, which makes protein bars and puffs. It may pay up to $400 million more, depending on conditions in the deal.
+Hershey, the company behind Hershey's and Reese's, said on December 3 it agreed to pay $2.8 billion in cash for BUILT Brands, which makes protein bars and puffs. It may pay up to $400 million more, depending on conditions in the deal.
 
 BUILT is the No. 2 brand in U.S. protein bars, by the sales data Hershey cites. Hershey already owns the ONE and FULFIL brands and says the combination is expected to make it a leader in U.S. protein bars.
 

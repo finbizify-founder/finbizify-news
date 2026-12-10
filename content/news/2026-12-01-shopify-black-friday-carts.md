@@ -40,7 +40,7 @@ figures:
 
 ### Shopify merchants' Black Friday weekend sales rose from last year
 
-$18.1 billion. That's the value of orders placed with merchants that sell through Shopify, from Black Friday through Cyber Monday. It was up from last year.
+Shoppers placed $18.1 billion in orders with merchants that sell through Shopify from Black Friday through Cyber Monday, up from last year.
 
 At least 94 million shoppers bought something. The average cart came to $118.11.
 

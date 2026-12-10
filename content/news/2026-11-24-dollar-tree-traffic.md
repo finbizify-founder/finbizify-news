@@ -40,7 +40,7 @@ figures:
 
 ### Dollar Tree's sales grew mostly because more people came in
 
-4.6%. That's how much Dollar Tree's comparable store sales grew in its third quarter.
+Dollar Tree's comparable store sales grew 4.6% in its third quarter.
 
 Most of it was traffic, up 3.8%. The average ticket rose just 0.8%.
 

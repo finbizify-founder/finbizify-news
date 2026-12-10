@@ -27,14 +27,18 @@ terms:
     role: related
 term_reason: "Coca-Cola raised prices and still sold more, acting as a business that can set its own price."
 figures:
-  - value: "5%"
-    unit: "percent"
-    label: "unit case volume growth (hook and body)"
-    source_quote: "Unit case volume grew 5%, led by India, China, Mexico and Brazil"
   - value: "$13.4 billion"
     unit: "USD"
     label: "third-quarter net revenues"
     source_quote: "Net revenues grew 7% to $13.4 billion"
+  - value: "5%"
+    unit: "percent"
+    label: "unit case volume growth (hook and body)"
+    source_quote: "Unit case volume grew 5%, led by India, China, Mexico and Brazil"
+  - value: "1%"
+    unit: "percent"
+    label: "price/mix contribution"
+    source_quote: "Price/mix grew 1%, primarily driven by pricing actions in the marketplace, partially offset by unfavorable mix"
   - value: "24"
     unit: "servings"
     label: "eight-ounce servings per unit case"
@@ -43,10 +47,6 @@ figures:
     unit: "fluid ounces"
     label: "serving size used to define a unit case"
     source_quote: "(24 eight-ounce servings)"
-  - value: "1%"
-    unit: "percent"
-    label: "price/mix contribution"
-    source_quote: "Price/mix grew 1%, primarily driven by pricing actions in the marketplace, partially offset by unfavorable mix"
 ---
 
 ### Coca-Cola raised prices and still sold more drinks

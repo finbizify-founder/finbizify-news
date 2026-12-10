@@ -43,7 +43,7 @@ figures:
 
 ### Jersey Mike's sales grew from new shops and more visits to existing ones
 
-10%. That's how much sales across all Jersey Mike's stores grew in the second quarter compared with a year earlier.
+Sales across all Jersey Mike's stores grew 10% in the second quarter compared with a year earlier.
 
 Stores in the same-store base grew 2.3%, mostly from more transactions. And the chain opened 83 new stores in the quarter.
 

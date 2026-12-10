@@ -39,7 +39,7 @@ figures:
 
 ### Vail Resorts' pass count fell faster than its pass sales dollars
 
-About 12% fewer. That's how many pass products Vail Resorts, the company behind the Epic Pass, had sold for the coming North American ski season as of September 18, compared with the same point a year earlier.
+As of September 18, Vail Resorts, the company behind the Epic Pass, had sold about 12% fewer pass products for the coming North American ski season than at the same point a year earlier.
 
 But sales dollars fell only about 6%. The company said unlimited passes held up better than passes good for fewer days.
 

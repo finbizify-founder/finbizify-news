@@ -27,10 +27,6 @@ terms:
     role: related
 term_reason: "Lennar says it cut effective prices to keep homes selling, letting the market set what buyers would pay."
 figures:
-  - value: "12%"
-    unit: "percent"
-    label: "incentives reflected in average sales price (hook, rounded; source says approximately 12.0%)"
-    source_quote: "reflecting approximately 12.0% in incentives"
   - value: "$372,000"
     unit: "USD"
     label: "average sales price of homes delivered"
@@ -43,11 +39,15 @@ figures:
     unit: "percent"
     label: "incentives reflected in average sales price (body; approximately)"
     source_quote: "reflecting approximately 12.0% in incentives"
+  - value: "12%"
+    unit: "percent"
+    label: "incentives reflected in average sales price (hook, rounded; source says approximately 12.0%)"
+    source_quote: "reflecting approximately 12.0% in incentives"
 ---
 
 ### Lennar used discounts to keep its homes selling
 
-$372,000. That was the average price of a home Lennar delivered in its third quarter, down from $383,000 a year earlier.
+Lennar's average price for a home delivered in its third quarter was $372,000, down from $383,000 a year earlier.
 
 Lennar, which calls itself one of the nation's leading homebuilders, said that price reflected about 12.0% in incentives. Plus what it called "base price adjustments necessary to sustain volume."
 

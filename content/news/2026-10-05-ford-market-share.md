@@ -28,10 +28,6 @@ figures:
     unit: "vehicles"
     label: "third-quarter vehicle sales"
     source_quote: "Third- quarter sales totaled 509,764 vehicles, down 6.6%"
-  - value: "6.6%"
-    unit: "percent"
-    label: "decline in third-quarter sales"
-    source_quote: "Third- quarter sales totaled 509,764 vehicles, down 6.6%"
   - value: "0.4 percentage points"
     unit: "percentage points"
     label: "estimated retail share gain excluding Escape and Corsair (approximately)"
@@ -40,6 +36,10 @@ figures:
     unit: "percent"
     label: "estimated retail share excluding Escape and Corsair"
     source_quote: "Ford estimates its retail share increased approximately 0.4 percentage points year over year to 12.1%"
+  - value: "6.6%"
+    unit: "percent"
+    label: "decline in third-quarter sales"
+    source_quote: "Third- quarter sales totaled 509,764 vehicles, down 6.6%"
   - value: "1%"
     unit: "percent"
     label: "industry sales decline (about)"
@@ -48,7 +48,7 @@ figures:
 
 ### Ford sold fewer vehicles but says its share of the market grew
 
-509,764. That's how many vehicles Ford sold in the third quarter, down 6.6% from a year earlier. Ford says the drop reflects planned changes, including phasing out the Escape and the Corsair.
+Ford sold 509,764 vehicles in the third quarter, down 6.6% from a year earlier. The company says the drop reflects planned changes, including phasing out the Escape and the Corsair.
 
 Leave those two models out, and Ford estimates its share of retail sales rose about 0.4 percentage points to 12.1%. The whole industry dipped about 1%.
 

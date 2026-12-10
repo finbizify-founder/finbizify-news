@@ -27,14 +27,6 @@ terms:
     role: related
 term_reason: "Total sales grew from both new stores and existing ones, the two sources of revenue the item separates."
 figures:
-  - value: "double digits"
-    unit: "percent"
-    label: "comparable sales growth described as double-digit (hook)"
-    source_quote: "double-digit comparable sales growth for the past five quarters"
-  - value: "five"
-    unit: "quarters"
-    label: "number of straight quarters of double-digit comparable growth (hook)"
-    source_quote: "double-digit comparable sales growth for the past five quarters"
   - value: "$1.26 billion"
     unit: "USD"
     label: "second-quarter net sales"
@@ -47,6 +39,14 @@ figures:
     unit: "percent"
     label: "comparable sales growth"
     source_quote: "comparable sales increased by 14.1%"
+  - value: "double digits"
+    unit: "percent"
+    label: "comparable sales growth described as double-digit (hook)"
+    source_quote: "double-digit comparable sales growth for the past five quarters"
+  - value: "five"
+    unit: "quarters"
+    label: "number of straight quarters of double-digit comparable growth (hook)"
+    source_quote: "double-digit comparable sales growth for the past five quarters"
   - value: "2,022"
     unit: "stores"
     label: "store count at quarter end"
@@ -55,7 +55,7 @@ figures:
 
 ### Five Below grew from new stores and from the ones it already had
 
-$1.26 billion. That's what Five Below sold in its second quarter, up 22.9% from a year earlier.
+Five Below sold $1.26 billion in its second quarter, up 22.9% from a year earlier.
 
 Comparable sales rose 14.1%. And the chain ended the quarter with 2,022 stores.
 

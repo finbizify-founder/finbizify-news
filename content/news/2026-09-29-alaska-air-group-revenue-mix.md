@@ -35,19 +35,19 @@ figures:
     unit: "percentage points"
     label: "increase in revenue share outside the main cabin"
     source_quote: "Increased revenue outside the main cabin by five points in two years"
-  - value: "two years"
-    unit: "years"
-    label: "period over which the share rose five points"
-    source_quote: "Increased revenue outside the main cabin by five points in two years"
   - value: "60%"
     unit: "percent"
     label: "goal for share of revenue outside the main cabin, over time"
     source_quote: "with a goal to grow that mix from 53% today to 60% over time"
+  - value: "two years"
+    unit: "years"
+    label: "period over which the share rose five points"
+    source_quote: "Increased revenue outside the main cabin by five points in two years"
 ---
 
 ### Alaska Air Group is earning more of its money outside the main cabin
 
-53%. That's the share of revenue Alaska Air Group, which runs Alaska Airlines and Hawaiian Airlines, says now comes from outside the main cabin. The company said that share rose five points in two years.
+Alaska Air Group, which runs Alaska Airlines and Hawaiian Airlines, says 53% of its revenue now comes from outside the main cabin. The company said that share rose five points in two years.
 
 It counts premium seats, international flying, its Atmos Rewards loyalty program and cargo in that group. At its 2026 Investor Day it announced a new Premium Reserve cabin and new lounges, and said it aims to push the share to 60% over time.
 

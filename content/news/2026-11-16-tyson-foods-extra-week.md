@@ -40,7 +40,7 @@ figures:
 
 ### Tyson's sales rose in a quarter that had an extra week
 
-$14,585 million. That's what Tyson Foods, the company behind Jimmy Dean, Hillshire Farm and Ball Park, sold in its fourth quarter.
+Tyson Foods, the company behind Jimmy Dean, Hillshire Farm and Ball Park, sold $14,585 million in its fourth quarter.
 
 But that quarter ran 14 weeks. Take the extra week out, as Tyson does in its own adjusted numbers, and sales were $13,536 million. That's a bit less than the same quarter a year earlier.
 

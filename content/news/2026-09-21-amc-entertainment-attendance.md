@@ -27,22 +27,22 @@ terms:
     role: related
 term_reason: "Revenue rose mainly because more seats were filled, the unsold-seats-can't-be-stored idea behind capacity."
 figures:
-  - value: "35.9%"
-    unit: "percent"
-    label: "attendance growth"
-    source_quote: "Attendance (in thousands) 58,203 42,840 15,363 35.9 %"
   - value: "42.2%"
     unit: "percent"
     label: "revenue growth"
     source_quote: "Company consolidated total revenue $ 1,334.8 $ 937.2 $ 397.6 42.2 %"
-  - value: "$1,334.8 million"
-    unit: "USD"
-    label: "company consolidated total revenue, two months ended August 31"
-    source_quote: "Company consolidated total revenue $ 1,334.8 $ 937.2"
+  - value: "35.9%"
+    unit: "percent"
+    label: "attendance growth"
+    source_quote: "Attendance (in thousands) 58,203 42,840 15,363 35.9 %"
   - value: "$22.93"
     unit: "USD"
     label: "total revenue per patron"
     source_quote: "Total revenue per patron $ 22.93 $ 21.88 $ 1.05 4.8 %"
+  - value: "$1,334.8 million"
+    unit: "USD"
+    label: "company consolidated total revenue, two months ended August 31"
+    source_quote: "Company consolidated total revenue $ 1,334.8 $ 937.2"
   - value: "4.8%"
     unit: "percent"
     label: "growth in total revenue per patron"
@@ -51,7 +51,7 @@ figures:
 
 ### AMC's revenue grew mostly because more people showed up
 
-42.2%. That's how much AMC Entertainment's revenue grew in the two months ended August 31, to $1,334.8 million, in preliminary figures the company filed.
+AMC Entertainment's revenue grew 42.2% in the two months ended August 31, to $1,334.8 million, in preliminary figures the company filed.
 
 Most of that came from bodies in seats. Attendance rose 35.9%. The average moviegoer spent $22.93 on tickets, food and drinks and everything else, up 4.8%.
 

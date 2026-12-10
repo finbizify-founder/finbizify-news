@@ -27,10 +27,6 @@ terms:
     role: related
 term_reason: "Nike attributes the margin gain mainly to lower warehousing and logistics costs."
 figures:
-  - value: "4%"
-    unit: "percent"
-    label: "revenue decline, reported basis (hook and body); source writes 4 percent"
-    source_quote: "First quarter revenues were $11.2 billion, down 4 percent on a reported basis"
   - value: "$11.2 billion"
     unit: "USD"
     label: "revenues for the three months ended August 31"
@@ -43,6 +39,10 @@ figures:
     unit: "basis points"
     label: "gross margin expansion"
     source_quote: "Gross margin expanded 60 basis points to 42.8 percent, primarily due to lower warehousing and logistics costs"
+  - value: "4%"
+    unit: "percent"
+    label: "revenue decline, reported basis (hook and body); source writes 4 percent"
+    source_quote: "First quarter revenues were $11.2 billion, down 4 percent on a reported basis"
   - value: "0.6 of a percentage point"
     unit: "percentage points"
     label: "60 basis points restated by the item (unit conversion, 100 basis points = 1 percentage point); 0.6 itself not in source"
@@ -51,7 +51,7 @@ figures:
 
 ### Nike's gross margin rose as its sales fell
 
-$11.2 billion. That's what Nike brought in during the three months that ended August 31, down 4% on a reported basis.
+Nike brought in $11.2 billion in the three months that ended August 31, down 4% on a reported basis.
 
 But its gross margin rose to 42.8%, up 60 basis points, which is 0.6 of a percentage point. Nike said the main reason was lower warehousing and logistics costs.
 

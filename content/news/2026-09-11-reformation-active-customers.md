@@ -43,7 +43,7 @@ figures:
 
 ### Reformation's sales grew from more customers as spending per customer dipped
 
-21.2%. That's how much Reformation's direct-to-consumer sales grew in its second quarter, mostly because its count of active customers rose 22.9%.
+Reformation's direct-to-consumer sales grew 21.2% in its second quarter, mostly because its count of active customers rose 22.9%.
 
 But each customer brought in 1.4% less on average. The company said new customers typically start out spending less.
 

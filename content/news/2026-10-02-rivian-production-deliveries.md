@@ -36,7 +36,7 @@ figures:
 
 ### Rivian built a few more vehicles than it delivered last quarter
 
-19,751 vehicles built at its factory in Normal, Illinois. 19,248 delivered to buyers. Those are Rivian's numbers for the quarter that ended September 30.
+Rivian built 19,751 vehicles at its factory in Normal, Illinois, in the quarter that ended September 30, and delivered 19,248 to buyers.
 
 So more came off the line than went out the door.
 

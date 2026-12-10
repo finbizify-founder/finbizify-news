@@ -43,7 +43,7 @@ figures:
 
 ### Domino's makes most of its revenue selling supplies to pizza stores
 
-$746.2 million. That's what Domino's supply chain business brought in during the third quarter, selling food and cardboard to stores. Total revenue was $1,185.6 million.
+Domino's supply chain business brought in $746.2 million during the third quarter, selling food and cardboard to stores. Total revenue was $1,185.6 million.
 
 Its own U.S. stores brought in $61.4 million. That fell after Domino's refranchised some U.S. markets in the second quarter, meaning it sold company stores to franchise owners.
 

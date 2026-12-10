@@ -39,7 +39,7 @@ figures:
 
 ### Chime agreed to buy the bank behind its members' accounts
 
-$590 million in cash. That's what Chime agreed to pay for Stride Bank, the bank it's worked with for more than seven years.
+Chime agreed to pay $590 million in cash for Stride Bank, the bank it's worked with for more than seven years.
 
 Once the deal closes, Stride becomes Chime Bank. Chime expects that in the first half of 2027, pending approval from federal bank regulators.
 

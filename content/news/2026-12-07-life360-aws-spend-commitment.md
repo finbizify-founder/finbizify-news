@@ -36,7 +36,7 @@ figures:
 
 ### Life360 promised Amazon Web Services a minimum spend in exchange for a discount
 
-$260.40 million. That's how much Life360 agreed to spend on Amazon Web Services from December 2026 through 2031, in exchange for discounted pricing.
+Life360 agreed to spend $260.40 million on Amazon Web Services from December 2026 through 2031, in exchange for discounted pricing.
 
 The first year's commitment is $47.70 million. If Life360 spends less than a year's commitment, it pays the shortfall anyway.
 

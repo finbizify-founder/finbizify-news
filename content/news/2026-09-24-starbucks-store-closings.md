@@ -43,7 +43,7 @@ figures:
 
 ### Starbucks is closing some of its North American coffeehouses
 
-About 250. That's how many North American coffeehouses Starbucks plans to close, out of more than 18,000 it has there, according to a filing dated September 24.
+Starbucks plans to close about 250 of its North American coffeehouses, out of more than 18,000 it has there, according to a filing dated September 24.
 
 Closing them costs money too. Starbucks expects about $300 million in restructuring charges, and says the cash part goes mainly to getting out of leases and paying separated employees.
 

@@ -40,7 +40,7 @@ figures:
 
 ### Yelp is cutting jobs and putting most of the savings back into the business
 
-Nearly 5% of Yelp's full-time employees. That's how many the job cuts it announced to staff on November 18 are expected to affect.
+The job cuts Yelp announced to staff on November 18 are expected to affect nearly 5% of its full-time employees.
 
 Yelp expects about $14 million to $16 million in charges, including severance. It says it will reinvest most of the cash it saves, with a focus on its offerings built on artificial intelligence (AI).
 

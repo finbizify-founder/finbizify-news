@@ -28,10 +28,6 @@ figures:
     unit: "USD"
     label: "entertainment revenues, second quarter"
     source_quote: "Entertainment revenues $ 332.6 61.1 % $ 364.5"
-  - value: "$211.5 million"
-    unit: "USD"
-    label: "food and beverage revenues, second quarter"
-    source_quote: "Food and beverage revenues 211.5 38.9 % 192.9"
   - value: "9.2%"
     unit: "percent"
     label: "cost of entertainment as a share of entertainment revenue"
@@ -40,11 +36,15 @@ figures:
     unit: "percent"
     label: "cost of food and beverage as a share of food and beverage revenue"
     source_quote: "Cost of food and beverage 52.5 24.8 %"
+  - value: "$211.5 million"
+    unit: "USD"
+    label: "food and beverage revenues, second quarter"
+    source_quote: "Food and beverage revenues 211.5 38.9 % 192.9"
 ---
 
 ### Dave & Buster's sold more food and less game play
 
-$332.6 million. That's what Dave & Buster's, which also runs Main Event, took in from entertainment in its second quarter, down from a year earlier.
+Dave & Buster's, which also runs Main Event, took in $332.6 million from entertainment in its second quarter, down from a year earlier.
 
 Food and beverage went the other way, up to $211.5 million.
 

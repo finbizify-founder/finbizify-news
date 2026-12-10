@@ -36,7 +36,7 @@ figures:
 
 ### Outback's parent company agreed to buy a bankrupt franchisee's restaurants
 
-61 Outback Steakhouse restaurants. That's how many Out West Restaurant Group runs as a franchisee in the western United States. On November 2 it filed for bankruptcy.
+Out West Restaurant Group runs 61 Outback Steakhouse restaurants as a franchisee in the western United States. On November 2 it filed for bankruptcy.
 
 Bloomin' Brands, the company that franchises Outback, agreed to buy nearly all of Out West's assets for $26.3 million, before adjustments. Other bidders can still top that offer in a court-run sale.
 

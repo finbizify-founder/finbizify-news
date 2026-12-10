@@ -32,7 +32,7 @@ figures:
 
 ### Block agreed to settle a lawsuit from people who bought its stock
 
-About $442.5 million. That's the amount Block, which runs Cash App and Square, agreed on November 17 to settle a class action for.
+Block, which runs Cash App and Square, agreed on November 17 to settle a class action for about $442.5 million.
 
 A class action is one lawsuit filed for a whole group. This group bought Block stock between 2020 and 2024. The deal still needs a court's preliminary and final approval.
 

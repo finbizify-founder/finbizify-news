@@ -40,7 +40,7 @@ figures:
 
 ### Cinemark is sending some of its cash to shareholders
 
-$0.09 a share. That's the quarterly cash dividend Cinemark's board declared on November 13, to be paid December 9.
+On November 13, Cinemark's board declared a quarterly cash dividend of $0.09 a share, to be paid December 9.
 
 Cinemark runs nearly 500 theaters with more than 5,600 screens in the US and in South and Central America.
 

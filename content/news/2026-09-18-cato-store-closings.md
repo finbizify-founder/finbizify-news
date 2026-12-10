@@ -40,7 +40,7 @@ figures:
 
 ### Cato is closing more stores as their leases run out
 
-About 120 stores. That's how many Cato now plans to close this fiscal year, after adding roughly 70 more to the list.
+Cato now plans to close about 120 stores this fiscal year, after adding roughly 70 more to the list.
 
 Those added stores are all at the end of their leases, so Cato says it won't pay rent on them past 2026.
 

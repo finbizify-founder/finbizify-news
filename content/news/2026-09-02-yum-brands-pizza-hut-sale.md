@@ -31,10 +31,6 @@ figures:
     unit: "USD"
     label: "approximate price for Pizza Hut outside mainland China"
     source_quote: "to LongRange Capital (“LongRange”) for approximately $1.5 billion, subject to certain adjustments"
-  - value: "two"
-    unit: "count"
-    label: "number of Pizza Hut sale transactions"
-    source_quote: "completes Yum!’s sale of Pizza Hut through two separate transactions for $2.7 billion in the aggregate"
   - value: "$2.7 billion"
     unit: "USD"
     label: "aggregate proceeds across both transactions"
@@ -43,11 +39,15 @@ figures:
     unit: "restaurants"
     label: "restaurant count (more than)"
     source_quote: "franchise or operate more than 44,000 restaurants in 151 countries and territories"
+  - value: "two"
+    unit: "count"
+    label: "number of Pizza Hut sale transactions"
+    source_quote: "completes Yum!’s sale of Pizza Hut through two separate transactions for $2.7 billion in the aggregate"
 ---
 
 ### Taco Bell's parent company finished selling Pizza Hut
 
-About $1.5 billion. That's the approximate price LongRange Capital paid Yum Brands for Pizza Hut outside mainland China, in a sale that closed September 1. The China business already went to Yum China in August, and the two deals add up to $2.7 billion.
+LongRange Capital paid Yum Brands about $1.5 billion for Pizza Hut outside mainland China, in a sale that closed September 1. The China business already went to Yum China in August, and the two deals add up to $2.7 billion.
 
 So Yum is now KFC, Taco Bell and Habit Burger & Grill. That's more than 44,000 restaurants.
 

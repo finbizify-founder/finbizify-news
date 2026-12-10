@@ -150,7 +150,7 @@
       "headline": "Taco Bell's parent company finished selling Pizza Hut",
       "hook": "Pizza Hut no longer belongs to the company behind Taco Bell and KFC.",
       "what_happened": [
-        "About $1.5 billion. That's the approximate price LongRange Capital paid Yum Brands for Pizza Hut outside mainland China, in a sale that closed September 1. The China business already went to Yum China in August, and the two deals add up to $2.7 billion.",
+        "LongRange Capital paid Yum Brands about $1.5 billion for Pizza Hut outside mainland China, in a sale that closed September 1. The China business already went to Yum China in August, and the two deals add up to $2.7 billion.",
         "So Yum is now KFC, Taco Bell and Habit Burger & Grill. That's more than 44,000 restaurants."
       ],
       "concept_name": "Segment mix",
@@ -159,19 +159,19 @@
       "terms": [
         {
           "term": "Core competency",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "primary",
           "definition": "The thing a business is genuinely better at than competitors."
         },
         {
           "term": "Trade-off",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "What you give up when you pick one option over another."
         },
         {
           "term": "Market segmentation",
-          "label": "Rainmaker Lesson",
+          "label": "Rainmaker",
           "role": "related",
           "definition": "Splitting a broad market into smaller groups that share traits."
         }
@@ -180,21 +180,22 @@
       "figures": [
         {
           "value": "$1.5 billion",
+          "unit": "USD",
+          "display": "$1.5 billion",
           "label": "approximate price for Pizza Hut outside mainland China",
           "quote": "to LongRange Capital (“LongRange”) for approximately $1.5 billion, subject to certain adjustments"
         },
         {
-          "value": "two",
-          "label": "number of Pizza Hut sale transactions",
-          "quote": "completes Yum!’s sale of Pizza Hut through two separate transactions for $2.7 billion in the aggregate"
-        },
-        {
           "value": "$2.7 billion",
+          "unit": "USD",
+          "display": "$2.7 billion",
           "label": "aggregate proceeds across both transactions",
           "quote": "completes Yum!’s sale of Pizza Hut through two separate transactions for $2.7 billion in the aggregate"
         },
         {
           "value": "44,000",
+          "unit": "restaurants",
+          "display": "44,000 restaurants",
           "label": "restaurant count (more than)",
           "quote": "franchise or operate more than 44,000 restaurants in 151 countries and territories"
         }
@@ -202,7 +203,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/1041061/000104106126000187/a8kex991912026.htm",
       "source_date": "2026-09-01",
       "source_label": "SEC filing, September 1",
-      "repo_path": "content/news/2026-09-02-yum-brands-pizza-hut-sale.md"
+      "repo_path": "content/news/2026-09-02-yum-brands-pizza-hut-sale.md",
+      "latest_week": false
     },
     {
       "slug": "2026-09-03",
@@ -215,7 +217,7 @@
       "headline": "Five Below grew from new stores and from the ones it already had",
       "hook": "Five Below's comparable sales have grown by double digits for five straight quarters.",
       "what_happened": [
-        "$1.26 billion. That's what Five Below sold in its second quarter, up 22.9% from a year earlier.",
+        "Five Below sold $1.26 billion in its second quarter, up 22.9% from a year earlier.",
         "Comparable sales rose 14.1%. And the chain ended the quarter with 2,022 stores."
       ],
       "concept_name": "Comparable sales",
@@ -224,19 +226,19 @@
       "terms": [
         {
           "term": "Revenue",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "primary",
           "definition": "Total money in from sales before costs: price times how many sold."
         },
         {
           "term": "Capital",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "The things a business uses to produce its products and services."
         },
         {
           "term": "Demand",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "How much buyers want at a given price."
         }
@@ -244,40 +246,32 @@
       "term_reason": "Total sales grew from both new stores and existing ones, the two sources of revenue the item separates.",
       "figures": [
         {
-          "value": "double digits",
-          "label": "comparable sales growth described as double-digit",
-          "quote": "double-digit comparable sales growth for the past five quarters"
-        },
-        {
-          "value": "five",
-          "label": "number of straight quarters of double-digit comparable growth",
-          "quote": "double-digit comparable sales growth for the past five quarters"
-        },
-        {
           "value": "$1.26 billion",
+          "unit": "USD",
+          "display": "$1.26 billion",
           "label": "second-quarter net sales",
           "quote": "Net sales increased by 22.9% to $1.26 billion"
         },
         {
           "value": "22.9%",
+          "unit": "percent",
+          "display": "22.9%",
           "label": "net sales growth",
           "quote": "Net sales increased by 22.9% to $1.26 billion"
         },
         {
           "value": "14.1%",
+          "unit": "percent",
+          "display": "14.1%",
           "label": "comparable sales growth",
           "quote": "comparable sales increased by 14.1%"
-        },
-        {
-          "value": "2,022",
-          "label": "store count at quarter end",
-          "quote": "ended the quarter with 2,022 stores in 46 states"
         }
       ],
       "source_url": "https://www.sec.gov/Archives/edgar/data/1177609/000117760926000023/q22026fivebelowexhibit991.htm",
       "source_date": "2026-09-02",
       "source_label": "SEC filing, September 2",
-      "repo_path": "content/news/2026-09-03-five-below-comparable-sales.md"
+      "repo_path": "content/news/2026-09-03-five-below-comparable-sales.md",
+      "latest_week": false
     },
     {
       "slug": "2026-09-04",
@@ -299,19 +293,19 @@
       "terms": [
         {
           "term": "Cost",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "primary",
           "definition": "What a business spends to make and deliver its product."
         },
         {
           "term": "Profit margin",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "Profit divided by revenue: the cents of each sales dollar kept."
         },
         {
           "term": "Supply shifters",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "Input costs, technology and number of suppliers change supply apart from price."
         }
@@ -319,22 +313,23 @@
       "term_reason": "Tariff refunds lowered cost of goods sold, which is what lifted the margin while sales fell.",
       "figures": [
         {
-          "value": "4%",
-          "label": "net revenue decline",
-          "quote": "Net revenue decreased 4% to $2.4 billion"
-        },
-        {
           "value": "$2.4 billion",
+          "unit": "USD",
+          "display": "$2.4 billion",
           "label": "second-quarter net revenue",
           "quote": "Net revenue decreased 4% to $2.4 billion"
         },
         {
           "value": "60.5%",
+          "unit": "percent",
+          "display": "60.5%",
           "label": "gross margin",
           "quote": "gross margin increased 200 basis points to 60.5%"
         },
         {
           "value": "$134.5 million",
+          "unit": "USD",
+          "display": "$134.5 million",
           "label": "tariff refunds",
           "quote": "This includes $134.5 million of tariff refunds (1) which increased gross margin by 560 basis points"
         }
@@ -342,7 +337,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000126/lulu-20260802xex991.htm",
       "source_date": "2026-09-03",
       "source_label": "SEC filing, September 3",
-      "repo_path": "content/news/2026-09-04-lululemon-gross-margin.md"
+      "repo_path": "content/news/2026-09-04-lululemon-gross-margin.md",
+      "latest_week": false
     },
     {
       "slug": "2026-09-07",
@@ -364,7 +360,8 @@
       "source_url": "",
       "source_date": "",
       "source_label": "",
-      "repo_path": ""
+      "repo_path": "",
+      "latest_week": false
     },
     {
       "slug": "2026-09-08",
@@ -377,7 +374,7 @@
       "headline": "Chime agreed to buy the bank behind its members' accounts",
       "hook": "Chime is buying the bank behind its members' accounts.",
       "what_happened": [
-        "$590 million in cash. That's what Chime agreed to pay for Stride Bank, the bank it's worked with for more than seven years.",
+        "Chime agreed to pay $590 million in cash for Stride Bank, the bank it's worked with for more than seven years.",
         "Once the deal closes, Stride becomes Chime Bank. Chime expects that in the first half of 2027, pending approval from federal bank regulators."
       ],
       "concept_name": "Buying growth vs. building it",
@@ -386,19 +383,19 @@
       "terms": [
         {
           "term": "Vertical integration",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "primary",
           "definition": "Owning a step of the supply chain instead of buying from it."
         },
         {
           "term": "Make vs. buy",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "Produce a piece in-house or buy it from a supplier."
         },
         {
           "term": "Supplier power",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "How much leverage a supplier has over the business buying from it."
         }
@@ -407,11 +404,15 @@
       "figures": [
         {
           "value": "$590 million",
+          "unit": "USD",
+          "display": "$590 million",
           "label": "cash purchase price for Stride Bank",
           "quote": "to acquire Stride Bank, N.A. (“Stride”) for $590 million in cash"
         },
         {
           "value": "seven years",
+          "unit": "years",
+          "display": "seven years",
           "label": "length of the bank partnership (more than)",
           "quote": "has been Chime’s bank partner for more than seven years"
         }
@@ -419,7 +420,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/1795586/000119312526385383/d948605dex991.htm",
       "source_date": "2026-09-08",
       "source_label": "SEC filing, September 8",
-      "repo_path": "content/news/2026-09-08-chime-stride-bank.md"
+      "repo_path": "content/news/2026-09-08-chime-stride-bank.md",
+      "latest_week": false
     },
     {
       "slug": "2026-09-09",
@@ -432,7 +434,7 @@
       "headline": "Jersey Mike's sales grew from new shops and more visits to existing ones",
       "hook": "Jersey Mike's opened 83 new stores in one quarter.",
       "what_happened": [
-        "10%. That's how much sales across all Jersey Mike's stores grew in the second quarter compared with a year earlier.",
+        "Sales across all Jersey Mike's stores grew 10% in the second quarter compared with a year earlier.",
         "Stores in the same-store base grew 2.3%, mostly from more transactions. And the chain opened 83 new stores in the quarter."
       ],
       "concept_name": "Comparable sales",
@@ -441,19 +443,19 @@
       "terms": [
         {
           "term": "Purchasing patterns",
-          "label": "Rainmaker Lesson",
+          "label": "Rainmaker",
           "role": "primary",
           "definition": "How often, when and how much a customer buys."
         },
         {
           "term": "Capital",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "The things a business uses to produce its products and services."
         },
         {
           "term": "Revenue",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "Total money in from sales before costs: price times how many sold."
         }
@@ -462,16 +464,22 @@
       "figures": [
         {
           "value": "83",
+          "unit": "stores",
+          "display": "83 stores",
           "label": "new stores opened in the quarter",
           "quote": "Opened 83 new stores, driving net unit growth of 8.1% year over year"
         },
         {
           "value": "10%",
+          "unit": "percent",
+          "display": "10%",
           "label": "systemwide sales growth",
           "quote": "Systemwide sales increased 10% year over year to $1.210 billion"
         },
         {
           "value": "2.3%",
+          "unit": "percent",
+          "display": "2.3%",
           "label": "same-store sales growth",
           "quote": "Same-store sales increased 2.3%, primarily driven by transaction growth"
         }
@@ -479,7 +487,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/2127043/000212704326000008/q22026earningsrelease.htm",
       "source_date": "2026-09-09",
       "source_label": "SEC filing, September 9",
-      "repo_path": "content/news/2026-09-09-jersey-mikes-new-stores.md"
+      "repo_path": "content/news/2026-09-09-jersey-mikes-new-stores.md",
+      "latest_week": false
     },
     {
       "slug": "2026-09-10",
@@ -501,19 +510,19 @@
       "terms": [
         {
           "term": "Interchange",
-          "label": "Investor Lesson",
+          "label": "Investor",
           "role": "primary",
           "definition": "The core piece of a merchant fee, split between banks."
         },
         {
           "term": "Merchant fees",
-          "label": "Investor Lesson",
+          "label": "Investor",
           "role": "related",
           "definition": "What a business pays every time it accepts a card."
         },
         {
           "term": "Profit",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "Revenue minus all costs."
         }
@@ -522,6 +531,8 @@
       "figures": [
         {
           "value": "$240 million",
+          "unit": "USD",
+          "display": "$240 million",
           "label": "one-time pre-tax benefit, net of legal fees (approximately)",
           "quote": "resulting in a one-time pre-tax benefit of approximately $240 million, net of associated legal fees"
         }
@@ -529,7 +540,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/1531152/000110465926105906/tm2624998d1_8k.htm",
       "source_date": "2026-09-08",
       "source_label": "SEC filing, September 8",
-      "repo_path": "content/news/2026-09-10-bjs-wholesale-settlement.md"
+      "repo_path": "content/news/2026-09-10-bjs-wholesale-settlement.md",
+      "latest_week": false
     },
     {
       "slug": "2026-09-11",
@@ -542,7 +554,7 @@
       "headline": "Reformation's sales grew from more customers as spending per customer dipped",
       "hook": "Reformation says new customers typically start out spending less.",
       "what_happened": [
-        "21.2%. That's how much Reformation's direct-to-consumer sales grew in its second quarter, mostly because its count of active customers rose 22.9%.",
+        "Reformation's direct-to-consumer sales grew 21.2% in its second quarter, mostly because its count of active customers rose 22.9%.",
         "But each customer brought in 1.4% less on average. The company said new customers typically start out spending less."
       ],
       "concept_name": "Traffic vs. ticket",
@@ -551,19 +563,19 @@
       "terms": [
         {
           "term": "Customer lifetime value (CLV)",
-          "label": "Rainmaker Lesson",
+          "label": "Rainmaker",
           "role": "primary",
           "definition": "What one customer is worth over the whole time they buy."
         },
         {
           "term": "Customer loyalty and retention",
-          "label": "Rainmaker Lesson",
+          "label": "Rainmaker",
           "role": "related",
           "definition": "Keeping the customers you have so they buy again."
         },
         {
           "term": "Purchasing patterns",
-          "label": "Rainmaker Lesson",
+          "label": "Rainmaker",
           "role": "related",
           "definition": "How often, when and how much a customer buys."
         }
@@ -572,16 +584,22 @@
       "figures": [
         {
           "value": "21.2%",
+          "unit": "percent",
+          "display": "21.2%",
           "label": "direct-to-consumer net revenue growth",
           "quote": "DTC net revenue grew 21.2% to $135.3 million"
         },
         {
           "value": "22.9%",
+          "unit": "percent",
+          "display": "22.9%",
           "label": "increase in active customers",
           "quote": "primarily driven by a 22.9% increase in Active Customers"
         },
         {
           "value": "1.4%",
+          "unit": "percent",
+          "display": "1.4%",
           "label": "decline in direct-to-consumer net revenue per customer",
           "quote": "partially offset by a 1.4% decline in DTC Net Revenue per Customer"
         }
@@ -589,7 +607,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/1787117/000162828026061327/earningsreleaseq2fy26_.htm",
       "source_date": "2026-09-10",
       "source_label": "SEC filing, September 10",
-      "repo_path": "content/news/2026-09-11-reformation-active-customers.md"
+      "repo_path": "content/news/2026-09-11-reformation-active-customers.md",
+      "latest_week": false
     },
     {
       "slug": "2026-09-14",
@@ -602,7 +621,7 @@
       "headline": "Dave & Buster's sold more food and less game play",
       "hook": "Dave & Buster's sold more food and fewer games than a year ago.",
       "what_happened": [
-        "$332.6 million. That's what Dave & Buster's, which also runs Main Event, took in from entertainment in its second quarter, down from a year earlier.",
+        "Dave & Buster's, which also runs Main Event, took in $332.6 million from entertainment in its second quarter, down from a year earlier.",
         "Food and beverage went the other way, up to $211.5 million.",
         "And the two don't cost the same to sell. The company's cost of entertainment was 9.2% of entertainment revenue. For food and beverage, it was 24.8%."
       ],
@@ -612,13 +631,13 @@
       "terms": [
         {
           "term": "Profit margin",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "primary",
           "definition": "Profit divided by revenue: the cents of each sales dollar kept."
         },
         {
           "term": "Cost",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "What a business spends to make and deliver its product."
         }
@@ -627,21 +646,22 @@
       "figures": [
         {
           "value": "$332.6 million",
+          "unit": "USD",
+          "display": "$332.6 million",
           "label": "entertainment revenues, second quarter",
           "quote": "Entertainment revenues $ 332.6 61.1 % $ 364.5"
         },
         {
-          "value": "$211.5 million",
-          "label": "food and beverage revenues, second quarter",
-          "quote": "Food and beverage revenues 211.5 38.9 % 192.9"
-        },
-        {
           "value": "9.2%",
+          "unit": "percent",
+          "display": "9.2%",
           "label": "cost of entertainment as a share of entertainment revenue",
           "quote": "Cost of entertainment 30.7 9.2 %"
         },
         {
           "value": "24.8%",
+          "unit": "percent",
+          "display": "24.8%",
           "label": "cost of food and beverage as a share of food and beverage revenue",
           "quote": "Cost of food and beverage 52.5 24.8 %"
         }
@@ -649,7 +669,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/1525769/000152576926000039/play-2026q2er8kxexx991.htm",
       "source_date": "2026-09-14",
       "source_label": "SEC filing, September 14",
-      "repo_path": "content/news/2026-09-14-dave-and-busters-game-food-mix.md"
+      "repo_path": "content/news/2026-09-14-dave-and-busters-game-food-mix.md",
+      "latest_week": false
     },
     {
       "slug": "2026-09-15",
@@ -657,7 +678,7 @@
       "weekday": "Tue",
       "week_slug": "week-of-2026-09-14",
       "empty": true,
-      "empty_note": "Nothing passed our filters",
+      "empty_note": "No notable company news",
       "company": "",
       "headline": "",
       "hook": "",
@@ -671,7 +692,8 @@
       "source_url": "",
       "source_date": "",
       "source_label": "",
-      "repo_path": ""
+      "repo_path": "",
+      "latest_week": false
     },
     {
       "slug": "2026-09-16",
@@ -684,7 +706,7 @@
       "headline": "Lennar used discounts to keep its homes selling",
       "hook": "Lennar's average home price last quarter reflected about 12% in incentives.",
       "what_happened": [
-        "$372,000. That was the average price of a home Lennar delivered in its third quarter, down from $383,000 a year earlier.",
+        "Lennar's average price for a home delivered in its third quarter was $372,000, down from $383,000 a year earlier.",
         "Lennar, which calls itself one of the nation's leading homebuilders, said that price reflected about 12.0% in incentives. Plus what it called \"base price adjustments necessary to sustain volume.\""
       ],
       "concept_name": "Pricing power",
@@ -693,19 +715,19 @@
       "terms": [
         {
           "term": "Price taker vs. price maker",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "primary",
           "definition": "Whether a business has to accept the market price or can set its own."
         },
         {
           "term": "Incentives",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "Anything that changes what a person or business is rewarded for."
         },
         {
           "term": "Demand",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "How much buyers want at a given price."
         }
@@ -713,22 +735,23 @@
       "term_reason": "Lennar says it cut effective prices to keep homes selling, letting the market set what buyers would pay.",
       "figures": [
         {
-          "value": "12%",
-          "label": "incentives reflected in average sales price",
-          "quote": "reflecting approximately 12.0% in incentives"
-        },
-        {
           "value": "$372,000",
+          "unit": "USD",
+          "display": "$372,000",
           "label": "average sales price of homes delivered",
           "quote": "The average sales price of homes delivered was $372,000 in the third quarter of 2026"
         },
         {
           "value": "$383,000",
+          "unit": "USD",
+          "display": "$383,000",
           "label": "prior-year average sales price",
           "quote": "compared to $383,000 in the third quarter of 2025"
         },
         {
           "value": "12.0%",
+          "unit": "percent",
+          "display": "12.0%",
           "label": "incentives reflected in average sales price (approximately)",
           "quote": "reflecting approximately 12.0% in incentives"
         }
@@ -736,7 +759,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/920760/000162828026062287/ex991-2026831x8kq3.htm",
       "source_date": "2026-09-16",
       "source_label": "SEC filing, September 16",
-      "repo_path": "content/news/2026-09-16-lennar-incentives.md"
+      "repo_path": "content/news/2026-09-16-lennar-incentives.md",
+      "latest_week": false
     },
     {
       "slug": "2026-09-17",
@@ -744,7 +768,7 @@
       "weekday": "Thu",
       "week_slug": "week-of-2026-09-14",
       "empty": true,
-      "empty_note": "Nothing passed our filters",
+      "empty_note": "No notable company news",
       "company": "",
       "headline": "",
       "hook": "",
@@ -758,7 +782,8 @@
       "source_url": "",
       "source_date": "",
       "source_label": "",
-      "repo_path": ""
+      "repo_path": "",
+      "latest_week": false
     },
     {
       "slug": "2026-09-18",
@@ -771,7 +796,7 @@
       "headline": "Cato is closing more stores as their leases run out",
       "hook": "Cato used to give struggling stores an extra year to improve.",
       "what_happened": [
-        "About 120 stores. That's how many Cato now plans to close this fiscal year, after adding roughly 70 more to the list.",
+        "Cato now plans to close about 120 stores this fiscal year, after adding roughly 70 more to the list.",
         "Those added stores are all at the end of their leases, so Cato says it won't pay rent on them past 2026.",
         "In past years, it renewed weak stores for one more year to give them time. This year, citing pressure on its customers' spending money, it didn't expect them to improve enough."
       ],
@@ -781,13 +806,13 @@
       "terms": [
         {
           "term": "Economies of scale",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "primary",
           "definition": "Cost per unit falls as a business gets bigger."
         },
         {
           "term": "Trade-off",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "What you give up when you pick one option over another."
         }
@@ -796,16 +821,22 @@
       "figures": [
         {
           "value": "120",
+          "unit": "stores",
+          "display": "120 stores",
           "label": "total planned store closures this fiscal year (approximately)",
           "quote": "bringing total planned stores closures to approximately 120 stores in fiscal 2026"
         },
         {
           "value": "70",
+          "unit": "stores",
+          "display": "70 stores",
           "label": "additional stores added to the closing list (approximately)",
           "quote": "plan to close approximately 70 additional underperforming stores"
         },
         {
           "value": "one more year",
+          "unit": "years",
+          "display": "one more year",
           "label": "past practice of renewing marginal stores",
           "quote": "marginal stores were renewed for an additional year to give the store more time"
         }
@@ -813,7 +844,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/18255/000156276226000106/exhibit99.htm",
       "source_date": "2026-09-18",
       "source_label": "SEC filing, September 18",
-      "repo_path": "content/news/2026-09-18-cato-store-closings.md"
+      "repo_path": "content/news/2026-09-18-cato-store-closings.md",
+      "latest_week": false
     },
     {
       "slug": "2026-09-21",
@@ -826,7 +858,7 @@
       "headline": "AMC's revenue grew mostly because more people showed up",
       "hook": "AMC's theater attendance rose 35.9% over two months, compared with a year earlier.",
       "what_happened": [
-        "42.2%. That's how much AMC Entertainment's revenue grew in the two months ended August 31, to $1,334.8 million, in preliminary figures the company filed.",
+        "AMC Entertainment's revenue grew 42.2% in the two months ended August 31, to $1,334.8 million, in preliminary figures the company filed.",
         "Most of that came from bodies in seats. Attendance rose 35.9%. The average moviegoer spent $22.93 on tickets, food and drinks and everything else, up 4.8%."
       ],
       "concept_name": "Traffic vs. ticket",
@@ -835,19 +867,19 @@
       "terms": [
         {
           "term": "Capacity",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "primary",
           "definition": "What a service has to sell in a period; unsold capacity can't be stored."
         },
         {
           "term": "Demand",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "How much buyers want at a given price."
         },
         {
           "term": "Impulse buying",
-          "label": "Rainmaker Lesson",
+          "label": "Rainmaker",
           "role": "related",
           "definition": "A purchase made on the spot with little planning."
         }
@@ -855,35 +887,32 @@
       "term_reason": "Revenue rose mainly because more seats were filled, the unsold-seats-can't-be-stored idea behind capacity.",
       "figures": [
         {
-          "value": "35.9%",
-          "label": "attendance growth",
-          "quote": "Attendance (in thousands) 58,203 42,840 15,363 35.9 %"
-        },
-        {
           "value": "42.2%",
+          "unit": "percent",
+          "display": "42.2%",
           "label": "revenue growth",
           "quote": "Company consolidated total revenue $ 1,334.8 $ 937.2 $ 397.6 42.2 %"
         },
         {
-          "value": "$1,334.8 million",
-          "label": "company consolidated total revenue, two months ended August 31",
-          "quote": "Company consolidated total revenue $ 1,334.8 $ 937.2"
+          "value": "35.9%",
+          "unit": "percent",
+          "display": "35.9%",
+          "label": "attendance growth",
+          "quote": "Attendance (in thousands) 58,203 42,840 15,363 35.9 %"
         },
         {
           "value": "$22.93",
+          "unit": "USD",
+          "display": "$22.93",
           "label": "total revenue per patron",
-          "quote": "Total revenue per patron $ 22.93 $ 21.88 $ 1.05 4.8 %"
-        },
-        {
-          "value": "4.8%",
-          "label": "growth in total revenue per patron",
           "quote": "Total revenue per patron $ 22.93 $ 21.88 $ 1.05 4.8 %"
         }
       ],
       "source_url": "https://www.sec.gov/Archives/edgar/data/1411579/000110465926109129/tm2625696d2_ex99-1.htm",
       "source_date": "2026-09-21",
       "source_label": "SEC filing, September 21",
-      "repo_path": "content/news/2026-09-21-amc-entertainment-attendance.md"
+      "repo_path": "content/news/2026-09-21-amc-entertainment-attendance.md",
+      "latest_week": false
     },
     {
       "slug": "2026-09-22",
@@ -896,7 +925,7 @@
       "headline": "A judge cut one part of Beyond Meat's trademark verdict and kept the other",
       "hook": "Beyond Meat lost a trademark case over the words great taste and plant-based.",
       "what_happened": [
-        "$37,500. That's what a federal judge reduced a $23.5 million jury award to on September 18, in a trademark case against Beyond Meat.",
+        "On September 18, a federal judge cut a $23.5 million jury award in a trademark case against Beyond Meat to $37,500.",
         "A jury had found Beyond Meat liable over taglines like \"Plant-Based Great Taste.\" The trademark belongs to Vegadelphia Foods: \"Where Great Taste Is Plant-Based.\"",
         "The judge kept the other part of the award, $15.4 million of Beyond Meat's profits that it now owes the other side. Either side may still appeal."
       ],
@@ -906,13 +935,13 @@
       "terms": [
         {
           "term": "Commodity vs. differentiated products",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "primary",
           "definition": "Interchangeable products sort on price; differentiated ones stand apart."
         },
         {
           "term": "Profit",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "Revenue minus all costs."
         }
@@ -921,16 +950,22 @@
       "figures": [
         {
           "value": "$37,500",
+          "unit": "USD",
+          "display": "$37,500",
           "label": "actual damages after the judge's reduction",
           "quote": "The Court reduced the jury award of actual damages from $23.5 million to $37,500"
         },
         {
           "value": "$23.5 million",
+          "unit": "USD",
+          "display": "$23.5 million",
           "label": "original jury award of actual damages",
           "quote": "The Court reduced the jury award of actual damages from $23.5 million to $37,500"
         },
         {
           "value": "$15.4 million",
+          "unit": "USD",
+          "display": "$15.4 million",
           "label": "disgorgement of profits the court kept",
           "quote": "accepted the jury’s finding of $15.4 million in disgorgement of the Company’s profits"
         }
@@ -938,7 +973,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/1655210/000165521026000064/bynd-20260918.htm",
       "source_date": "2026-09-22",
       "source_label": "SEC filing, September 22",
-      "repo_path": "content/news/2026-09-22-beyond-meat-trademark-judgment.md"
+      "repo_path": "content/news/2026-09-22-beyond-meat-trademark-judgment.md",
+      "latest_week": false
     },
     {
       "slug": "2026-09-23",
@@ -951,7 +987,7 @@
       "headline": "Royal Caribbean is buying half of Sandals Resorts",
       "hook": "A cruise company is paying about $3 billion for half of Sandals Resorts.",
       "what_happened": [
-        "About $3 billion. That's what Royal Caribbean Group agreed on September 23 to pay for a 50% stake in Sandals and Beaches Resorts, the all-inclusive Caribbean resort brands.",
+        "Royal Caribbean Group agreed on September 23 to pay about $3 billion for a 50% stake in Sandals and Beaches Resorts, the all-inclusive Caribbean resort brands.",
         "So the company behind Royal Caribbean, Celebrity Cruises and Silversea is buying into vacations on land. Sandals is adults-only. Beaches is for families. The deal is expected to close in early 2027."
       ],
       "concept_name": "Buying growth vs. building it",
@@ -960,19 +996,19 @@
       "terms": [
         {
           "term": "Trade-off",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "primary",
           "definition": "What you give up when you pick one option over another."
         },
         {
           "term": "Opportunity cost",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "The value of the best option you passed up."
         },
         {
           "term": "Core competency",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "The thing a business is genuinely better at than competitors."
         }
@@ -981,11 +1017,15 @@
       "figures": [
         {
           "value": "$3 billion",
+          "unit": "USD",
+          "display": "$3 billion",
           "label": "price for the stake (approximately)",
           "quote": "will acquire a 50% equity interest in Sandals and Beaches Resorts for approximately $3 billion"
         },
         {
           "value": "half / 50%",
+          "unit": "percent",
+          "display": "half / 50%",
           "label": "equity stake acquired",
           "quote": "will acquire a 50% equity interest in Sandals and Beaches Resorts for approximately $3 billion"
         }
@@ -993,7 +1033,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/884887/000110465926109755/tm2625963d1_ex99-1.htm",
       "source_date": "2026-09-23",
       "source_label": "SEC filing, September 23",
-      "repo_path": "content/news/2026-09-23-royal-caribbean-sandals-stake.md"
+      "repo_path": "content/news/2026-09-23-royal-caribbean-sandals-stake.md",
+      "latest_week": false
     },
     {
       "slug": "2026-09-24",
@@ -1006,7 +1047,7 @@
       "headline": "Starbucks is closing some of its North American coffeehouses",
       "hook": "Starbucks expects about $300 million in charges to close roughly 250 coffeehouses.",
       "what_happened": [
-        "About 250. That's how many North American coffeehouses Starbucks plans to close, out of more than 18,000 it has there, according to a filing dated September 24.",
+        "Starbucks plans to close about 250 of its North American coffeehouses, out of more than 18,000 it has there, according to a filing dated September 24.",
         "Closing them costs money too. Starbucks expects about $300 million in restructuring charges, and says the cash part goes mainly to getting out of leases and paying separated employees."
       ],
       "concept_name": "Fixed vs. variable cost",
@@ -1015,19 +1056,19 @@
       "terms": [
         {
           "term": "Economies of scale",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "primary",
           "definition": "Cost per unit falls as a business gets bigger."
         },
         {
           "term": "Cost",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "What a business spends to make and deliver its product."
         },
         {
           "term": "Trade-off",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "What you give up when you pick one option over another."
         }
@@ -1036,16 +1077,22 @@
       "figures": [
         {
           "value": "$300 million",
+          "unit": "USD",
+          "display": "$300 million",
           "label": "expected restructuring charges (approximately)",
           "quote": "Of the approximately $300 million of restructuring charges to be incurred"
         },
         {
           "value": "250",
+          "unit": "coffeehouses",
+          "display": "250 coffeehouses",
           "label": "planned North American closures (approximately)",
           "quote": "This is based on approximately 250 closures in North America"
         },
         {
           "value": "18,000",
+          "unit": "coffeehouses",
+          "display": "18,000 coffeehouses",
           "label": "North America coffeehouse count (more than)",
           "quote": "approximately 1% of its more than 18,000 North America coffeehouses"
         }
@@ -1053,7 +1100,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000145/sbux-20260922.htm",
       "source_date": "2026-09-24",
       "source_label": "SEC filing, September 24",
-      "repo_path": "content/news/2026-09-24-starbucks-store-closings.md"
+      "repo_path": "content/news/2026-09-24-starbucks-store-closings.md",
+      "latest_week": false
     },
     {
       "slug": "2026-09-25",
@@ -1066,7 +1114,7 @@
       "headline": "Costco reported its comparable sales with and without gas price swings",
       "hook": "Costco's U.S. comparable sales grew 10.7%, or 7.2% without gas and currency swings.",
       "what_happened": [
-        "10.7%. That's how much comparable sales grew at Costco's U.S. warehouses in the fourth quarter of its fiscal year, which ended August 30.",
+        "Comparable sales at Costco's U.S. warehouses grew 10.7% in the fourth quarter of its fiscal year, which ended August 30.",
         "Take out changes in gasoline prices and foreign exchange, and the same number was 7.2%."
       ],
       "concept_name": "Comparable sales",
@@ -1075,19 +1123,19 @@
       "terms": [
         {
           "term": "Commodity vs. differentiated products",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "primary",
           "definition": "Interchangeable products sort on price; differentiated ones stand apart."
         },
         {
           "term": "Price",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "The number the business charges, between the cost floor and the value ceiling."
         },
         {
           "term": "Price taker vs. price maker",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "Whether a business has to accept the market price or can set its own."
         }
@@ -1096,11 +1144,15 @@
       "figures": [
         {
           "value": "10.7%",
+          "unit": "percent",
+          "display": "10.7%",
           "label": "US comparable sales growth, 16-week fourth quarter",
           "quote": "Adjusted* Adjusted* U.S. 10.7% 7.2% 8.2% 6.6%"
         },
         {
           "value": "7.2%",
+          "unit": "percent",
+          "display": "7.2%",
           "label": "US comparable sales growth excluding gasoline prices and foreign exchange",
           "quote": "Adjusted* Adjusted* U.S. 10.7% 7.2% 8.2% 6.6%"
         }
@@ -1108,7 +1160,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000084/costex9918-k92426.htm",
       "source_date": "2026-09-24",
       "source_label": "SEC filing, September 24",
-      "repo_path": "content/news/2026-09-25-costco-comparable-sales-gas.md"
+      "repo_path": "content/news/2026-09-25-costco-comparable-sales-gas.md",
+      "latest_week": false
     },
     {
       "slug": "2026-09-28",
@@ -1121,7 +1174,7 @@
       "headline": "Vail Resorts' pass count fell faster than its pass sales dollars",
       "hook": "Vail's ski pass count fell about 12%, while pass sales dollars fell about 6%.",
       "what_happened": [
-        "About 12% fewer. That's how many pass products Vail Resorts, the company behind the Epic Pass, had sold for the coming North American ski season as of September 18, compared with the same point a year earlier.",
+        "As of September 18, Vail Resorts, the company behind the Epic Pass, had sold about 12% fewer pass products for the coming North American ski season than at the same point a year earlier.",
         "But sales dollars fell only about 6%. The company said unlimited passes held up better than passes good for fewer days."
       ],
       "concept_name": "Traffic vs. ticket",
@@ -1130,19 +1183,19 @@
       "terms": [
         {
           "term": "Price",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "primary",
           "definition": "The number the business charges, between the cost floor and the value ceiling."
         },
         {
           "term": "Purchasing patterns",
-          "label": "Rainmaker Lesson",
+          "label": "Rainmaker",
           "role": "related",
           "definition": "How often, when and how much a customer buys."
         },
         {
           "term": "Value",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "The most a customer would be willing to pay."
         }
@@ -1151,11 +1204,15 @@
       "figures": [
         {
           "value": "12%",
+          "unit": "percent",
+          "display": "12%",
           "label": "decline in pass product units sold (approximately)",
           "quote": "Pass product units sold through September 18, 2026 for the upcoming North American ski season decreased approximately 12%"
         },
         {
           "value": "6%",
+          "unit": "percent",
+          "display": "6%",
           "label": "decline in pass sales dollars (approximately)",
           "quote": "inclusive of sales and admissions taxes, decreased approximately 6%"
         }
@@ -1163,7 +1220,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/812011/000081201126000048/a20260731pressrelease.htm",
       "source_date": "2026-09-28",
       "source_label": "SEC filing, September 28",
-      "repo_path": "content/news/2026-09-28-vail-resorts-pass-sales.md"
+      "repo_path": "content/news/2026-09-28-vail-resorts-pass-sales.md",
+      "latest_week": false
     },
     {
       "slug": "2026-09-29",
@@ -1176,7 +1234,7 @@
       "headline": "Alaska Air Group is earning more of its money outside the main cabin",
       "hook": "Alaska Air Group says 53% of its revenue comes from outside the main cabin.",
       "what_happened": [
-        "53%. That's the share of revenue Alaska Air Group, which runs Alaska Airlines and Hawaiian Airlines, says now comes from outside the main cabin. The company said that share rose five points in two years.",
+        "Alaska Air Group, which runs Alaska Airlines and Hawaiian Airlines, says 53% of its revenue now comes from outside the main cabin. The company said that share rose five points in two years.",
         "It counts premium seats, international flying, its Atmos Rewards loyalty program and cargo in that group. At its 2026 Investor Day it announced a new Premium Reserve cabin and new lounges, and said it aims to push the share to 60% over time."
       ],
       "concept_name": "Segment mix",
@@ -1185,19 +1243,19 @@
       "terms": [
         {
           "term": "Market segmentation",
-          "label": "Rainmaker Lesson",
+          "label": "Rainmaker",
           "role": "primary",
           "definition": "Splitting a broad market into smaller groups that share traits."
         },
         {
           "term": "Customer loyalty and retention",
-          "label": "Rainmaker Lesson",
+          "label": "Rainmaker",
           "role": "related",
           "definition": "Keeping the customers you have so they buy again."
         },
         {
           "term": "Card rewards",
-          "label": "Investor Lesson",
+          "label": "Investor",
           "role": "related",
           "definition": "Cash back or points, paid for largely by merchant fees."
         }
@@ -1206,21 +1264,22 @@
       "figures": [
         {
           "value": "53%",
+          "unit": "percent",
+          "display": "53%",
           "label": "share of revenue from outside the main cabin",
           "quote": "with a goal to grow that mix from 53% today to 60% over time"
         },
         {
           "value": "five points",
+          "unit": "percentage points",
+          "display": "five points",
           "label": "increase in revenue share outside the main cabin",
           "quote": "Increased revenue outside the main cabin by five points in two years"
         },
         {
-          "value": "two years",
-          "label": "period over which the share rose five points",
-          "quote": "Increased revenue outside the main cabin by five points in two years"
-        },
-        {
           "value": "60%",
+          "unit": "percent",
+          "display": "60%",
           "label": "goal for share of revenue outside the main cabin, over time",
           "quote": "with a goal to grow that mix from 53% today to 60% over time"
         }
@@ -1228,7 +1287,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/766421/000076642126000043/ex991alaskaacceleratepress.htm",
       "source_date": "2026-09-29",
       "source_label": "SEC filing, September 29",
-      "repo_path": "content/news/2026-09-29-alaska-air-group-revenue-mix.md"
+      "repo_path": "content/news/2026-09-29-alaska-air-group-revenue-mix.md",
+      "latest_week": false
     },
     {
       "slug": "2026-09-30",
@@ -1241,7 +1301,7 @@
       "headline": "Hormel Foods agreed to buy a chicken company",
       "hook": "SPAM's parent company agreed to buy a Wisconsin chicken company.",
       "what_happened": [
-        "About $1.055 billion. That's the price Hormel Foods, whose brands include SPAM, Skippy and Planters, agreed to pay for Brakebush, a chicken company based in Westfield, Wisconsin.",
+        "Hormel Foods, whose brands include SPAM, Skippy and Planters, agreed to pay about $1.055 billion for Brakebush, a chicken company based in Westfield, Wisconsin.",
         "Brakebush brought in about $1.2 billion in net sales over its last 12 months. Hormel expects the deal to close in the first quarter of its 2027 fiscal year."
       ],
       "concept_name": "Buying growth vs. building it",
@@ -1250,19 +1310,19 @@
       "terms": [
         {
           "term": "Capital",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "primary",
           "definition": "The things a business uses to produce its products and services."
         },
         {
           "term": "Make vs. buy",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "Produce a piece in-house or buy it from a supplier."
         },
         {
           "term": "Vertical integration",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "Owning a step of the supply chain instead of buying from it."
         }
@@ -1271,16 +1331,22 @@
       "figures": [
         {
           "value": "$1.055 billion",
+          "unit": "USD",
+          "display": "$1.055 billion",
           "label": "purchase price (approximately)",
           "quote": "The purchase price is approximately $1.055 billion"
         },
         {
           "value": "$1.2 billion",
+          "unit": "USD",
+          "display": "$1.2 billion",
           "label": "Brakebush net sales over the last 12 months (approximately)",
           "quote": "Brakebush generated approximately $1.2 billion in net sales over the last 12 months"
         },
         {
           "value": "12",
+          "unit": "months",
+          "display": "12 months",
           "label": "trailing period for Brakebush net sales",
           "quote": "Brakebush generated approximately $1.2 billion in net sales over the last 12 months"
         }
@@ -1288,7 +1354,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/48465/000110465926112101/tm2626547d1_ex99-1.htm",
       "source_date": "2026-09-30",
       "source_label": "SEC filing, September 30",
-      "repo_path": "content/news/2026-09-30-hormel-foods-brakebush-acquisition.md"
+      "repo_path": "content/news/2026-09-30-hormel-foods-brakebush-acquisition.md",
+      "latest_week": false
     },
     {
       "slug": "2026-10-01",
@@ -1301,7 +1368,7 @@
       "headline": "Nike's gross margin rose as its sales fell",
       "hook": "Nike's sales fell 4%, and it still kept a bigger slice of each sale.",
       "what_happened": [
-        "$11.2 billion. That's what Nike brought in during the three months that ended August 31, down 4% on a reported basis.",
+        "Nike brought in $11.2 billion in the three months that ended August 31, down 4% on a reported basis.",
         "But its gross margin rose to 42.8%, up 60 basis points, which is 0.6 of a percentage point. Nike said the main reason was lower warehousing and logistics costs."
       ],
       "concept_name": "Gross margin",
@@ -1310,19 +1377,19 @@
       "terms": [
         {
           "term": "Logistics",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "primary",
           "definition": "The part of a supply chain that moves and stores goods."
         },
         {
           "term": "Profit margin",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "Profit divided by revenue: the cents of each sales dollar kept."
         },
         {
           "term": "Supply chain",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "Every business involved in getting a product from raw material to a customer."
         }
@@ -1330,35 +1397,32 @@
       "term_reason": "Nike attributes the margin gain mainly to lower warehousing and logistics costs.",
       "figures": [
         {
-          "value": "4%",
-          "label": "revenue decline, reported basis",
-          "quote": "First quarter revenues were $11.2 billion, down 4 percent on a reported basis"
-        },
-        {
           "value": "$11.2 billion",
+          "unit": "USD",
+          "display": "$11.2 billion",
           "label": "revenues for the three months ended August 31",
           "quote": "First quarter revenues were $11.2 billion, down 4 percent on a reported basis"
         },
         {
           "value": "42.8%",
+          "unit": "percent",
+          "display": "42.8%",
           "label": "gross margin",
           "quote": "Gross margin expanded 60 basis points to 42.8 percent, primarily due to lower warehousing and logistics costs"
         },
         {
           "value": "60 basis points",
+          "unit": "basis points",
+          "display": "60 basis points",
           "label": "gross margin expansion",
           "quote": "Gross margin expanded 60 basis points to 42.8 percent, primarily due to lower warehousing and logistics costs"
-        },
-        {
-          "value": "0.6 of a percentage point",
-          "label": "60 basis points (100 basis points = 1 percentage point)",
-          "quote": "Gross margin expanded 60 basis points to 42.8 percent"
         }
       ],
       "source_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000184/q1fy27exhibit991er.htm",
       "source_date": "2026-10-01",
       "source_label": "SEC filing, October 1",
-      "repo_path": "content/news/2026-10-01-nike-gross-margin.md"
+      "repo_path": "content/news/2026-10-01-nike-gross-margin.md",
+      "latest_week": false
     },
     {
       "slug": "2026-10-02",
@@ -1371,7 +1435,7 @@
       "headline": "Rivian built a few more vehicles than it delivered last quarter",
       "hook": "Rivian built more vehicles last quarter than it delivered.",
       "what_happened": [
-        "19,751 vehicles built at its factory in Normal, Illinois. 19,248 delivered to buyers. Those are Rivian's numbers for the quarter that ended September 30.",
+        "Rivian built 19,751 vehicles at its factory in Normal, Illinois, in the quarter that ended September 30, and delivered 19,248 to buyers.",
         "So more came off the line than went out the door."
       ],
       "concept_name": "Inventory",
@@ -1380,13 +1444,13 @@
       "terms": [
         {
           "term": "Inventory",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "primary",
           "definition": "Goods made or bought but not yet sold."
         },
         {
           "term": "Stockout and overstock",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "The two ways inventory goes wrong."
         }
@@ -1395,11 +1459,15 @@
       "figures": [
         {
           "value": "19,751",
+          "unit": "vehicles",
+          "display": "19,751 vehicles",
           "label": "vehicles produced in the quarter",
           "quote": "The company produced 19,751 vehicles at its manufacturing facility in Normal, Illinois"
         },
         {
           "value": "19,248",
+          "unit": "vehicles",
+          "display": "19,248 vehicles",
           "label": "vehicles delivered in the quarter",
           "quote": "delivered 19,248 vehicles during the same period"
         }
@@ -1407,7 +1475,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/1874178/000187417826000057/ex-9913q26deliveryproducti.htm",
       "source_date": "2026-10-02",
       "source_label": "SEC filing, October 2",
-      "repo_path": "content/news/2026-10-02-rivian-production-deliveries.md"
+      "repo_path": "content/news/2026-10-02-rivian-production-deliveries.md",
+      "latest_week": false
     },
     {
       "slug": "2026-10-05",
@@ -1420,7 +1489,7 @@
       "headline": "Ford sold fewer vehicles but says its share of the market grew",
       "hook": "Ford sold fewer vehicles and still says its slice of the market grew.",
       "what_happened": [
-        "509,764. That's how many vehicles Ford sold in the third quarter, down 6.6% from a year earlier. Ford says the drop reflects planned changes, including phasing out the Escape and the Corsair.",
+        "Ford sold 509,764 vehicles in the third quarter, down 6.6% from a year earlier. The company says the drop reflects planned changes, including phasing out the Escape and the Corsair.",
         "Leave those two models out, and Ford estimates its share of retail sales rose about 0.4 percentage points to 12.1%. The whole industry dipped about 1%."
       ],
       "concept_name": "Market share",
@@ -1429,13 +1498,13 @@
       "terms": [
         {
           "term": "Competition and market share",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "primary",
           "definition": "Market share is one business's slice of a market's sales."
         },
         {
           "term": "Substitutes",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "Another option a buyer can switch to."
         }
@@ -1444,34 +1513,31 @@
       "figures": [
         {
           "value": "509,764",
+          "unit": "vehicles",
+          "display": "509,764 vehicles",
           "label": "third-quarter vehicle sales",
           "quote": "Third- quarter sales totaled 509,764 vehicles, down 6.6%"
         },
         {
-          "value": "6.6%",
-          "label": "decline in third-quarter sales",
-          "quote": "Third- quarter sales totaled 509,764 vehicles, down 6.6%"
-        },
-        {
           "value": "0.4 percentage points",
+          "unit": "percentage points",
+          "display": "0.4 percentage points",
           "label": "estimated retail share gain excluding Escape and Corsair (approximately)",
           "quote": "Ford estimates its retail share increased approximately 0.4 percentage points year over year to 12.1%"
         },
         {
           "value": "12.1%",
+          "unit": "percent",
+          "display": "12.1%",
           "label": "estimated retail share excluding Escape and Corsair",
           "quote": "Ford estimates its retail share increased approximately 0.4 percentage points year over year to 12.1%"
-        },
-        {
-          "value": "1%",
-          "label": "industry sales decline (about)",
-          "quote": "compared with an industry decline of about 1%"
         }
       ],
       "source_url": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000184/exhibit99q32026salesrele.htm",
       "source_date": "2026-10-02",
       "source_label": "SEC filing, October 2",
-      "repo_path": "content/news/2026-10-05-ford-market-share.md"
+      "repo_path": "content/news/2026-10-05-ford-market-share.md",
+      "latest_week": false
     },
     {
       "slug": "2026-10-06",
@@ -1493,19 +1559,19 @@
       "terms": [
         {
           "term": "Economies of scale",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "primary",
           "definition": "Cost per unit falls as a business gets bigger."
         },
         {
           "term": "Substitutes",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "Another option a buyer can switch to."
         },
         {
           "term": "Competitive advantage",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "Whatever lets a business stay ahead of rivals over time."
         }
@@ -1514,6 +1580,8 @@
       "figures": [
         {
           "value": "200+ million",
+          "unit": "subscribers",
+          "display": "200+ million",
           "label": "streaming subscribers across platforms",
           "quote": "200+ million streaming subscribers across platforms"
         }
@@ -1521,7 +1589,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/2041610/000110465926113913/tm2626659d7_ex99-1.htm",
       "source_date": "2026-10-06",
       "source_label": "SEC filing, October 6",
-      "repo_path": "content/news/2026-10-06-skydance-warner-bros-discovery-acquisition.md"
+      "repo_path": "content/news/2026-10-06-skydance-warner-bros-discovery-acquisition.md",
+      "latest_week": false
     },
     {
       "slug": "2026-10-07",
@@ -1529,7 +1598,7 @@
       "weekday": "Wed",
       "week_slug": "week-of-2026-10-05",
       "empty": true,
-      "empty_note": "Nothing passed our filters",
+      "empty_note": "No notable company news",
       "company": "",
       "headline": "",
       "hook": "",
@@ -1543,7 +1612,8 @@
       "source_url": "",
       "source_date": "",
       "source_label": "",
-      "repo_path": ""
+      "repo_path": "",
+      "latest_week": false
     },
     {
       "slug": "2026-10-08",
@@ -1556,7 +1626,7 @@
       "headline": "PepsiCo's North American snack business sold more at lower prices",
       "hook": "PepsiCo sold more snacks in North America and collected lower prices on them.",
       "what_happened": [
-        "$6,504 million. That's what PepsiCo Foods North America, the company's snack business here, brought in during the third quarter.",
+        "PepsiCo Foods North America, the company's snack business here, brought in $6,504 million during the third quarter.",
         "PepsiCo says savory snacks sold more and gained market share. But lower effective net pricing offset it. The whole company's net revenue was $25,274 million, up 5.6%."
       ],
       "concept_name": "Pricing power",
@@ -1565,19 +1635,19 @@
       "terms": [
         {
           "term": "Demand",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "primary",
           "definition": "How much buyers want at a given price."
         },
         {
           "term": "Price",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "The number the business charges, between the cost floor and the value ceiling."
         },
         {
           "term": "Price war",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "Competitors keep cutting price and rivals keep matching."
         }
@@ -1586,16 +1656,22 @@
       "figures": [
         {
           "value": "$6,504 million",
+          "unit": "USD",
+          "display": "$6,504 million",
           "label": "PepsiCo Foods North America reported net revenue, third quarter",
           "quote": "Reported Net Revenue, GAAP measure $ 6,504 $ 7,706"
         },
         {
           "value": "$25,274 million",
+          "unit": "USD",
+          "display": "$25,274 million",
           "label": "total company net revenue, third quarter",
           "quote": "Net revenue $25,274 $23,937 5.6%"
         },
         {
           "value": "5.6%",
+          "unit": "percent",
+          "display": "5.6%",
           "label": "total net revenue growth",
           "quote": "Net revenue $25,274 $23,937 5.6%"
         }
@@ -1603,7 +1679,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000050/q320268-kxexhibit991.htm",
       "source_date": "2026-10-08",
       "source_label": "SEC filing, October 8",
-      "repo_path": "content/news/2026-10-08-pepsico-pricing-power.md"
+      "repo_path": "content/news/2026-10-08-pepsico-pricing-power.md",
+      "latest_week": false
     },
     {
       "slug": "2026-10-09",
@@ -1611,7 +1688,7 @@
       "weekday": "Fri",
       "week_slug": "week-of-2026-10-05",
       "empty": true,
-      "empty_note": "Nothing passed our filters",
+      "empty_note": "No notable company news",
       "company": "",
       "headline": "",
       "hook": "",
@@ -1625,7 +1702,8 @@
       "source_url": "",
       "source_date": "",
       "source_label": "",
-      "repo_path": ""
+      "repo_path": "",
+      "latest_week": false
     },
     {
       "slug": "2026-10-12",
@@ -1638,7 +1716,7 @@
       "headline": "Delta charged more per mile as its fuel bill climbed",
       "hook": "Delta paid 60% more for each gallon of fuel than a year earlier.",
       "what_happened": [
-        "60%. That's how much more Delta paid per gallon of fuel in its September quarter than a year earlier, using the company's adjusted fuel price.",
+        "Delta paid 60% more per gallon of fuel in its September quarter than a year earlier, using the company's adjusted fuel price.",
         "So it charged more. Delta's passenger mile yield, the money it collects for each mile a passenger flies, rose 14%. Its chief commercial officer said revenue grew about 16% on flat capacity, the airline term for how many seats it flew and how far."
       ],
       "concept_name": "Pricing power",
@@ -1647,19 +1725,19 @@
       "terms": [
         {
           "term": "Capacity",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "primary",
           "definition": "What a service has to sell in a period; unsold capacity can't be stored."
         },
         {
           "term": "Price taker vs. price maker",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "Whether a business has to accept the market price or can set its own."
         },
         {
           "term": "Supply shifters",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "Input costs, technology and number of suppliers change supply apart from price."
         }
@@ -1668,16 +1746,22 @@
       "figures": [
         {
           "value": "60%",
+          "unit": "percent",
+          "display": "60%",
           "label": "increase in adjusted fuel price per gallon",
           "quote": "Adjusted fuel price of $3.61 per gallon increased 60 percent year-over-year"
         },
         {
           "value": "14%",
+          "unit": "percent",
+          "display": "14%",
           "label": "passenger mile yield growth",
           "quote": "Passenger mile yield (cents) 22.80 19.97 14 %"
         },
         {
           "value": "16%",
+          "unit": "percent",
+          "display": "16%",
           "label": "September quarter revenue growth per chief commercial officer (approximately)",
           "quote": "September quarter revenue grew approximately 16 percent over prior year, on flat capacity"
         }
@@ -1685,7 +1769,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/27904/000002790426000035/deltaairlinesannouncessept.htm",
       "source_date": "2026-10-09",
       "source_label": "SEC filing, October 9",
-      "repo_path": "content/news/2026-10-12-delta-air-lines-fuel-and-fares.md"
+      "repo_path": "content/news/2026-10-12-delta-air-lines-fuel-and-fares.md",
+      "latest_week": false
     },
     {
       "slug": "2026-10-13",
@@ -1698,7 +1783,7 @@
       "headline": "Domino's makes most of its revenue selling supplies to pizza stores",
       "hook": "Most of Domino's revenue comes from selling food to pizza stores.",
       "what_happened": [
-        "$746.2 million. That's what Domino's supply chain business brought in during the third quarter, selling food and cardboard to stores. Total revenue was $1,185.6 million.",
+        "Domino's supply chain business brought in $746.2 million during the third quarter, selling food and cardboard to stores. Total revenue was $1,185.6 million.",
         "Its own U.S. stores brought in $61.4 million. That fell after Domino's refranchised some U.S. markets in the second quarter, meaning it sold company stores to franchise owners."
       ],
       "concept_name": "Segment mix",
@@ -1707,19 +1792,19 @@
       "terms": [
         {
           "term": "Vertical integration",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "primary",
           "definition": "Owning a step of the supply chain instead of buying from it."
         },
         {
           "term": "Supply chain",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "Every business involved in getting a product from raw material to a customer."
         },
         {
           "term": "Fee income",
-          "label": "Investor Lesson",
+          "label": "Investor",
           "role": "related",
           "definition": "Money a bank makes from fees instead of lending."
         }
@@ -1728,16 +1813,22 @@
       "figures": [
         {
           "value": "$746.2 million",
+          "unit": "USD",
+          "display": "$746.2 million",
           "label": "supply chain revenues",
           "quote": "Supply chain 746,154 696,959"
         },
         {
           "value": "$1,185.6 million",
+          "unit": "USD",
+          "display": "$1,185.6 million",
           "label": "total revenues",
           "quote": "Total revenues $1,185.6 $1,147.1"
         },
         {
           "value": "$61.4 million",
+          "unit": "USD",
+          "display": "$61.4 million",
           "label": "US company-owned stores revenues",
           "quote": "U.S. Company-owned stores $ 61,432 $ 82,749"
         }
@@ -1745,7 +1836,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/1286681/000128668126000039/dpz-ex99_1.htm",
       "source_date": "2026-10-13",
       "source_label": "SEC filing, October 13",
-      "repo_path": "content/news/2026-10-13-dominos-supply-chain-revenue.md"
+      "repo_path": "content/news/2026-10-13-dominos-supply-chain-revenue.md",
+      "latest_week": false
     },
     {
       "slug": "2026-10-14",
@@ -1753,7 +1845,7 @@
       "weekday": "Wed",
       "week_slug": "week-of-2026-10-12",
       "empty": true,
-      "empty_note": "Nothing passed our filters",
+      "empty_note": "No notable company news",
       "company": "",
       "headline": "",
       "hook": "",
@@ -1767,7 +1859,8 @@
       "source_url": "",
       "source_date": "",
       "source_label": "",
-      "repo_path": ""
+      "repo_path": "",
+      "latest_week": false
     },
     {
       "slug": "2026-10-15",
@@ -1775,7 +1868,7 @@
       "weekday": "Thu",
       "week_slug": "week-of-2026-10-12",
       "empty": true,
-      "empty_note": "Nothing passed our filters",
+      "empty_note": "No notable company news",
       "company": "",
       "headline": "",
       "hook": "",
@@ -1789,7 +1882,8 @@
       "source_url": "",
       "source_date": "",
       "source_label": "",
-      "repo_path": ""
+      "repo_path": "",
+      "latest_week": false
     },
     {
       "slug": "2026-10-16",
@@ -1797,7 +1891,7 @@
       "weekday": "Fri",
       "week_slug": "week-of-2026-10-12",
       "empty": true,
-      "empty_note": "Nothing passed our filters",
+      "empty_note": "No notable company news",
       "company": "",
       "headline": "",
       "hook": "",
@@ -1811,7 +1905,8 @@
       "source_url": "",
       "source_date": "",
       "source_label": "",
-      "repo_path": ""
+      "repo_path": "",
+      "latest_week": false
     },
     {
       "slug": "2026-10-19",
@@ -1824,7 +1919,7 @@
       "headline": "Kimberly-Clark is borrowing to help pay for buying Kenvue",
       "hook": "The company behind Kleenex is borrowing billions to help buy another company.",
       "what_happened": [
-        "$4.9 billion. That's how much new debt Kimberly-Clark, the company behind Huggies and Kleenex, set terms on October 19.",
+        "On October 19, Kimberly-Clark, the company behind Huggies and Kleenex, set terms on $4.9 billion of new debt.",
         "The money goes toward buying Kenvue, a deal it expects to close in the fourth quarter of 2026. And if the deal falls apart, the company has to pay the lenders back early."
       ],
       "concept_name": "Buying growth vs. building it",
@@ -1833,13 +1928,13 @@
       "terms": [
         {
           "term": "Trade-off",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "primary",
           "definition": "What you give up when you pick one option over another."
         },
         {
           "term": "Opportunity cost",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "The value of the best option you passed up."
         }
@@ -1848,6 +1943,8 @@
       "figures": [
         {
           "value": "$4.9 billion",
+          "unit": "USD",
+          "display": "$4.9 billion",
           "label": "aggregate principal amount of senior unsecured notes priced",
           "quote": "senior unsecured notes in a combined aggregate principal amount of $4.9 billion"
         }
@@ -1855,7 +1952,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/55785/000110465926117036/tm2627826d1_ex99-1.htm",
       "source_date": "2026-10-19",
       "source_label": "SEC filing, October 19",
-      "repo_path": "content/news/2026-10-19-kimberly-clark-kenvue-debt.md"
+      "repo_path": "content/news/2026-10-19-kimberly-clark-kenvue-debt.md",
+      "latest_week": false
     },
     {
       "slug": "2026-10-20",
@@ -1868,7 +1966,7 @@
       "headline": "Netflix raised prices, and fewer US members left",
       "hook": "Netflix raised prices this year, and fewer US members canceled.",
       "what_happened": [
-        "$12.9 billion. That's what Netflix brought in during its third quarter, up 12% from a year earlier. The company said the growth came mainly from more members and higher prices, plus advertising.",
+        "Netflix brought in $12.9 billion during its third quarter, up 12% from a year earlier. The company said the growth came mainly from more members and higher prices, plus advertising.",
         "And after this year's price changes, US churn (the share of members who cancel) improved from a year before."
       ],
       "concept_name": "Pricing power",
@@ -1877,19 +1975,19 @@
       "terms": [
         {
           "term": "Switching costs",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "primary",
           "definition": "What a customer would lose or redo by leaving for a competitor."
         },
         {
           "term": "Customer loyalty and retention",
-          "label": "Rainmaker Lesson",
+          "label": "Rainmaker",
           "role": "related",
           "definition": "Keeping the customers you have so they buy again."
         },
         {
           "term": "Price",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "The number the business charges, between the cost floor and the value ceiling."
         }
@@ -1898,11 +1996,15 @@
       "figures": [
         {
           "value": "$12.9 billion",
+          "unit": "USD",
+          "display": "$12.9 billion",
           "label": "third-quarter revenue",
           "quote": "Q3 revenue grew 12% year over year (11% on a F/X neutral basis 1 ) to $12.9B"
         },
         {
           "value": "12%",
+          "unit": "percent",
+          "display": "12%",
           "label": "revenue growth year over year",
           "quote": "Q3 revenue grew 12% year over year"
         }
@@ -1910,7 +2012,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000290/ex991_q326.htm",
       "source_date": "2026-10-20",
       "source_label": "SEC filing, October 20",
-      "repo_path": "content/news/2026-10-20-netflix-price-changes.md"
+      "repo_path": "content/news/2026-10-20-netflix-price-changes.md",
+      "latest_week": false
     },
     {
       "slug": "2026-10-21",
@@ -1932,19 +2035,19 @@
       "terms": [
         {
           "term": "Stockout and overstock",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "primary",
           "definition": "The two ways inventory goes wrong."
         },
         {
           "term": "Inventory",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "Goods made or bought but not yet sold."
         },
         {
           "term": "Lead time",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "How long from placing an order to having goods to sell."
         }
@@ -1953,29 +2056,31 @@
       "figures": [
         {
           "value": "464,391",
+          "unit": "vehicles",
+          "display": "464,391 vehicles",
           "label": "total production, third quarter",
           "quote": "Total production(1) 447,450 434,358 408,386 451,758 464,391"
         },
         {
           "value": "486,532",
+          "unit": "vehicles",
+          "display": "486,532 vehicles",
           "label": "total deliveries, third quarter",
           "quote": "Total deliveries(1) 497,099 418,227 358,023 480,126 486,532"
         },
         {
           "value": "11",
+          "unit": "days of supply",
+          "display": "11 days of supply",
           "label": "global vehicle inventory, third quarter",
-          "quote": "Global vehicle inventory (days of supply)(5) 10 15 27 15 11"
-        },
-        {
-          "value": "15",
-          "label": "global vehicle inventory, prior quarter",
           "quote": "Global vehicle inventory (days of supply)(5) 10 15 27 15 11"
         }
       ],
       "source_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/exhibit9914.htm",
       "source_date": "2026-10-21",
       "source_label": "SEC filing, October 21",
-      "repo_path": "content/news/2026-10-21-tesla-deliveries-inventory.md"
+      "repo_path": "content/news/2026-10-21-tesla-deliveries-inventory.md",
+      "latest_week": false
     },
     {
       "slug": "2026-10-22",
@@ -1997,13 +2102,13 @@
       "terms": [
         {
           "term": "One-time items vs. ongoing business",
-          "label": "News concept",
+          "label": "News",
           "role": "primary",
           "definition": "Separating money from running the business from money from a separate event."
         },
         {
           "term": "Reinvestment",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "Profit that goes back into the business instead of out to owners."
         }
@@ -2012,16 +2117,22 @@
       "figures": [
         {
           "value": "9%",
+          "unit": "percent",
+          "display": "9%",
           "label": "share of global workforce being cut (approximately)",
           "quote": "a reduction of the Company’s current global workforce by approximately 9%"
         },
         {
           "value": "$130 million",
+          "unit": "USD",
+          "display": "$130 million",
           "label": "low end of estimated pre-tax charges",
           "quote": "GAAP pre-tax charges in the range of $130 million to $150 million"
         },
         {
           "value": "$150 million",
+          "unit": "USD",
+          "display": "$150 million",
           "label": "high end of estimated pre-tax charges",
           "quote": "GAAP pre-tax charges in the range of $130 million to $150 million"
         }
@@ -2029,7 +2140,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000205/ebay-20261020.htm",
       "source_date": "2026-10-22",
       "source_label": "SEC filing, October 22",
-      "repo_path": "content/news/2026-10-22-ebay-layoffs.md"
+      "repo_path": "content/news/2026-10-22-ebay-layoffs.md",
+      "latest_week": false
     },
     {
       "slug": "2026-10-23",
@@ -2037,7 +2149,7 @@
       "weekday": "Fri",
       "week_slug": "week-of-2026-10-19",
       "empty": true,
-      "empty_note": "Nothing passed our filters",
+      "empty_note": "No notable company news",
       "company": "",
       "headline": "",
       "hook": "",
@@ -2051,7 +2163,8 @@
       "source_url": "",
       "source_date": "",
       "source_label": "",
-      "repo_path": ""
+      "repo_path": "",
+      "latest_week": false
     },
     {
       "slug": "2026-10-26",
@@ -2059,7 +2172,7 @@
       "weekday": "Mon",
       "week_slug": "week-of-2026-10-26",
       "empty": true,
-      "empty_note": "Nothing passed our filters",
+      "empty_note": "No notable company news",
       "company": "",
       "headline": "",
       "hook": "",
@@ -2073,7 +2186,8 @@
       "source_url": "",
       "source_date": "",
       "source_label": "",
-      "repo_path": ""
+      "repo_path": "",
+      "latest_week": false
     },
     {
       "slug": "2026-10-27",
@@ -2095,19 +2209,19 @@
       "terms": [
         {
           "term": "Corporation",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "primary",
           "definition": "A separate legal entity owned by shareholders and answering to a board."
         },
         {
           "term": "Market segmentation",
-          "label": "Rainmaker Lesson",
+          "label": "Rainmaker",
           "role": "related",
           "definition": "Splitting a broad market into smaller groups that share traits."
         },
         {
           "term": "Revenue",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "Total money in from sales before costs: price times how many sold."
         }
@@ -2116,11 +2230,15 @@
       "figures": [
         {
           "value": "$1,153.8 million",
+          "unit": "USD",
+          "display": "$1,153.8 million",
           "label": "combined company revenue, fiscal year ended June 30, 2026",
           "quote": "Revenues $ 1,153,822 $ 337,270"
         },
         {
           "value": "$337.3 million",
+          "unit": "USD",
+          "display": "$337.3 million",
           "label": "revenue",
           "quote": "Revenues $ 1,153,822 $ 337,270"
         }
@@ -2128,7 +2246,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/1636519/000119312526434274/d178604dex991.htm",
       "source_date": "2026-10-27",
       "source_label": "SEC filing, October 27",
-      "repo_path": "content/news/2026-10-27-msg-knickerbockers-rangers-spinoff.md"
+      "repo_path": "content/news/2026-10-27-msg-knickerbockers-rangers-spinoff.md",
+      "latest_week": false
     },
     {
       "slug": "2026-10-28",
@@ -2150,19 +2269,19 @@
       "terms": [
         {
           "term": "Economies of scale",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "primary",
           "definition": "Cost per unit falls as a business gets bigger."
         },
         {
           "term": "Service supply chain",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "The real inputs behind something with no physical product."
         },
         {
           "term": "Functional department",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "A team inside a bigger company that owns one kind of work."
         }
@@ -2171,16 +2290,22 @@
       "figures": [
         {
           "value": "$33 million",
+          "unit": "USD",
+          "display": "$33 million",
           "label": "high end of estimated cash cost of the cuts",
           "quote": "total cash expenditures of approximately $27 million to $33 million"
         },
         {
           "value": "9%",
+          "unit": "percent",
+          "display": "9%",
           "label": "global workforce reduction (approximately)",
           "quote": "Dropbox announced a reduction of its global workforce by approximately 9%"
         },
         {
           "value": "$27 million",
+          "unit": "USD",
+          "display": "$27 million",
           "label": "low end of estimated cash cost of the cuts",
           "quote": "total cash expenditures of approximately $27 million to $33 million"
         }
@@ -2188,7 +2313,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/1467623/000146762326000052/dbx-20261028.htm",
       "source_date": "2026-10-28",
       "source_label": "SEC filing, October 28",
-      "repo_path": "content/news/2026-10-28-dropbox-layoffs.md"
+      "repo_path": "content/news/2026-10-28-dropbox-layoffs.md",
+      "latest_week": false
     },
     {
       "slug": "2026-10-29",
@@ -2201,7 +2327,7 @@
       "headline": "DoorDash agreed to buy Instacart",
       "hook": "DoorDash agreed to pay about $17 billion for Instacart.",
       "what_happened": [
-        "About $17 billion. That's what DoorDash agreed to pay for Instacart, the online grocery company.",
+        "DoorDash agreed to pay about $17 billion for Instacart, the online grocery company.",
         "The deal still needs approval from Instacart stockholders and regulators. The companies expect it to close at the end of 2027 or in the first half of 2028."
       ],
       "concept_name": "Buying growth vs. building it",
@@ -2210,19 +2336,19 @@
       "terms": [
         {
           "term": "Make vs. buy",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "primary",
           "definition": "Produce a piece in-house or buy it from a supplier."
         },
         {
           "term": "Core competency",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "The thing a business is genuinely better at than competitors."
         },
         {
           "term": "Competitive advantage",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "Whatever lets a business stay ahead of rivals over time."
         }
@@ -2231,6 +2357,8 @@
       "figures": [
         {
           "value": "$17 billion",
+          "unit": "USD",
+          "display": "$17 billion",
           "label": "equity value of the deal (approximately)",
           "quote": "or an equity value of approximately $17 billion"
         }
@@ -2238,7 +2366,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/1792789/000114036126041111/ef20084547_ex99-1.htm",
       "source_date": "2026-10-29",
       "source_label": "SEC filing, October 29",
-      "repo_path": "content/news/2026-10-29-doordash-instacart-deal.md"
+      "repo_path": "content/news/2026-10-29-doordash-instacart-deal.md",
+      "latest_week": false
     },
     {
       "slug": "2026-10-30",
@@ -2260,19 +2389,19 @@
       "terms": [
         {
           "term": "Price taker vs. price maker",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "primary",
           "definition": "Whether a business has to accept the market price or can set its own."
         },
         {
           "term": "Value",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "The most a customer would be willing to pay."
         },
         {
           "term": "Substitutes",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "Another option a buyer can switch to."
         }
@@ -2280,27 +2409,23 @@
       "term_reason": "Coca-Cola raised prices and still sold more, acting as a business that can set its own price.",
       "figures": [
         {
-          "value": "5%",
-          "label": "unit case volume growth",
-          "quote": "Unit case volume grew 5%, led by India, China, Mexico and Brazil"
-        },
-        {
           "value": "$13.4 billion",
+          "unit": "USD",
+          "display": "$13.4 billion",
           "label": "third-quarter net revenues",
           "quote": "Net revenues grew 7% to $13.4 billion"
         },
         {
-          "value": "24",
-          "label": "eight-ounce servings per unit case",
-          "quote": "(24 eight-ounce servings)"
-        },
-        {
-          "value": "eight-ounce",
-          "label": "serving size used to define a unit case",
-          "quote": "(24 eight-ounce servings)"
+          "value": "5%",
+          "unit": "percent",
+          "display": "5%",
+          "label": "unit case volume growth",
+          "quote": "Unit case volume grew 5%, led by India, China, Mexico and Brazil"
         },
         {
           "value": "1%",
+          "unit": "percent",
+          "display": "1%",
           "label": "price/mix contribution",
           "quote": "Price/mix grew 1%, primarily driven by pricing actions in the marketplace, partially offset by unfavorable mix"
         }
@@ -2308,7 +2433,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/21344/000162828026067403/a2026q3earningsreleaseex-9.htm",
       "source_date": "2026-10-27",
       "source_label": "SEC filing, October 27",
-      "repo_path": "content/news/2026-10-30-coca-cola-pricing-power.md"
+      "repo_path": "content/news/2026-10-30-coca-cola-pricing-power.md",
+      "latest_week": false
     },
     {
       "slug": "2026-11-02",
@@ -2321,7 +2447,7 @@
       "headline": "Outback's parent company agreed to buy a bankrupt franchisee's restaurants",
       "hook": "A franchisee running 61 Outback Steakhouse restaurants filed for bankruptcy.",
       "what_happened": [
-        "61 Outback Steakhouse restaurants. That's how many Out West Restaurant Group runs as a franchisee in the western United States. On November 2 it filed for bankruptcy.",
+        "Out West Restaurant Group runs 61 Outback Steakhouse restaurants as a franchisee in the western United States. On November 2 it filed for bankruptcy.",
         "Bloomin' Brands, the company that franchises Outback, agreed to buy nearly all of Out West's assets for $26.3 million, before adjustments. Other bidders can still top that offer in a court-run sale."
       ],
       "concept_name": "Buying growth vs. building it",
@@ -2330,13 +2456,13 @@
       "terms": [
         {
           "term": "Capital",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "primary",
           "definition": "The things a business uses to produce its products and services."
         },
         {
           "term": "Reinvestment",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "Profit that goes back into the business instead of out to owners."
         }
@@ -2345,11 +2471,15 @@
       "figures": [
         {
           "value": "61",
+          "unit": "restaurants",
+          "display": "61 restaurants",
           "label": "Outback Steakhouse restaurants run by the bankrupt franchisee",
           "quote": "operating 61 Outback Steakhouse restaurants in the western United States"
         },
         {
           "value": "$26.3 million",
+          "unit": "USD",
+          "display": "$26.3 million",
           "label": "purchase price in Bloomin' Brands' offer, before adjustments",
           "quote": "for a purchase price of (1) $26.3 million"
         }
@@ -2357,7 +2487,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/1546417/000154641726000039/blmn-20261101.htm",
       "source_date": "2026-11-02",
       "source_label": "SEC filing, November 2",
-      "repo_path": "content/news/2026-11-02-bloomin-brands-outback-franchisee.md"
+      "repo_path": "content/news/2026-11-02-bloomin-brands-outback-franchisee.md",
+      "latest_week": false
     },
     {
       "slug": "2026-11-03",
@@ -2370,7 +2501,7 @@
       "headline": "Apple keeps more of each services dollar than its company-wide average",
       "hook": "Apple's services brought in $31,573 million and cost $7,593 million to provide.",
       "what_happened": [
-        "$31,573 million. That's what Apple's services brought in during the quarter that ended September 26. Providing them cost $7,593 million.",
+        "Apple's services brought in $31,573 million during the quarter that ended September 26. Providing them cost $7,593 million.",
         "Across everything Apple sold, devices included, it kept 47.9 percent after the cost of what it sold. That figure includes a boost from tariff refunds."
       ],
       "concept_name": "Gross margin",
@@ -2379,13 +2510,13 @@
       "terms": [
         {
           "term": "Service supply chain",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "primary",
           "definition": "The real inputs behind something with no physical product."
         },
         {
           "term": "Cost",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "What a business spends to make and deliver its product."
         }
@@ -2394,16 +2525,22 @@
       "figures": [
         {
           "value": "$31,573 million",
+          "unit": "USD",
+          "display": "$31,573 million",
           "label": "Services net sales, fiscal fourth quarter",
           "quote": "Services 31,573 28,750 123,301 109,158"
         },
         {
           "value": "$7,593 million",
+          "unit": "USD",
+          "display": "$7,593 million",
           "label": "Services cost of sales, fiscal fourth quarter",
           "quote": "Services 7,593 7,106 29,358 26,844"
         },
         {
           "value": "47.9",
+          "unit": "percent",
+          "display": "47.9%",
           "label": "company-wide gross margin, fiscal fourth quarter",
           "quote": "Company gross margin was 47.9 percent, including a favorable impact of approximately 1 percentage point from tariff refunds."
         }
@@ -2411,7 +2548,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/a8-kex991q4202609262026.htm",
       "source_date": "2026-11-02",
       "source_label": "SEC filing, November 2",
-      "repo_path": "content/news/2026-11-03-apple-services-gross-margin.md"
+      "repo_path": "content/news/2026-11-03-apple-services-gross-margin.md",
+      "latest_week": false
     },
     {
       "slug": "2026-11-04",
@@ -2433,13 +2571,13 @@
       "terms": [
         {
           "term": "Core competency",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "primary",
           "definition": "The thing a business is genuinely better at than competitors."
         },
         {
           "term": "Corporation",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "A separate legal entity owned by shareholders and answering to a board."
         }
@@ -2448,6 +2586,8 @@
       "figures": [
         {
           "value": "9,000",
+          "unit": "pharmacies",
+          "display": "9,000 pharmacies",
           "label": "CVS pharmacies going to the new CVS Pharmacy company (approximately)",
           "quote": "comprising approximately 9,000 CVS pharmacies, mail pharmacy, MinuteClinic (including virtual care)"
         }
@@ -2455,7 +2595,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/64803/000119312526446150/d148827dex991.htm",
       "source_date": "2026-11-04",
       "source_label": "SEC filing, November 4",
-      "repo_path": "content/news/2026-11-04-cvs-health-pharmacy-separation.md"
+      "repo_path": "content/news/2026-11-04-cvs-health-pharmacy-separation.md",
+      "latest_week": false
     },
     {
       "slug": "2026-11-05",
@@ -2468,7 +2609,7 @@
       "headline": "Six Flags guests spent more per visit while visits held steady",
       "hook": "Visits to Six Flags parks slipped, but each guest spent more.",
       "what_happened": [
-        "18.2 million visits. That's what Six Flags parks drew in the third quarter, down 0.2% at the parks it ran in both years.",
+        "Six Flags parks drew 18.2 million visits in the third quarter, down 0.2% at the parks it ran in both years.",
         "But each visit brought in more. Spending per visit at those parks rose to $60.51. Season pass holders came more often, and single-day visitors came less."
       ],
       "concept_name": "Traffic vs. ticket",
@@ -2477,13 +2618,13 @@
       "terms": [
         {
           "term": "Purchasing patterns",
-          "label": "Rainmaker Lesson",
+          "label": "Rainmaker",
           "role": "primary",
           "definition": "How often, when and how much a customer buys."
         },
         {
           "term": "Price",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "The number the business charges, between the cost floor and the value ceiling."
         }
@@ -2492,16 +2633,22 @@
       "figures": [
         {
           "value": "18.2 million",
+          "unit": "visits",
+          "display": "18.2 million",
           "label": "third-quarter attendance",
           "quote": "Attendance was 18.2 million in the third quarter of 2026, down 0.2% on a same-park basis"
         },
         {
           "value": "0.2%",
+          "unit": "percent",
+          "display": "0.2%",
           "label": "third-quarter attendance change, same-park basis",
           "quote": "Attendance was 18.2 million in the third quarter of 2026, down 0.2% on a same-park basis"
         },
         {
           "value": "$60.51",
+          "unit": "USD",
+          "display": "$60.51",
           "label": "third-quarter per capita spending (in-park revenue divided by attendance), same-park basis",
           "quote": "Same-park per capita spending (2) for the third quarter increased 1.3% to $60.51."
         }
@@ -2509,7 +2656,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/1999001/000199900126000103/sixflags-exh991xq32026.htm",
       "source_date": "2026-11-05",
       "source_label": "SEC filing, November 5",
-      "repo_path": "content/news/2026-11-05-six-flags-attendance-per-capita.md"
+      "repo_path": "content/news/2026-11-05-six-flags-attendance-per-capita.md",
+      "latest_week": false
     },
     {
       "slug": "2026-11-06",
@@ -2522,7 +2670,7 @@
       "headline": "Kontoor Brands sold Lee for cash now and possibly more later",
       "hook": "Kontoor Brands sold Lee for $750 million in cash, with more possible later.",
       "what_happened": [
-        "$750 million in cash. That's what Kontoor Brands received on November 2 when it finished selling its Lee business to an affiliate of Authentic Brands Group.",
+        "Kontoor Brands received $750 million in cash on November 2 when it finished selling its Lee business to an affiliate of Authentic Brands Group.",
         "Another $250 million is possible. Whether Kontoor gets it depends on how the Lee business performs over five years."
       ],
       "concept_name": "One-time items vs. ongoing business",
@@ -2531,13 +2679,13 @@
       "terms": [
         {
           "term": "Opportunity cost",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "primary",
           "definition": "The value of the best option you passed up."
         },
         {
           "term": "Trade-off",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "What you give up when you pick one option over another."
         }
@@ -2546,16 +2694,22 @@
       "figures": [
         {
           "value": "$750 million",
+          "unit": "USD",
+          "display": "$750 million",
           "label": "cash received at closing, before post-closing adjustments",
           "quote": "the Company received $750 million in cash at closing of the Transaction from Buyer"
         },
         {
           "value": "$250 million",
+          "unit": "USD",
+          "display": "$250 million",
           "label": "additional earnout opportunity",
           "quote": "with an additional $250 million earnout opportunity based on the performance of the Lee business over a five-year period"
         },
         {
           "value": "five",
+          "unit": "years",
+          "display": "five",
           "label": "period over which the earnout is measured",
           "quote": "based on the performance of the Lee business over a five-year period"
         }
@@ -2563,7 +2717,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/1760965/000176096526000082/ktb-20261102.htm",
       "source_date": "2026-11-06",
       "source_label": "SEC filing, November 6",
-      "repo_path": "content/news/2026-11-06-kontoor-brands-lee-sale.md"
+      "repo_path": "content/news/2026-11-06-kontoor-brands-lee-sale.md",
+      "latest_week": false
     },
     {
       "slug": "2026-11-09",
@@ -2585,13 +2740,13 @@
       "terms": [
         {
           "term": "Vertical integration",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "primary",
           "definition": "Owning a step of the supply chain instead of buying from it."
         },
         {
           "term": "Buying growth vs. building it",
-          "label": "News concept",
+          "label": "News",
           "role": "related",
           "definition": "Growing by selling more through the existing business, or by purchasing another one."
         }
@@ -2600,11 +2755,15 @@
       "figures": [
         {
           "value": "100 million",
+          "unit": "households",
+          "display": "100 million",
           "label": "households Roku's platform reaches (more than)",
           "quote": "Roku’s open connected TV platform reaching across more than 100 million households"
         },
         {
           "value": "$400 million",
+          "unit": "USD",
+          "display": "$400 million",
           "label": "cost savings Fox expects within two years of closing (approximately, company forecast)",
           "quote": "The Company expects to achieve approximately $400 million of run-rate cost synergies within two years following the transaction close"
         }
@@ -2612,7 +2771,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/1754301/000119312526451888/d141597dex991.htm",
       "source_date": "2026-11-06",
       "source_label": "SEC filing, November 6",
-      "repo_path": "content/news/2026-11-09-fox-roku-acquisition.md"
+      "repo_path": "content/news/2026-11-09-fox-roku-acquisition.md",
+      "latest_week": false
     },
     {
       "slug": "2026-11-10",
@@ -2625,7 +2785,7 @@
       "headline": "Sonos grew sales while paying more for memory",
       "hook": "Sonos absorbed $56 million in higher memory costs and still grew sales.",
       "what_happened": [
-        "$1,547 million. That's what Sonos, the speaker and headphone maker, sold in fiscal 2026, up 7% from the year before.",
+        "Sonos, the speaker and headphone maker, sold $1,547 million in fiscal 2026, up 7% from the year before.",
         "Its chief financial officer said it did that while absorbing $56 million of higher memory costs. Gross margin for the year came in at 46.9%."
       ],
       "concept_name": "Gross margin",
@@ -2634,13 +2794,13 @@
       "terms": [
         {
           "term": "Supply shifters",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "primary",
           "definition": "Input costs, technology and number of suppliers change supply apart from price."
         },
         {
           "term": "Profit margin",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "Profit divided by revenue: the cents of each sales dollar kept."
         }
@@ -2648,22 +2808,23 @@
       "term_reason": "Higher memory costs are an input cost change, the kind of shift that changes what it costs a company to supply its products.",
       "figures": [
         {
-          "value": "$56 million",
-          "label": "higher memory costs absorbed in fiscal 2026",
-          "quote": "all while absorbing $56 million of higher memory costs"
-        },
-        {
           "value": "$1,547 million",
+          "unit": "USD",
+          "display": "$1,547 million",
           "label": "fiscal 2026 revenue",
           "quote": "Revenue increased 7% year-over-year to $1,547 million"
         },
         {
-          "value": "7%",
-          "label": "fiscal 2026 revenue growth, year over year",
-          "quote": "Revenue increased 7% year-over-year to $1,547 million"
+          "value": "$56 million",
+          "unit": "USD",
+          "display": "$56 million",
+          "label": "higher memory costs absorbed in fiscal 2026",
+          "quote": "all while absorbing $56 million of higher memory costs"
         },
         {
           "value": "46.9%",
+          "unit": "percent",
+          "display": "46.9%",
           "label": "fiscal 2026 gross margin (reported, GAAP basis)",
           "quote": "GAAP gross margin 2 of 46.9%"
         }
@@ -2671,7 +2832,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/1314727/000131472726000105/final4q26earningspressrele.htm",
       "source_date": "2026-11-10",
       "source_label": "SEC filing, November 10",
-      "repo_path": "content/news/2026-11-10-sonos-memory-costs.md"
+      "repo_path": "content/news/2026-11-10-sonos-memory-costs.md",
+      "latest_week": false
     },
     {
       "slug": "2026-11-11",
@@ -2693,13 +2855,13 @@
       "terms": [
         {
           "term": "One-time items vs. ongoing business",
-          "label": "News concept",
+          "label": "News",
           "role": "primary",
           "definition": "Separating money from running the business from money from a separate event."
         },
         {
           "term": "Economies of scale",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "Cost per unit falls as a business gets bigger."
         }
@@ -2708,16 +2870,22 @@
       "figures": [
         {
           "value": "10%",
+          "unit": "percent",
+          "display": "10%",
           "label": "share of global workforce being cut (approximately)",
           "quote": "termination of approximately 10% of the Company’s global workforce"
         },
         {
           "value": "$14 million",
+          "unit": "USD",
+          "display": "$14 million",
           "label": "low end of estimated workforce reduction expenses",
           "quote": "approximately $14 million to $17 million in connection with this workforce reduction plan"
         },
         {
           "value": "$17 million",
+          "unit": "USD",
+          "display": "$17 million",
           "label": "high end of estimated workforce reduction expenses",
           "quote": "approximately $14 million to $17 million in connection with this workforce reduction plan"
         }
@@ -2725,7 +2893,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/1651562/000165156226000075/cour-20261109.htm",
       "source_date": "2026-11-10",
       "source_label": "SEC filing, November 10",
-      "repo_path": "content/news/2026-11-11-coursera-layoffs.md"
+      "repo_path": "content/news/2026-11-11-coursera-layoffs.md",
+      "latest_week": false
     },
     {
       "slug": "2026-11-12",
@@ -2747,13 +2916,13 @@
       "terms": [
         {
           "term": "Functional department",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "primary",
           "definition": "A team inside a bigger company that owns one kind of work."
         },
         {
           "term": "Cost",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "What a business spends to make and deliver its product."
         }
@@ -2762,16 +2931,22 @@
       "figures": [
         {
           "value": "12%",
+          "unit": "percent",
+          "display": "12%",
           "label": "share of office-based associates affected (around)",
           "quote": "which is around 12% of its office-based associates"
         },
         {
           "value": "4%",
+          "unit": "percent",
+          "display": "4%",
           "label": "planned reduction of global workforce (approximately)",
           "quote": "The Company expects to reduce its global workforce by approximately 4%, primarily in non-consumer-facing positions"
         },
         {
           "value": "$100 million",
+          "unit": "USD",
+          "display": "$100 million",
           "label": "minimum pre-tax cost reductions planned for fiscal 2027 (company plan)",
           "quote": "In fiscal 2027, the Company plans to achieve at least $100 million of pre-tax cost reductions"
         }
@@ -2779,7 +2954,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/78239/000121390026118427/ea0311951-8k_pvhcorp.htm",
       "source_date": "2026-11-12",
       "source_label": "SEC filing, November 12",
-      "repo_path": "content/news/2026-11-12-pvh-office-job-cuts.md"
+      "repo_path": "content/news/2026-11-12-pvh-office-job-cuts.md",
+      "latest_week": false
     },
     {
       "slug": "2026-11-13",
@@ -2792,7 +2968,7 @@
       "headline": "Cinemark is sending some of its cash to shareholders",
       "hook": "Cinemark, with more than 5,600 movie screens, is paying shareholders $0.09 a share.",
       "what_happened": [
-        "$0.09 a share. That's the quarterly cash dividend Cinemark's board declared on November 13, to be paid December 9.",
+        "On November 13, Cinemark's board declared a quarterly cash dividend of $0.09 a share, to be paid December 9.",
         "Cinemark runs nearly 500 theaters with more than 5,600 screens in the US and in South and Central America."
       ],
       "concept_name": "Dividends and buybacks",
@@ -2801,13 +2977,13 @@
       "terms": [
         {
           "term": "Dividend",
-          "label": "Investor Lesson",
+          "label": "Investor",
           "role": "primary",
           "definition": "Cash a company pays its shareholders, usually per share each quarter."
         },
         {
           "term": "Opportunity cost",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "The value of the best option you passed up."
         }
@@ -2816,16 +2992,22 @@
       "figures": [
         {
           "value": "$0.09",
+          "unit": "USD per share",
+          "display": "$0.09",
           "label": "quarterly cash dividend",
           "quote": "declared a quarterly cash dividend of $0.09 per share of common stock"
         },
         {
           "value": "500",
+          "unit": "theaters",
+          "display": "500 theaters",
           "label": "theaters operated (nearly)",
           "quote": "across nearly 500 theaters and more than 5,600 screens"
         },
         {
           "value": "5,600",
+          "unit": "screens",
+          "display": "5,600 screens",
           "label": "screens operated (more than)",
           "quote": "across nearly 500 theaters and more than 5,600 screens"
         }
@@ -2833,7 +3015,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/1385280/000119312526460741/cnk-ex99_1.htm",
       "source_date": "2026-11-13",
       "source_label": "SEC filing, November 13",
-      "repo_path": "content/news/2026-11-13-cinemark-dividend.md"
+      "repo_path": "content/news/2026-11-13-cinemark-dividend.md",
+      "latest_week": false
     },
     {
       "slug": "2026-11-16",
@@ -2846,7 +3029,7 @@
       "headline": "Tyson's sales rose in a quarter that had an extra week",
       "hook": "Tyson's fourth quarter was a week longer than the one it's compared with.",
       "what_happened": [
-        "$14,585 million. That's what Tyson Foods, the company behind Jimmy Dean, Hillshire Farm and Ball Park, sold in its fourth quarter.",
+        "Tyson Foods, the company behind Jimmy Dean, Hillshire Farm and Ball Park, sold $14,585 million in its fourth quarter.",
         "But that quarter ran 14 weeks. Take the extra week out, as Tyson does in its own adjusted numbers, and sales were $13,536 million. That's a bit less than the same quarter a year earlier."
       ],
       "concept_name": "One-time items vs. ongoing business",
@@ -2855,13 +3038,13 @@
       "terms": [
         {
           "term": "Revenue",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "primary",
           "definition": "Total money in from sales before costs: price times how many sold."
         },
         {
           "term": "One-time items vs. ongoing business",
-          "label": "News concept",
+          "label": "News",
           "role": "related",
           "definition": "Separating money from running the business from money from a separate event."
         }
@@ -2870,16 +3053,22 @@
       "figures": [
         {
           "value": "14,585",
+          "unit": "million USD",
+          "display": "$14,585 million",
           "label": "fourth-quarter sales, as reported",
           "quote": "Sales $ 14,585 $ 13,860 $ 56,419 $ 54,441"
         },
         {
           "value": "14",
+          "unit": "weeks",
+          "display": "14 weeks",
           "label": "length of the fourth quarter used to calculate the extra week",
           "quote": "that were not impacted by the additional week, by 14 weeks"
         },
         {
           "value": "13,536",
+          "unit": "million USD",
+          "display": "$13,536 million",
           "label": "fourth-quarter sales without the additional week (Tyson's adjusted sales)",
           "quote": "Adjusted Sales (non-GAAP) 1 $ 13,536 $ 13,860"
         }
@@ -2887,7 +3076,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/100493/000010049326000077/tsn2026q4exh-991.htm",
       "source_date": "2026-11-16",
       "source_label": "SEC filing, November 16",
-      "repo_path": "content/news/2026-11-16-tyson-foods-extra-week.md"
+      "repo_path": "content/news/2026-11-16-tyson-foods-extra-week.md",
+      "latest_week": false
     },
     {
       "slug": "2026-11-17",
@@ -2900,7 +3090,7 @@
       "headline": "Disney is moving its character licensing to its entertainment segment",
       "hook": "Disney is moving character licensing from its theme parks side to its movies side.",
       "what_happened": [
-        "$3,711 million. That's the fiscal 2026 revenue from Disney's merchandise licensing and publishing businesses, which license its characters to manufacturers, game developers, publishers and retailers.",
+        "Disney's merchandise licensing and publishing businesses, which license its characters to manufacturers, game developers, publishers and retailers, brought in $3,711 million of revenue in fiscal 2026.",
         "Disney used to count it under Experiences, the side with the theme parks. Starting with the first quarter of fiscal 2027, it goes under Entertainment, home of Disney+ and Hulu. It brings $2,332 million of segment operating income along."
       ],
       "concept_name": "Segment mix",
@@ -2909,13 +3099,13 @@
       "terms": [
         {
           "term": "Customer vs. consumer",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "primary",
           "definition": "The customer pays; the consumer uses."
         },
         {
           "term": "Segment mix",
-          "label": "News concept",
+          "label": "News",
           "role": "related",
           "definition": "A large company is several businesses reported together, moving at different speeds."
         }
@@ -2924,11 +3114,15 @@
       "figures": [
         {
           "value": "3,711",
+          "unit": "million USD",
+          "display": "$3,711 million",
           "label": "fiscal 2026 revenue from Merchandise Licensing and Publishing, shifted from Experiences to Entertainment",
           "quote": "Revenues: Entertainment $ 46,562 $ 3,711"
         },
         {
           "value": "2,332",
+          "unit": "million USD",
+          "display": "$2,332 million",
           "label": "fiscal 2026 segment operating income from Merchandise Licensing and Publishing, shifted from Experiences to Entertainment",
           "quote": "Segment operating income: Entertainment $ 5,443 $ 2,332"
         }
@@ -2936,7 +3130,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000067/fy2027_q1xreportingxchange.htm",
       "source_date": "2026-11-17",
       "source_label": "SEC filing, November 17",
-      "repo_path": "content/news/2026-11-17-disney-licensing-segment-move.md"
+      "repo_path": "content/news/2026-11-17-disney-licensing-segment-move.md",
+      "latest_week": false
     },
     {
       "slug": "2026-11-18",
@@ -2949,7 +3144,7 @@
       "headline": "Yelp is cutting jobs and putting most of the savings back into the business",
       "hook": "Yelp is cutting nearly 5% of full-time staff and plans to reinvest most savings.",
       "what_happened": [
-        "Nearly 5% of Yelp's full-time employees. That's how many the job cuts it announced to staff on November 18 are expected to affect.",
+        "The job cuts Yelp announced to staff on November 18 are expected to affect nearly 5% of its full-time employees.",
         "Yelp expects about $14 million to $16 million in charges, including severance. It says it will reinvest most of the cash it saves, with a focus on its offerings built on artificial intelligence (AI)."
       ],
       "concept_name": "Fixed vs. variable cost",
@@ -2958,13 +3153,13 @@
       "terms": [
         {
           "term": "Reinvestment",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "primary",
           "definition": "Profit that goes back into the business instead of out to owners."
         },
         {
           "term": "Fixed vs. variable cost",
-          "label": "News concept",
+          "label": "News",
           "role": "related",
           "definition": "Costs that stay the same regardless of volume, against costs that scale with it."
         }
@@ -2973,16 +3168,22 @@
       "figures": [
         {
           "value": "5%",
+          "unit": "percent",
+          "display": "5%",
           "label": "share of full-time employees affected by the workforce reduction (nearly)",
           "quote": "expected to impact nearly 5% of our full-time employees"
         },
         {
           "value": "$14 million",
+          "unit": "USD",
+          "display": "$14 million",
           "label": "low end of estimated charges for the workforce reduction",
           "quote": "charges related to the workforce reduction of approximately $14 million to $16 million"
         },
         {
           "value": "$16 million",
+          "unit": "USD",
+          "display": "$16 million",
           "label": "high end of estimated charges for the workforce reduction",
           "quote": "charges related to the workforce reduction of approximately $14 million to $16 million"
         }
@@ -2990,7 +3191,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/1345016/000134501626000077/yelp-20261118.htm",
       "source_date": "2026-11-18",
       "source_label": "SEC filing, November 18",
-      "repo_path": "content/news/2026-11-18-yelp-layoffs.md"
+      "repo_path": "content/news/2026-11-18-yelp-layoffs.md",
+      "latest_week": false
     },
     {
       "slug": "2026-11-19",
@@ -3003,7 +3205,7 @@
       "headline": "Gap's namesake brand grew while Athleta shrank",
       "hook": "The Gap brand just posted its 12th straight quarter of comparable sales growth.",
       "what_happened": [
-        "Flat. That's where comparable sales landed for Gap Inc., which runs Old Navy, Gap, Banana Republic and Athleta, in its third quarter.",
+        "Comparable sales were flat at Gap Inc., which runs Old Navy, Gap, Banana Republic and Athleta, in its third quarter.",
         "Inside that total, the Gap brand's comparable sales rose 9%. Athleta's fell 15%, and the company named Ashley Kechter as Athleta's next president and chief executive the same day."
       ],
       "concept_name": "Comparable sales",
@@ -3012,13 +3214,13 @@
       "terms": [
         {
           "term": "Comparable sales",
-          "label": "News concept",
+          "label": "News",
           "role": "primary",
           "definition": "Same-store sales. Counting only locations open at least a year, so the existing business can be seen on its own."
         },
         {
           "term": "Revenue",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "Total money in from sales before costs: price times how many sold."
         }
@@ -3027,16 +3229,22 @@
       "figures": [
         {
           "value": "9%",
+          "unit": "percent",
+          "display": "9%",
           "label": "Gap brand third-quarter comparable sales growth",
           "quote": "Comparable sales were up 9%, the 12th consecutive quarter of positive comparable sales."
         },
         {
           "value": "12th",
+          "unit": "consecutive quarters",
+          "display": "12th",
           "label": "Gap brand's run of positive comparable sales",
           "quote": "Comparable sales were up 9%, the 12th consecutive quarter of positive comparable sales."
         },
         {
           "value": "15%",
+          "unit": "percent",
+          "display": "15%",
           "label": "Athleta third-quarter comparable sales decline",
           "quote": "Comparable sales were down 15% reflecting limited traction from efforts to modernize the assortment and marketing."
         }
@@ -3044,7 +3252,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/39911/000162828026075088/q32026eprexhibit991.htm",
       "source_date": "2026-11-19",
       "source_label": "SEC filing, November 19",
-      "repo_path": "content/news/2026-11-19-gap-brand-comparable-sales.md"
+      "repo_path": "content/news/2026-11-19-gap-brand-comparable-sales.md",
+      "latest_week": false
     },
     {
       "slug": "2026-11-20",
@@ -3066,19 +3275,19 @@
       "terms": [
         {
           "term": "Public vs. private company",
-          "label": "News concept",
+          "label": "News",
           "role": "primary",
           "definition": "A public company has shares anyone can buy and sell on a stock exchange, and it has to report its results to the public on a regular schedule. A private company's shares don't trade on an exchange; it's owned by a smaller group and shares far less about its numbers."
         },
         {
           "term": "Corporation",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "A separate legal entity owned by shareholders and answering to a board."
         },
         {
           "term": "Buying growth vs. building it",
-          "label": "News concept",
+          "label": "News",
           "role": "related",
           "definition": "Growing by selling more through the existing business, or by purchasing another one."
         }
@@ -3087,11 +3296,15 @@
       "figures": [
         {
           "value": "44",
+          "unit": "production sites",
+          "display": "44 production sites",
           "label": "Intersnack Group production sites across Europe, Australia and New Zealand",
           "quote": "It operates 44 production sites across Europe, Australia, New Zealand"
         },
         {
           "value": "$5.0 billion",
+          "unit": "USD",
+          "display": "$5.0 billion",
           "label": "Intersnack Group 2025 sales (approximately)",
           "quote": "billion/$5.0 billion in 2025"
         }
@@ -3099,7 +3312,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/1739566/000119312526470261/d165801dex991.htm",
       "source_date": "2026-11-20",
       "source_label": "SEC filing, November 20",
-      "repo_path": "content/news/2026-11-20-utz-brands-intersnack-deal.md"
+      "repo_path": "content/news/2026-11-20-utz-brands-intersnack-deal.md",
+      "latest_week": false
     },
     {
       "slug": "2026-11-23",
@@ -3112,7 +3326,7 @@
       "headline": "Take-Two says Grand Theft Auto VI had the biggest launch in entertainment",
       "hook": "Grand Theft Auto VI sold 32.5 million copies before it came out.",
       "what_happened": [
-        "$3.79 billion. That's what Grand Theft Auto VI sold at retail on day one, by Take-Two's own estimate through the end of November 19.",
+        "Grand Theft Auto VI sold $3.79 billion at retail on day one, by Take-Two's own estimate through the end of November 19.",
         "The game comes from Rockstar Games, a Take-Two label. It had already sold 32.5 million copies before release."
       ],
       "concept_name": "Fixed vs. variable cost",
@@ -3121,13 +3335,13 @@
       "terms": [
         {
           "term": "Economies of scale",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "primary",
           "definition": "Cost per unit falls as a business gets bigger."
         },
         {
           "term": "Risk of a new product",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "Launching spends scarce money, physical resources and people."
         }
@@ -3136,11 +3350,15 @@
       "figures": [
         {
           "value": "3.79",
+          "unit": "billion USD",
+          "display": "$3.79 billion",
           "label": "Grand Theft Auto VI day one retail sales (company estimate)",
           "quote": "Grand Theft Auto VI day one retail sales* reached $3.79 billion"
         },
         {
           "value": "32.5",
+          "unit": "million units",
+          "display": "32.5 million units",
           "label": "Grand Theft Auto VI units sold before release",
           "quote": "Grand Theft Auto VI sold 32.5 million units pre-release"
         }
@@ -3148,7 +3366,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/946581/000162828026075217/exhibit9918k.htm",
       "source_date": "2026-11-20",
       "source_label": "SEC filing, November 20",
-      "repo_path": "content/news/2026-11-23-take-two-gta-vi-launch.md"
+      "repo_path": "content/news/2026-11-23-take-two-gta-vi-launch.md",
+      "latest_week": false
     },
     {
       "slug": "2026-11-24",
@@ -3161,7 +3380,7 @@
       "headline": "Dollar Tree's sales grew mostly because more people came in",
       "hook": "Dollar Tree's sales grew mostly because more shoppers showed up.",
       "what_happened": [
-        "4.6%. That's how much Dollar Tree's comparable store sales grew in its third quarter.",
+        "Dollar Tree's comparable store sales grew 4.6% in its third quarter.",
         "Most of it was traffic, up 3.8%. The average ticket rose just 0.8%."
       ],
       "concept_name": "Traffic vs. ticket",
@@ -3170,13 +3389,13 @@
       "terms": [
         {
           "term": "Value proposition",
-          "label": "Rainmaker Lesson",
+          "label": "Rainmaker",
           "role": "primary",
           "definition": "Why a customer should pick you over the alternative."
         },
         {
           "term": "Revenue",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "Total money in from sales before costs: price times how many sold."
         }
@@ -3185,16 +3404,22 @@
       "figures": [
         {
           "value": "4.6",
+          "unit": "percent",
+          "display": "4.6%",
           "label": "third-quarter comparable store net sales growth",
           "quote": "Comparable store net sales increased 4.6% on top of 4.2% last year"
         },
         {
           "value": "3.8",
+          "unit": "percent",
+          "display": "3.8%",
           "label": "increase in traffic within comparable store net sales",
           "quote": "Comparable store net sales growth included a 3.8% increase in traffic and a 0.8% increase in average ticket"
         },
         {
           "value": "0.8",
+          "unit": "percent",
+          "display": "0.8%",
           "label": "increase in average ticket within comparable store net sales",
           "quote": "Comparable store net sales growth included a 3.8% increase in traffic and a 0.8% increase in average ticket"
         }
@@ -3202,7 +3427,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/935703/000093570326000136/ex991q3-26earningspressrel.htm",
       "source_date": "2026-11-24",
       "source_label": "SEC filing, November 24",
-      "repo_path": "content/news/2026-11-24-dollar-tree-traffic.md"
+      "repo_path": "content/news/2026-11-24-dollar-tree-traffic.md",
+      "latest_week": false
     },
     {
       "slug": "2026-11-25",
@@ -3215,7 +3441,7 @@
       "headline": "Urban Outfitters' rental subscription grew faster than its retail business",
       "hook": "Urban Outfitters' clothing rental subscription grew faster than its stores and websites.",
       "what_happened": [
-        "$1.67 billion. That's what Urban Outfitters sold in its third quarter, a record. The company also runs Anthropologie and Free People.",
+        "Urban Outfitters sold a record $1.67 billion in its third quarter. The company also runs Anthropologie and Free People.",
         "Its retail business, stores plus websites, grew sales 6.1%. Nuuly, its clothing rental subscription, grew 28.0%, mostly from more subscribers."
       ],
       "concept_name": "Segment mix",
@@ -3224,13 +3450,13 @@
       "terms": [
         {
           "term": "Revenue",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "primary",
           "definition": "Total money in from sales before costs: price times how many sold."
         },
         {
           "term": "Market segmentation",
-          "label": "Rainmaker Lesson",
+          "label": "Rainmaker",
           "role": "related",
           "definition": "Splitting a broad market into smaller groups that share traits."
         }
@@ -3239,16 +3465,22 @@
       "figures": [
         {
           "value": "1.67",
+          "unit": "billion USD",
+          "display": "$1.67 billion",
           "label": "third-quarter total company net sales",
           "quote": "increased 8.9% to a record $1.67 billion"
         },
         {
           "value": "6.1",
+          "unit": "percent",
+          "display": "6.1%",
           "label": "third-quarter Retail segment net sales growth",
           "quote": "Total Retail segment net sales increased 6.1%"
         },
         {
           "value": "28.0",
+          "unit": "percent",
+          "display": "28.0%",
           "label": "third-quarter Subscription segment (Nuuly) net sales growth",
           "quote": "Subscription segment net sales increased 28.0% primarily driven by a 27.6% increase in average active subscribers"
         }
@@ -3256,7 +3488,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/912615/000119312526477264/urbn-ex99_1.htm",
       "source_date": "2026-11-25",
       "source_label": "SEC filing, November 25",
-      "repo_path": "content/news/2026-11-25-urban-outfitters-nuuly-subscription.md"
+      "repo_path": "content/news/2026-11-25-urban-outfitters-nuuly-subscription.md",
+      "latest_week": false
     },
     {
       "slug": "2026-11-26",
@@ -3278,7 +3511,8 @@
       "source_url": "",
       "source_date": "",
       "source_label": "",
-      "repo_path": ""
+      "repo_path": "",
+      "latest_week": false
     },
     {
       "slug": "2026-11-27",
@@ -3291,7 +3525,7 @@
       "headline": "Block agreed to settle a lawsuit from people who bought its stock",
       "hook": "Cash App's parent agreed to settle a lawsuit for about $442.5 million.",
       "what_happened": [
-        "About $442.5 million. That's the amount Block, which runs Cash App and Square, agreed on November 17 to settle a class action for.",
+        "Block, which runs Cash App and Square, agreed on November 17 to settle a class action for about $442.5 million.",
         "A class action is one lawsuit filed for a whole group. This group bought Block stock between 2020 and 2024. The deal still needs a court's preliminary and final approval."
       ],
       "concept_name": "One-time items vs. ongoing business",
@@ -3300,13 +3534,13 @@
       "terms": [
         {
           "term": "Profit",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "primary",
           "definition": "Revenue minus all costs."
         },
         {
           "term": "Corporation",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "A separate legal entity owned by shareholders and answering to a board."
         }
@@ -3315,6 +3549,8 @@
       "figures": [
         {
           "value": "442.5",
+          "unit": "million USD",
+          "display": "$442.5 million",
           "label": "agreed settlement of the federal securities class action (approximately)",
           "quote": "an agreement in principle to settle the federal securities class action for approximately $442.5 million"
         }
@@ -3322,7 +3558,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/1512673/000119312526480257/d66844d8k.htm",
       "source_date": "2026-11-27",
       "source_label": "SEC filing, November 27",
-      "repo_path": "content/news/2026-11-27-block-securities-settlement.md"
+      "repo_path": "content/news/2026-11-27-block-securities-settlement.md",
+      "latest_week": false
     },
     {
       "slug": "2026-11-30",
@@ -3330,7 +3567,7 @@
       "weekday": "Mon",
       "week_slug": "week-of-2026-11-30",
       "empty": true,
-      "empty_note": "Nothing passed our filters",
+      "empty_note": "No notable company news",
       "company": "",
       "headline": "",
       "hook": "",
@@ -3344,7 +3581,8 @@
       "source_url": "",
       "source_date": "",
       "source_label": "",
-      "repo_path": ""
+      "repo_path": "",
+      "latest_week": false
     },
     {
       "slug": "2026-12-01",
@@ -3357,7 +3595,7 @@
       "headline": "Shopify merchants' Black Friday weekend sales rose from last year",
       "hook": "The average Shopify cart over Black Friday weekend came to $118.11.",
       "what_happened": [
-        "$18.1 billion. That's the value of orders placed with merchants that sell through Shopify, from Black Friday through Cyber Monday. It was up from last year.",
+        "Shoppers placed $18.1 billion in orders with merchants that sell through Shopify from Black Friday through Cyber Monday, up from last year.",
         "At least 94 million shoppers bought something. The average cart came to $118.11."
       ],
       "concept_name": "Traffic vs. ticket",
@@ -3366,13 +3604,13 @@
       "terms": [
         {
           "term": "Customer vs. consumer",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "primary",
           "definition": "The customer pays; the consumer uses."
         },
         {
           "term": "Traffic vs. ticket",
-          "label": "News concept",
+          "label": "News",
           "role": "related",
           "definition": "Sales are how many people came in times how much each spent. Which one moved."
         }
@@ -3381,16 +3619,22 @@
       "figures": [
         {
           "value": "$18.1 billion",
+          "unit": "USD",
+          "display": "$18.1 billion",
           "label": "Black Friday through Cyber Monday sales by Shopify merchants (gross merchandise volume)",
           "quote": "Shopify merchants achieved $18.1 billion in sales* this Black Friday Cyber Monday (BFCM), up 24% from last year"
         },
         {
           "value": "94",
+          "unit": "million shoppers",
+          "display": "94 million shoppers",
           "label": "shoppers who bought from Shopify merchants over the weekend (at least)",
           "quote": "94+ million shoppers bought from Shopify brands"
         },
         {
           "value": "$118.11",
+          "unit": "USD",
+          "display": "$118.11",
           "label": "average cart over the weekend",
           "quote": "Average cart: $118.11 USD ($119.60 constant currency)"
         }
@@ -3398,7 +3642,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000075/a2026bfcmpressrelease.htm",
       "source_date": "2026-12-01",
       "source_label": "SEC filing, December 1",
-      "repo_path": "content/news/2026-12-01-shopify-black-friday-carts.md"
+      "repo_path": "content/news/2026-12-01-shopify-black-friday-carts.md",
+      "latest_week": false
     },
     {
       "slug": "2026-12-02",
@@ -3411,7 +3656,7 @@
       "headline": "Ford plans to end vehicle production at its Cologne Niehl plant",
       "hook": "Ford expects up to $2.2 billion in charges to end vehicle production in Cologne.",
       "what_happened": [
-        "Up to $2.2 billion. That's how much Ford expects to record in special charges for ending vehicle production at its Cologne Niehl plant in Germany, in June 2028.",
+        "Ford expects to record up to $2.2 billion in special charges for ending vehicle production at its Cologne Niehl plant in Germany, in June 2028.",
         "About $500 million of it lands in 2026. Up to $1.6 billion will be paid in cash, for separation and other payments."
       ],
       "concept_name": "One-time items vs. ongoing business",
@@ -3420,13 +3665,13 @@
       "terms": [
         {
           "term": "Capital",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "primary",
           "definition": "The things a business uses to produce its products and services."
         },
         {
           "term": "One-time items vs. ongoing business",
-          "label": "News concept",
+          "label": "News",
           "role": "related",
           "definition": "Separating money from running the business from money from a separate event."
         }
@@ -3435,16 +3680,22 @@
       "figures": [
         {
           "value": "$2.2 billion",
+          "unit": "USD",
+          "display": "$2.2 billion",
           "label": "maximum expected pre-tax special item charges",
           "quote": "the Company expects to record pre-tax special item charges of up to $2.2 billion"
         },
         {
           "value": "$500 million",
+          "unit": "USD",
+          "display": "$500 million",
           "label": "portion of the charges expected in 2026 (approximately)",
           "quote": "including about $500 million in 2026 and the majority of the remaining amount in 2027"
         },
         {
           "value": "$1.6 billion",
+          "unit": "USD",
+          "display": "$1.6 billion",
           "label": "maximum cash portion of the charges",
           "quote": "The remaining charges of up to $1.6 billion will be paid in cash beginning in 2027 with the majority in 2028"
         }
@@ -3452,7 +3703,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000197/f-20261130.htm",
       "source_date": "2026-12-01",
       "source_label": "SEC filing, December 1",
-      "repo_path": "content/news/2026-12-02-ford-cologne-plant-charges.md"
+      "repo_path": "content/news/2026-12-02-ford-cologne-plant-charges.md",
+      "latest_week": false
     },
     {
       "slug": "2026-12-03",
@@ -3465,7 +3717,7 @@
       "headline": "Hershey agreed to buy the maker of BUILT protein bars",
       "hook": "Hershey agreed to pay $2.8 billion in cash for a protein bar maker.",
       "what_happened": [
-        "$2.8 billion in cash. That's what Hershey, the company behind Hershey's and Reese's, said on December 3 it agreed to pay for BUILT Brands, which makes protein bars and puffs. It may pay up to $400 million more, depending on conditions in the deal.",
+        "Hershey, the company behind Hershey's and Reese's, said on December 3 it agreed to pay $2.8 billion in cash for BUILT Brands, which makes protein bars and puffs. It may pay up to $400 million more, depending on conditions in the deal.",
         "BUILT is the No. 2 brand in U.S. protein bars, by the sales data Hershey cites. Hershey already owns the ONE and FULFIL brands and says the combination is expected to make it a leader in U.S. protein bars."
       ],
       "concept_name": "Market share",
@@ -3474,13 +3726,13 @@
       "terms": [
         {
           "term": "Competition and market share",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "primary",
           "definition": "Market share is one business's slice of a market's sales."
         },
         {
           "term": "Make vs. buy",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "Produce a piece in-house or buy it from a supplier."
         }
@@ -3489,16 +3741,22 @@
       "figures": [
         {
           "value": "$2.8 billion",
+          "unit": "USD",
+          "display": "$2.8 billion",
           "label": "cash purchase price for BUILT Brands",
           "quote": "producing premium protein bars and puffs for $2.8 billion in cash and contingent consideration of up to $400 million"
         },
         {
           "value": "$400 million",
+          "unit": "USD",
+          "display": "$400 million",
           "label": "maximum contingent consideration",
           "quote": "for $2.8 billion in cash and contingent consideration of up to $400 million"
         },
         {
           "value": "2",
+          "unit": "rank",
+          "display": "No. 2",
           "label": "BUILT's rank among U.S. protein bar brands in measured channels",
           "quote": "add the No. 2 brand in U.S. protein bars in measured channels"
         }
@@ -3506,7 +3764,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/47111/000162828026076897/exhibit991-wonkapressrelea.htm",
       "source_date": "2026-12-03",
       "source_label": "SEC filing, December 3",
-      "repo_path": "content/news/2026-12-03-hershey-built-brands-acquisition.md"
+      "repo_path": "content/news/2026-12-03-hershey-built-brands-acquisition.md",
+      "latest_week": false
     },
     {
       "slug": "2026-12-04",
@@ -3528,13 +3787,13 @@
       "terms": [
         {
           "term": "Opportunity cost",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "primary",
           "definition": "The value of the best option you passed up."
         },
         {
           "term": "Buying growth vs. building it",
-          "label": "News concept",
+          "label": "News",
           "role": "related",
           "definition": "Growing by selling more through the existing business, or by purchasing another one."
         }
@@ -3543,11 +3802,15 @@
       "figures": [
         {
           "value": "$18 million",
+          "unit": "USD",
+          "display": "$18 million",
           "label": "low end of estimated fourth-quarter pre-tax wind-down expense",
           "quote": "we estimate pre-tax expense ranging from approximately $18 million to $28 million"
         },
         {
           "value": "$28 million",
+          "unit": "USD",
+          "display": "$28 million",
           "label": "high end of estimated fourth-quarter pre-tax wind-down expense",
           "quote": "we estimate pre-tax expense ranging from approximately $18 million to $28 million"
         }
@@ -3555,7 +3818,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/1856437/000185643726000029/ex991vsxyq32026earningsrel.htm",
       "source_date": "2026-12-03",
       "source_label": "SEC filing, December 3",
-      "repo_path": "content/news/2026-12-04-victorias-secret-adore-me-wind-down.md"
+      "repo_path": "content/news/2026-12-04-victorias-secret-adore-me-wind-down.md",
+      "latest_week": false
     },
     {
       "slug": "2026-12-07",
@@ -3568,7 +3832,7 @@
       "headline": "Life360 promised Amazon Web Services a minimum spend in exchange for a discount",
       "hook": "Life360 promised to spend $260.40 million on Amazon Web Services through 2031.",
       "what_happened": [
-        "$260.40 million. That's how much Life360 agreed to spend on Amazon Web Services from December 2026 through 2031, in exchange for discounted pricing.",
+        "Life360 agreed to spend $260.40 million on Amazon Web Services from December 2026 through 2031, in exchange for discounted pricing.",
         "The first year's commitment is $47.70 million. If Life360 spends less than a year's commitment, it pays the shortfall anyway."
       ],
       "concept_name": "Fixed vs. variable cost",
@@ -3577,13 +3841,13 @@
       "terms": [
         {
           "term": "Switching costs",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "primary",
           "definition": "What a customer would lose or redo by leaving for a competitor."
         },
         {
           "term": "Cost",
-          "label": "Operator Lesson",
+          "label": "Operator",
           "role": "related",
           "definition": "What a business spends to make and deliver its product."
         }
@@ -3592,11 +3856,15 @@
       "figures": [
         {
           "value": "$260.40 million",
+          "unit": "USD",
+          "display": "$260.40 million",
           "label": "total spend commitment, December 1, 2026 through December 31, 2031",
           "quote": "the Company has agreed to spend an aggregate of $260.40 million on eligible AWS services during the Discount Term"
         },
         {
           "value": "$47.70 million",
+          "unit": "USD",
+          "display": "$47.70 million",
           "label": "first-year spend commitment (December 1, 2026 through December 31, 2027)",
           "quote": "consisting of annual commitments of $47.70 million for the period from December 1, 2026 through December 31, 2027"
         }
@@ -3604,7 +3872,8 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/1581760/000158176026000200/lifx-20261130.htm",
       "source_date": "2026-12-04",
       "source_label": "SEC filing, December 4",
-      "repo_path": "content/news/2026-12-07-life360-aws-spend-commitment.md"
+      "repo_path": "content/news/2026-12-07-life360-aws-spend-commitment.md",
+      "latest_week": true
     }
   ]
 }

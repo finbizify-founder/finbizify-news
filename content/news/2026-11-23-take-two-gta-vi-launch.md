@@ -36,7 +36,7 @@ figures:
 
 ### Take-Two says Grand Theft Auto VI had the biggest launch in entertainment
 
-$3.79 billion. That's what Grand Theft Auto VI sold at retail on day one, by Take-Two's own estimate through the end of November 19.
+Grand Theft Auto VI sold $3.79 billion at retail on day one, by Take-Two's own estimate through the end of November 19.
 
 The game comes from Rockstar Games, a Take-Two label. It had already sold 32.5 million copies before release.
 

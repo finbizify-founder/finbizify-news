@@ -40,7 +40,7 @@ figures:
 
 ### A judge cut one part of Beyond Meat's trademark verdict and kept the other
 
-$37,500. That's what a federal judge reduced a $23.5 million jury award to on September 18, in a trademark case against Beyond Meat.
+On September 18, a federal judge cut a $23.5 million jury award in a trademark case against Beyond Meat to $37,500.
 
 A jury had found Beyond Meat liable over taglines like "Plant-Based Great Taste." The trademark belongs to Vegadelphia Foods: "Where Great Taste Is Plant-Based."
 

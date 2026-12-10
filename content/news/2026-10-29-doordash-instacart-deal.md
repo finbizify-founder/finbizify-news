@@ -35,7 +35,7 @@ figures:
 
 ### DoorDash agreed to buy Instacart
 
-About $17 billion. That's what DoorDash agreed to pay for Instacart, the online grocery company.
+DoorDash agreed to pay about $17 billion for Instacart, the online grocery company.
 
 The deal still needs approval from Instacart stockholders and regulators. The companies expect it to close at the end of 2027 or in the first half of 2028.
 

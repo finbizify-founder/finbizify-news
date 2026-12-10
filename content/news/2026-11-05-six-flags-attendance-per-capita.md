@@ -40,7 +40,7 @@ figures:
 
 ### Six Flags guests spent more per visit while visits held steady
 
-18.2 million visits. That's what Six Flags parks drew in the third quarter, down 0.2% at the parks it ran in both years.
+Six Flags parks drew 18.2 million visits in the third quarter, down 0.2% at the parks it ran in both years.
 
 But each visit brought in more. Spending per visit at those parks rose to $60.51. Season pass holders came more often, and single-day visitors came less.
 

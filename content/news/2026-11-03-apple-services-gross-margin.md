@@ -40,7 +40,7 @@ figures:
 
 ### Apple keeps more of each services dollar than its company-wide average
 
-$31,573 million. That's what Apple's services brought in during the quarter that ended September 26. Providing them cost $7,593 million.
+Apple's services brought in $31,573 million during the quarter that ended September 26. Providing them cost $7,593 million.
 
 Across everything Apple sold, devices included, it kept 47.9 percent after the cost of what it sold. That figure includes a boost from tariff refunds.
 

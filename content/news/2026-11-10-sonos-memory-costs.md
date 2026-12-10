@@ -24,27 +24,27 @@ terms:
     role: related
 term_reason: "Higher memory costs are an input cost change, the kind of shift that changes what it costs a company to supply its products."
 figures:
-  - value: "$56 million"
-    unit: "USD"
-    label: "higher memory costs absorbed in fiscal 2026"
-    source_quote: "all while absorbing $56 million of higher memory costs"
   - value: "$1,547 million"
     unit: "USD"
     label: "fiscal 2026 revenue"
     source_quote: "Revenue increased 7% year-over-year to $1,547 million"
-  - value: "7%"
-    unit: "percent"
-    label: "fiscal 2026 revenue growth, year over year"
-    source_quote: "Revenue increased 7% year-over-year to $1,547 million"
+  - value: "$56 million"
+    unit: "USD"
+    label: "higher memory costs absorbed in fiscal 2026"
+    source_quote: "all while absorbing $56 million of higher memory costs"
   - value: "46.9%"
     unit: "percent"
     label: "fiscal 2026 gross margin (reported, GAAP basis)"
     source_quote: "GAAP gross margin 2 of 46.9%"
+  - value: "7%"
+    unit: "percent"
+    label: "fiscal 2026 revenue growth, year over year"
+    source_quote: "Revenue increased 7% year-over-year to $1,547 million"
 ---
 
 ### Sonos grew sales while paying more for memory
 
-$1,547 million. That's what Sonos, the speaker and headphone maker, sold in fiscal 2026, up 7% from the year before.
+Sonos, the speaker and headphone maker, sold $1,547 million in fiscal 2026, up 7% from the year before.
 
 Its chief financial officer said it did that while absorbing $56 million of higher memory costs. Gross margin for the year came in at 46.9%.
 

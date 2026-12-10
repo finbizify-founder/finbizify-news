@@ -40,7 +40,7 @@ figures:
 
 ### Gap's namesake brand grew while Athleta shrank
 
-Flat. That's where comparable sales landed for Gap Inc., which runs Old Navy, Gap, Banana Republic and Athleta, in its third quarter.
+Comparable sales were flat at Gap Inc., which runs Old Navy, Gap, Banana Republic and Athleta, in its third quarter.
 
 Inside that total, the Gap brand's comparable sales rose 9%. Athleta's fell 15%, and the company named Ashley Kechter as Athleta's next president and chief executive the same day.
 

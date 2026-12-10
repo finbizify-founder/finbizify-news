@@ -40,7 +40,7 @@ figures:
 
 ### Ford plans to end vehicle production at its Cologne Niehl plant
 
-Up to $2.2 billion. That's how much Ford expects to record in special charges for ending vehicle production at its Cologne Niehl plant in Germany, in June 2028.
+Ford expects to record up to $2.2 billion in special charges for ending vehicle production at its Cologne Niehl plant in Germany, in June 2028.
 
 About $500 million of it lands in 2026. Up to $1.6 billion will be paid in cash, for separation and other payments.
 
