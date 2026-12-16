@@ -16,6 +16,13 @@ Load the skill. The four reference files under
 - `sourcing.md` — the two sourcing tiers and the archive procedure
 - `voice.md` — the prose rules, with worked good and bad examples
 
+## Finding candidates
+
+Start from filings. `node scripts/scan-8k.mjs` lists recent 8-Ks from universe companies with item
+numbers and exhibit URLs, using www.sec.gov only (`data.sec.gov` is blocked from cloud sessions). It
+needs `SEC_USER_AGENT` in the environment; never write that value to a file. Candidates come from
+exhibits you opened, not from outlet headlines.
+
 ## The things that will get you in trouble
 
 **Never state a number, date, or fact that is not in the single source cited for that item.** A wrong

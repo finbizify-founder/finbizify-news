@@ -40,10 +40,12 @@ Product launches · price changes · mergers and acquisitions · store openings 
 layoffs and hiring · leadership changes · recalls · bankruptcies · IPOs · consumer-facing lawsuits
 and settlements
 
-### Tier 2 — include, but do not lead
+### Tier 2 — include, and do not skip
 
-High volume, lower comprehension value. Earnings weeks will flood the scan with these. Take the best
-one or two and move on.
+Earnings are the largest supply of filed, readable, figure-rich sources: 35 of the first 70 items were
+earnings, and the concepts that teach best (comparable sales, segment mix, gross margin, traffic vs.
+ticket) live in them. Put a Tier 1 item first when one has a readable source and a teachable concept.
+When none does, an earnings item is the right item for the day, not a fallback to apologize for.
 
 Earnings results · dividends · buybacks · stock splits · share price moves
 
