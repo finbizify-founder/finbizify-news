@@ -4,7 +4,11 @@
 // school day, shown on its week page). Read-only on the repo.
 //
 // Usage:
-//   node scripts/2026-12-10-export-news-framer.mjs <out.json> [--from YYYY-MM-DD]
+//   node scripts/2026-12-10-export-news-framer.mjs <out.json> [--from YYYY-MM-DD] [--to YYYY-MM-DD]
+//
+// --to fills blank days through that date, including days after the newest item (for example
+// a quiet Friday, or a Monday that starts a new week). Without it, blank days stop at the Friday
+// before the newest item's week, as before.
 //
 // It reuses scripts/export-news-csv.mjs for parsing and figure checks, so both exports agree.
 // Lesson codes are never exported: each term carries only a short track label ("Operator",
@@ -23,14 +27,20 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const args = process.argv.slice(2);
 const out = args[0];
 if (!out) {
-  console.error("usage: 2026-12-10-export-news-framer.mjs <out.json> [--from YYYY-MM-DD]");
+  console.error("usage: 2026-12-10-export-news-framer.mjs <out.json> [--from YYYY-MM-DD] [--to YYYY-MM-DD]");
   process.exit(1);
 }
 const fIdx = args.indexOf("--from");
 const from = fIdx > -1 ? args[fIdx + 1] : "2026-09-02";
+const tIdx = args.indexOf("--to");
+const to = tIdx > -1 ? args[tIdx + 1] : null;
+if (to && !/^\d{4}-\d{2}-\d{2}$/.test(to)) {
+  console.error("--to must be YYYY-MM-DD");
+  process.exit(1);
+}
 
 // Days the market was closed. An empty weekday not listed here reads "No notable company news".
-const MARKET_HOLIDAYS = { "2026-09-07": "Labor Day", "2026-11-26": "Thanksgiving" };
+const MARKET_HOLIDAYS = { "2026-09-07": "Labor Day", "2026-11-26": "Thanksgiving", "2026-12-25": "Christmas", "2027-01-01": "New Year's Day" };
 
 function parseCsv(text) {
   const rows = [];
@@ -152,12 +162,16 @@ const items = rows.map((r) => ({
 const byDate = new Map(items.map((i) => [i.date, i]));
 const lastDate = items.map((i) => i.date).sort().at(-1);
 const lastFullWeekEnd = addDays(rows.find((r) => r.date === lastDate).week_of, -3); // Friday before the last (partial) week
-for (const r of rows.filter((x, i, a) => a.findIndex((y) => y.week_of === x.week_of) === i)) {
+const end = to ?? lastFullWeekEnd;
+const mondayOf = (iso) => { const day = new Date(`${iso}T12:00:00Z`).getUTCDay(); return addDays(iso, -((day + 6) % 7)); };
+const weekStarts = new Set(rows.map((r) => r.week_of));
+if (to) for (let m = mondayOf(lastDate); m <= to; m = addDays(m, 7)) weekStarts.add(m);
+for (const weekOf of [...weekStarts].sort()) {
   for (let k = 0; k < 5; k++) {
-    const d = addDays(r.week_of, k);
-    if (d < from || d > lastFullWeekEnd || byDate.has(d)) continue;
+    const d = addDays(weekOf, k);
+    if (d < from || d > end || byDate.has(d)) continue;
     items.push({
-      slug: d, date: d, weekday: WEEKDAYS[k], week_slug: r.framer_week_slug, empty: true,
+      slug: d, date: d, weekday: WEEKDAYS[k], week_slug: `week-of-${weekOf}`, empty: true,
       empty_note: MARKET_HOLIDAYS[d] ? `Market closed for ${MARKET_HOLIDAYS[d]}` : "No notable company news",
       company: "", headline: "", hook: "", what_happened: [], concept_name: "", concept_paragraph: "",
       why_it_matters: "", terms: [], term_reason: "", figures: [], source_url: "", source_date: "", source_label: "", repo_path: "",
@@ -172,14 +186,16 @@ const weeks = weekSlugs.map((slug) => {
   const weekOf = slug.replace("week-of-", "");
   const its = items.filter((i) => i.week_slug === slug && !i.empty);
   const concepts = [...new Set(its.map((i) => i.concept_name))];
-  const list = concepts.length > 1 ? `${concepts.slice(0, -1).join(", ")} and ${concepts.at(-1)}` : concepts[0];
+  const list = concepts.length > 1 ? `${concepts.slice(0, -1).join(", ")} and ${concepts.at(-1)}` : concepts[0] ?? "";
   const n = its.length;
   const count = ["no", "one", "two", "three", "four", "five"][n] ?? String(n);
   return {
     slug,
     week_of: weekOf,
     title: `Week of ${monthDay(weekOf)}`,
-    description: `${list.charAt(0).toUpperCase() + list.slice(1).toLowerCase()}: ${count} short, sourced business ${n === 1 ? "story" : "stories"} for teens from the week of ${longDate(weekOf)}.`,
+    description: n === 0
+      ? `Short, sourced business stories for teens from the week of ${longDate(weekOf)}.`
+      : `${list.charAt(0).toUpperCase() + list.slice(1).toLowerCase()}: ${count} short, sourced business ${n === 1 ? "story" : "stories"} for teens from the week of ${longDate(weekOf)}.`,
     keywords: concepts.join(", "),
     story_count: n,
     latest: slug === weekSlugs.at(-1),
