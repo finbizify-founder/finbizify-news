@@ -14,16 +14,23 @@ reconciliation across several.
 An 8-K exhibit 99.1 *is* the company's press release as filed, so EDGAR gives you the same text plus a
 permanent, timestamped, government-hosted URL that will not be revised or removed.
 
-Resolution procedure:
+Resolution procedure (www.sec.gov only; `data.sec.gov` is blocked from cloud sessions, so never use the
+submissions API):
 
-1. Find the company's CIK.
-2. Query the EDGAR submissions API: `https://data.sec.gov/submissions/CIK##########.json`
-   (CIK zero-padded to 10 digits). Send a descriptive `User-Agent` header; EDGAR rejects requests
-   without one.
-3. Find the recent filing matching the event. Earnings and material events are 8-K. Quarterly figures
-   are 10-Q. Annual are 10-K.
-4. The press release is usually `EX-99.1` within that accession.
-5. Cite the exhibit URL, not the filing index page.
+1. Run `node scripts/scan-8k.mjs`. It reads the daily filing indexes, keeps universe companies, reads
+   each filing's index page for item numbers, and prints the filing's EX-99.1 URL. For most items this
+   is the whole resolution step.
+2. For a company the scan did not list, or a filing older than the scan window, use the company's
+   atom feed: `https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=<ticker or CIK>&type=8-K&count=10&output=atom`
+   (count must be 10, 20, 30, 40, 50, 60, 70, 80, 90, 100 or 500). Open the filing's `-index.htm`
+   page from the feed entry.
+3. The `-index.htm` page lists the items ("Item 2.02: ...") and the documents. The press release is
+   usually `EX-99.1`. When a filing has no exhibit (for example Item 1.01 or 5.02 alone), the
+   primary 8-K document is the source.
+4. Cite the exhibit URL, not the index page.
+5. Every request sends `SEC_USER_AGENT` from the environment (`curl -A "$SEC_USER_AGENT"`). EDGAR
+   returns 403 for a generic user agent. Never type or write a contact address. If SEC refuses with a
+   block page, that source is out for the night; never rotate user agents.
 
 Which Tier 1 events actually have filings: mergers and acquisitions, leadership changes, bankruptcies,
 dividends, buybacks, and material agreements. These are 8-K reportable.

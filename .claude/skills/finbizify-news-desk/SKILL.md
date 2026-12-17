@@ -34,31 +34,27 @@ Determine the day of the week in America/Los_Angeles.
 | Tue-Thu | Fresh events from the prior 24-48 hours, falling back to 14 days |
 | Fri | **Synthesis only. Draft no new items.** See "Friday" below |
 
-Target 2 to 3 items on Tue-Thu. Never more than 4. Never pad to hit a number.
+Target 2 to 3 items on Tue-Thu. Never more than 4. Never pad to hit a number. The nightly desk routine writes 1 item a run; its prompt overrides this count.
 
 ## Cost discipline
 
-This runs every weekday on a metered API key. Token volume is a design constraint, not an
-afterthought. The rules below are as binding as the editorial ones.
+This runs every weekday on the Claude subscription. Token volume is still a design constraint.
 
-**Never read an archived source file whole.** They run 17KB to 50KB each. Use `grep` with context
-(`grep -n -C2 "comparable sales" sources/foo.txt`) to pull the specific lines you need. You need a
-handful of figures, not a filing. Reading five filings whole is the single most expensive thing this
-job can do.
+**Never read an archived source file whole.** Use `grep` with context
+(`grep -n -C2 "comparable" sources/foo.txt`) to pull the lines you need. You need a handful of
+figures, not a filing.
 
-**Same for fetched pages.** Do not paste a full press release into your reasoning. Extract, cite, move
-on.
+**Start from filings, not headlines.** The scan script lists the candidates. Do not search the web to
+find candidates. Web search is allowed only to confirm a non-filing event (a product launch, a price
+change) at a universe company, and then the company's own newsroom is the source.
 
-**Cap the scan.** At most 6 web searches per run. If six searches have not produced two or three
-qualifying candidates, that is a slow day, and a slow day is a correct outcome.
+**Open exhibits, not names.** Screening a company by its name is not screening. Archive and grep the
+EX-99.1 of the top candidates before rejecting them, up to 8 exhibits a run, and write the reason for
+every rejection down.
 
-**Screen before you fetch.** Apply the universe, sector, and event-type filters to headlines first.
-Only resolve and archive a source once a candidate has passed every filter. Fetching a filing for a
-story you then discard is pure waste.
+**Stop at the item count for the run.** Never draft more than the prompt asks for.
 
-**Stop at 3 items.** Never draft a fourth to be thorough.
-
-**Do not re-read what you just wrote.** You have the content in context from writing it.
+**Do not re-read what you just wrote.**
 
 ## The pipeline
 
@@ -66,21 +62,32 @@ Run these in order. Do not skip ahead to drafting.
 
 ### 1. Scan
 
-Search for recent business news involving companies in the universe. Bias hard toward the prior 24-48
-hours. Cast wider than you expect to need, because most candidates will be screened out.
+```
+node scripts/scan-8k.mjs --days 5 --out /tmp/scan.json
+```
+
+It needs `SEC_USER_AGENT` in the environment and reads only www.sec.gov. Output: the filings of the
+last 5 business days from universe companies, each with its item numbers, best item, exhibit URL and
+`covered_within_14_days` flag. `day_status` shows which daily indexes were published; a day with no
+index is reported, not guessed. If the scan fails, fall back to the live 8-K feed
+`https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=8-K&count=100&output=atom` and the
+per-company atom feeds in `references/sourcing.md`.
 
 ### 2. Filter
 
-Apply `references/filters.md` in this order, discarding at each step:
+Walk the shortlist top to bottom. For each candidate:
 
-1. Is the company in the universe? (`references/universe.md`)
-2. Is the sector in scope, or does a named scale exception apply?
-3. Is the event type Tier 1 or Tier 2? Discard anything on the exclusion list.
-4. Was it reported within 14 days? Prefer 24-48 hours.
-5. Has this already been covered? Check `content/news/` for the company and event.
+1. Skip it if `covered_within_14_days` is set, unless the filing is a new event.
+2. Relevance: does a teenager have contact with this company or event? (`references/filters.md`)
+3. Item type: Tier 1 first (2.05 exit costs, 2.01 deals, 8.01 or 7.01 with a press release,
+   1.01 with a press release, 5.02 only when the exhibit carries figures a concept can rest on), then
+   earnings (2.02). Discard anything on the exclusion list.
+4. Archive the exhibit (step 5), grep it, and confirm there is a teachable concept and at least 2
+   figures in the exhibit. If not, reject it with the reason and move to the next.
+5. Recency: filed within 14 days, preferring the last 3.
 
-**Prefer Tier 1 over Tier 2 even when the Tier 2 story is bigger.** A product launch or a store
-closing teaches more to a 16-year-old than another earnings beat.
+Putting a Tier 1 item first is the rule when one passes step 4. A Tier 1 candidate that fails step 4
+does not block an earnings item.
 
 ### 3. Verify the company is currently listed
 

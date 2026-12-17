@@ -14,6 +14,16 @@
 The curated list is the one that matters most in practice. A company a teenager can name belongs in
 scope even when the index files would not surface it.
 
+## How the scan applies the universe
+
+`scripts/scan-8k.mjs` treats a ticker as in scope when it is in `data/universe-curated.csv` or already
+has a published or open item in `content/news/` (precedent: Dave & Buster's, Life360, Vail Resorts and
+others came in this way). The curated list is S&P 500 consumer names plus a few teen-familiar extras;
+the founder maintains it. A company outside both lists is not scanned. Add a row to the CSV to admit it.
+
+The scan prints `universe_tickers_without_cik_match`: rows whose ticker no longer maps to an SEC
+registrant (acquired, renamed or delisted). Report those in the PR body so the CSV can be fixed.
+
 ## Scale exceptions
 
 These companies pass even though their sector is excluded, on size and public familiarity:
