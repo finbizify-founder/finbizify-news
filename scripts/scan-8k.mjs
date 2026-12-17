@@ -85,7 +85,7 @@ for (const line of readFileSync(resolve(ROOT, "data/universe-curated.csv"), "utf
 const covered = []; // {ticker, company, date, where}
 function frontmatter(text) {
   const m = text.match(/^---\n([\s\S]*?)\n---/); if (!m) return {};
-  const o = {}; for (const l of m[1].split("\n")) { const k = l.match(/^(date|company|ticker):\s*(.*)$/); if (k) o[k[1]] = k[2].replace(/^["']|["']$/g, "").trim(); }
+  const o = {}; for (const l of m[1].split("\n")) { const k = l.match(/^(date|company|ticker|source_url):\s*(.*)$/); if (k) o[k[1]] = k[2].replace(/^["']|["']$/g, "").trim(); }
   return o;
 }
 for (const f of readdirSync(resolve(ROOT, "content/news")).filter((f) => f.endsWith(".md"))) {
@@ -93,10 +93,14 @@ for (const f of readdirSync(resolve(ROOT, "content/news")).filter((f) => f.endsW
   covered.push({ ...fm, where: "main" });
 }
 function git(...a) { try { return execFileSync("git", a, { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] }); } catch { return ""; } }
+// Open news/* branches can have unrelated history (no merge base with main), so compare trees, not diffs:
+// any content/news file on a branch that main does not have is an open item.
+const mainFiles = new Set(git("ls-tree", "-r", "--name-only", "origin/main", "content/news").split("\n").filter(Boolean));
 for (const ref of git("for-each-ref", "--format=%(refname:short)", "refs/remotes/origin/news/").split("\n").filter(Boolean)) {
-  for (const f of git("diff", "--name-only", `origin/main...${ref}`, "--", "content/news").split("\n").filter((f) => f.endsWith(".md"))) {
-    const fm = frontmatter(git("show", `${ref}:${f}`));
-    if (fm.company) covered.push({ ...fm, where: ref });
+  for (const f of git("ls-tree", "-r", "--name-only", ref, "content/news").split("\n").filter((f) => f.endsWith(".md") && !mainFiles.has(f))) {
+    const text = git("show", `${ref}:${f}`);
+    const fm = frontmatter(text);
+    if (fm.company) covered.push({ ...fm, source_url: (text.match(/^source_url:\s*(\S+)/m) || [])[1] || "", where: ref });
   }
 }
 for (const c of covered) if (c.ticker && !universe.has(c.ticker.toUpperCase())) {
@@ -161,6 +165,7 @@ for (const f of filings) {
   // 1.01 with no press release is usually a credit agreement; 7.01/8.01 without EX-99.1 has no readable release.
   if (!best) { skipped.push({ ...f, items, reason: "no screened item number" }); continue; }
   if (["7.01", "8.01"].includes(best) && !ex991) { skipped.push({ ...f, items, reason: `${best} with no EX-99.1` }); continue; }
+  const sameFiling = covered.filter((c) => c.source_url && c.source_url.includes(f.accession.replaceAll("-", "")));
   const recent = covered.filter((c) => (c.ticker || "").toUpperCase() === f.ticker && c.date && (new Date(f.day) - new Date(c.date)) / 864e5 <= 14 && (new Date(f.day) - new Date(c.date)) / 864e5 >= -14);
   shortlist.push({
     rank_score: TIER1[best] + (ex991 ? (best === "1.01" ? 30 : 5) : 0) + (f.source === "curated" ? 3 : 0),
@@ -169,6 +174,7 @@ for (const f of filings) {
     exhibit_url: ex991, primary_document_url: primary ? `https://www.sec.gov${primary[1]}` : null,
     index_url: `${dir}/${f.accession}-index.htm`,
     covered_within_14_days: recent.length ? recent.map((c) => `${c.date} ${c.where}`) : null,
+    already_drafted_from_this_filing: sameFiling.length ? sameFiling.map((c) => `${c.date} ${c.where}`) : null,
   });
 }
 shortlist.sort((a, b) => b.rank_score - a.rank_score || b.filed.localeCompare(a.filed));
