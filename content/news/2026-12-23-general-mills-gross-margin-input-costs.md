@@ -42,7 +42,7 @@ figures:
 
 General Mills, which makes Cheerios and Betty Crocker, had net sales of $4.7 billion in its second quarter, down 4%.
 
-Its gross margin was 31.4% of net sales, down 340 basis points. The release says higher input costs were a main driver of the drop, partly offset by favorable net price realization and mix.
+Its gross margin was 31.4% of net sales, and its down 3.40%. The release says higher input costs were a main driver of the drop, partly offset by favorable net price realization and mix.
 
 **Concept:** Gross margin
 
