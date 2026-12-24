@@ -1,0 +1,301 @@
+SOURCE URL: https://www.sec.gov/Archives/edgar/data/1655210/000119312526502211/d32028d8k.htm
+FETCHED AT: 2026-12-24T05:33:57.651Z
+HTTP STATUS: 200
+
+--- extracted text below; evidence only, never rendered or republished ---
+8-K 
+ 
+ 
+ false 0001655210 0001655210 2026-12-14 2026-12-14 
+  
+  
+ UNITED STATES
+ SECURITIES AND EXCHANGE COMMISSION
+ Washington, D.C. 20549
+  
+  
+
+ FORM 8-K 
+  
+  
+
+ CURRENT REPORT
+ PURSUANT TO SECTION 13 OR 15(d)
+ OF THE SECURITIES EXCHANGE ACT OF 1934
+ Date of Report (Date of Earliest Event Reported): December 14, 2026 
+  
+  
+
+ BEYOND MEAT, INC. 
+ (Exact name of registrant as specified in its charter)
+  
+  
+
+  
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ Delaware 
+   
+ 001-38879 
+   
+ 26-4087597 
+
+ 
+ (State or other jurisdiction
+ of incorporation)
+ 
+   
+ (Commission
+ File Number)
+ 
+   
+ (I.R.S. Employer
+ Identification Number)
+ 
+
+ 888 N. Douglas Street , Suite 100 
+ El Segundo , California 90245 
+ (Address of principal executive offices, including zip code)
+ ( 866 ) 756-4112 
+ (Registrant’s telephone number, including area code)
+ Not Applicable
+ (Former Name or Former Address, if Changed Since Last Report)
+  
+  
+
+ Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:
+  
+
+ 
+ 
+ ☐ 
+ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)
+ 
+
+  
+
+ 
+ 
+ ☐ 
+ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) 
+ 
+
+  
+
+ 
+ 
+ ☐ 
+ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) 
+ 
+
+  
+
+ 
+ 
+ ☐ 
+ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) 
+ 
+
+ Securities registered pursuant to Section 12(b) of the Act:
+  
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ Title of each class
+ 
+   
+ Trading
+ Symbol(s)
+ 
+   
+ Name of each exchange
+ on which registered
+ 
+
+ 
+ Common Stock, $0.0001 par value 
+   
+ BYND 
+   
+ The Nasdaq Stock Market LLC 
+
+ Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company  ☐ 
+ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐
+  
+  
+  
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ Item 2.05 
+ Costs Associated with Exit or Disposal Activities. 
+ 
+
+ On December 14, 2026, management of Beyond Meat, Inc. (the “Company”) approved a plan to reduce the Company’s current workforce in North America by approximately 38 employees, representing approximately 7% of the Company’s total global workforce. This decision was based on cost-reduction initiatives intended to reduce cost of goods sold and operating expenses. 
+ The Company estimates that it will incur one-time cash charges of approximately $1.2 million to $1.6 million in connection with the reduction in force, primarily consisting of severance payments, employee benefits and related costs, in all cases, provided to departing employees. The Company expects the majority of these charges will be incurred in the fourth quarter of 2026, subject to applicable legal requirements, which may delay the time these charges will be incurred beyond the end of the fourth quarter of 2026. The calculation of the charges the Company estimates it will incur are subject to uncertainties and based on a number of assumptions, including applicable legal requirements; the actual charges incurred may differ from the estimate disclosed above. 
+ In aggregate, over the next twelve months, the reduction in force is estimated to result in approximately $5.0 million to $6.0 million in cash compensation expense savings, and an additional approximately $0.9 million to $1.3 million in non-cash savings related to previously granted, unvested stock-based compensation that would have vested over the next twelve months. 
+  
+
+ 
+ 
+ Item 5.02. 
+ Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers. 
+ 
+
+ On December 18, 2026, the Company announced that Brijesh Krishnaswamy, the Company’s Chief Operating Officer, was appointed as the Company’s Interim President and Chief Executive Officer, effective December 17, 2026. The Company has commenced a search for a permanent President and Chief Executive Officer, including internal and external candidates. Mr. Krishnaswamy will continue to serve as the Company’s Chief Operating Officer during the time he serves as the Company’s Interim President and Chief Executive Officer. 
+ Mr. Krishnaswamy, age 52, has served as the Company’s Chief Operating Officer on a part-time basis since August 24, 2026 and on a full-time basis since September 30, 2026. Before joining the Company, Mr. Krishnaswamy served in roles of increasing responsibility with ofi (Olam Food Ingredients), a global supplier of natural, sustainable food and beverage ingredients and solutions across cocoa, coffee, dairy, nuts, and spices, from 2000 to August 2026. He served as Chief Commercial Officer - North America from February 2025 to August 2026; President & Global Head of Spices from April 2022 to February 2025; and Senior Vice President & Global Head of Spices from January 2018 to April 2022. Mr. Krishnaswamy’s earlier roles with ofi included Senior Vice President & Global Head of Hazelnuts and Head of Sales - Edible Nuts, Europe; Country Head, Netherlands; Vice President, Cashews and Head of Sales - Edible Nuts, Europe; Global Product Manager, Cashews; and Business Head - Cashews & Spices. Mr. Krishnaswamy received a Bachelor of Business Administration from the Bhopal School of Social Sciences, India, and an MBA from Symbiosis Institute of Business Management, India. He also completed the Advanced Management Program in Executive Education at the Wharton School of the University of Pennsylvania. 
+
+ 
+
+ 
+
+ 
+ During the period Mr. Krishnaswamy serves as the Company’s Interim President and Chief Executive Officer, his annualized base salary will be $675,000. In addition, for any fiscal year during which he is serving as the Company’s Interim President and Chief Executive Officer, his annual cash incentive target will be determined based on an incentive target equal to (a) 100% of his base salary rate in effect while he is serving in such interim role, prorated for the portion of such fiscal year during which he is serving in that capacity, plus (b) 60% of his base salary rate in effect while he is serving solely as Chief Operating Officer, prorated for the portion of such fiscal year during which he is serving solely in such role. The Offer Letter dated as of July 26, 2026 between the Company and Mr. Krishnaswamy, which was previously filed as Exhibit 10.1 to the Company’s Current Report on Form 8-K filed on July 30, 2026 (the “Original Offer Letter”), will otherwise remain unchanged. 
+ The foregoing description of Mr. Krishnaswamy’s revised employment terms is qualified in its entirety by reference to the full text of the Original Offer Letter and the amendment to the Original Offer Letter, a copy of which is filed as Exhibit 10.1 attached hereto, and the terms of which are incorporated herein by reference. 
+ Mr. Krishnaswamy has no family relationships that require disclosure pursuant to Item 401(d) of Regulation S-K and has not been involved in any transactions that require disclosure pursuant to Item 404(a) of Regulation S-K. There is no arrangement or understanding between Mr. Krishnaswamy and any other person pursuant to which Mr. Krishnaswamy was named Interim President and Chief Executive Officer of the Company. 
+ On December 18, 2026, the Company also announced that Ethan Brown ceased to be the Company’s President and Chief Executive Officer, effective December 17, 2026, and Mr. Brown’s employment will terminate on December 23, 2026. The termination of Mr. Brown’s employment was not the result of any disagreement with the Company on any matter relating to the Company’s operations, policies or practices. 
+ Mr. Brown will be eligible to receive compensation as a non-employee member of the Board pursuant to the Company’s outside director compensation policy. For a description of the Company’s outside director compensation policy, please see the section titled “Board of Directors and Corporate Governance—Director Compensation” in the Company’s definitive proxy statement filed on April 10, 2026. 
+  
+
+ 
+ 
+ Item 7.01 
+ Regulation FD Disclosure. 
+ 
+
+ On December 18, 2026, the Company issued a press release regarding the foregoing executive transitions described in Item 5.02 of this Current Report on Form 8-K. The full text of the press release is furnished herewith as Exhibit 99.1 and incorporated herein by reference. 
+ In accordance with General Instruction B.2 of Form 8-K, the information contained or incorporated by reference in this Item 7.01, including the press release furnished herewith as Exhibit 99.1, shall not be deemed “filed” for the purposes of Section 18 of the Securities Exchange Act of 1934, as amended (the “Exchange Act”), or otherwise subject to the liabilities of that section, nor shall it be deemed to be incorporated by reference into any filing under the Securities Act of 1933, as amended, or the Exchange Act, regardless of any general incorporation language in such filing, except as shall be expressly set forth by specific reference in such a filing. 
+ Note Regarding Forward-Looking Statements. 
+ Certain statements in this Current Report on Form 8-K and the press release furnished herewith as Exhibit 99.1 constitute “forward-looking statements” within the meaning of the federal securities laws, including statements made regarding the expected charges and savings related to the Company’s workforce reduction described herein. These statements are based on management’s current opinions, expectations, beliefs, plans, objectives, assumptions or projections regarding future events, future results and financial trends affecting the operating results and financial condition of the Company’s business. 
+
+ 
+
+ 
+
+ 
+ 
+These forward-looking statements are only predictions, not historical fact, and involve certain risks and uncertainties, as well as assumptions. Actual results, levels of activity, performance, achievements and events could differ materially from those stated, anticipated or implied by such forward-looking statements. While the Company believes that its assumptions are reasonable, it is very difficult to predict the impact of known factors, and, of course, it is impossible to anticipate all factors that could affect actual results. There are many risks and uncertainties that could cause actual results to differ materially from forward-looking statements made or implied herein including, but not limited to, the risks discussed under the heading “Risk Factors” in the Company’s Annual Report on Form 10-K for the fiscal year ended December 31, 2025 filed with the Securities and Exchange Commission (the “SEC”) on April 9, 2026, the Company’s Quarterly Report on Form 10-Q for the fiscal quarter ended March 28, 2026 filed with the SEC on May 7, 2026, the Company’s Quarterly Report on Form 10-Q for the fiscal quarter ended June 27, 2026 filed with the SEC on August 6, 2026, and the Company’s Quarterly Report on Form 10-Q for the fiscal quarter ended September 26, 2026 filed with the SEC on November 10, 2026, as well as other factors described from time to time in the Company’s filings with the SEC. Such forward-looking statements are made only as of the date of this Current Report on Form 8-K. The Company undertakes no obligation to publicly update or revise any forward-looking statement because of new information, future events or otherwise, except as otherwise required by law. If it does update one or more forward-looking statements, no inference should be made that the Company will make additional updates with respect to those or other forward-looking statements. 
+  
+
+ 
+ 
+ Item 9.01. 
+ Financial Statements and Exhibits. 
+ 
+
+  
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+ Exhibit
+ Number
+ 
+    
+ Description 
+
+ 
+ 
+ 
+
+ 
+ 10.1* 
+    
+ Amendment to Offer Letter dated as of December 17, 2026 between the Company and Brijesh Krishnaswamy 
+
+ 
+ 
+ 
+
+ 
+ 99.1 
+    
+ Press release of Beyond Meat, Inc., dated December 18, 2026 relating to the President and Chief Executive Officer transition 
+
+ 
+ 
+ 
+
+ 
+ 104 
+    
+ Cover page interactive data file (embedded with the inline XBRL document) 
+
+  
+
+ 
+ 
+ * 
+ Indicates management contract or compensatory plan or arrangement. 
+ 
+
+ 
+
+ 
+
+ 
+ SIGNATURES 
+ Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized. 
+  
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+ BEYOND MEAT, INC. 
+
+ 
+ 
+ 
+
+ 
+ By: 
+   
+ /s/ Lubi Kutua
+ 
+
+ 
+ 
+   
+ Lubi Kutua 
+
+ 
+ 
+   
+ Chief Financial Officer and Treasurer 
+
+ Date: December 18, 2026
