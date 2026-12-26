@@ -1,27 +1,29 @@
 # finbizify-news
 
-An editorial pipeline that runs Claude Code inside GitHub Actions. Short, sourced news items about
-consumer-facing events at large public companies, each tied to one business concept.
+An editorial pipeline run by Claude Code. Short, sourced news items about consumer-facing events at
+large public companies, each tied to one business concept.
 
 This is a FinBizify experiment. FinBizify teaches teenagers how real companies and real money work,
 in 15-minute lessons built on companies they already know ([finbizify.com](https://finbizify.com), free
-lessons at [learn.finbizify.com](https://learn.finbizify.com)). The items here are meant for
-`news.finbizify.com`, which isn't live yet, and for the app later.
+lessons at [learn.finbizify.com](https://learn.finbizify.com)). The items publish at
+[finbizify.com/news](https://finbizify.com/news), one page per week, and will reach the app later.
 
-## Where it stands (December 2026)
+## Where it stands (2026-12-24)
 
-- 44 items in `content/news/`: 11 from August (the pre-v2 design sample) and 33 from the Sep-Oct
-  backfill, 2026-09-02 through 2026-10-30, one per weekday with 9 empty days.
-- The published archive starts in September. The August items stay in the repo as history and are
-  left out of the Supabase and Framer loads.
-- The 33 Sep-Oct items carry lesson-term links and checked figures (see "The content unit").
-- The Nov-Dec backfill (2026-11-02 through 2026-12-07) is briefed and waiting on the `SEC_USER_AGENT`
-  setup below.
-- The daily schedule is still paused. GitHub's cron fired hours off its configured time, which
-  collided with manual runs and burned credit on drafts nobody reviewed. Runs are manual until that's
-  sorted.
-- No site yet. Items will publish to a `/news` section on finbizify.com (Framer) and to a Supabase
-  table the app can read.
+- 78 items in `content/news/`: 11 from August (the pre-v2 design sample) and 67 from 2026-09-02
+  through 2026-12-24, one per weekday, with 13 empty days and 2 market holidays.
+- **Daily items come from a nightly run.** Since 2026-12-15 a Claude Code cloud scheduled task drafts
+  one item a night and opens a `news/<date>` pull request here (see "How it runs").
+- **Live on Framer.** finbizify.com/news shows the latest week, and `/news/<week>` pages cover every
+  week from August 31 on, with JSON-LD and links in the site nav and footer. The archive starts on
+  2026-09-02; the August items stay in the repo as history. Merged items reach Framer by a load run
+  by hand from a session.
+- **Not in Supabase yet.** The app's tables aren't loaded, so the app doesn't show news.
+- The Sep-Dec backlog merged as PR #5. PRs #3 and #4 (August drafts in the old voice) were closed
+  without merging.
+- The GitHub Actions schedule is still paused. GitHub's cron fired hours off its configured time,
+  which collided with manual runs and burned credit on drafts nobody reviewed. The workflow can still
+  be run by hand.
 
 Design decisions live in an internal vault. The rules that matter are repeated below.
 
@@ -53,8 +55,8 @@ The repo is the source of truth. Everything flows one way out of it:
 
 ```
 content/news/*.md  (reviewed and merged here)
-   ├─> Supabase news tables   (finbizify-content-engine; the app reads these)
-   └─> Framer CMS "News"      (finbizify.com/news)
+   ├─> Framer CMS             (finbizify.com/news; live)
+   └─> Supabase news tables   (finbizify-content-engine; the app reads these; not loaded yet)
 ```
 
 Corrections happen here and flow out. Nobody edits the copies in Supabase or Framer.
@@ -67,14 +69,34 @@ sync later:
 node scripts/export-news-csv.mjs exports/<date>-news-preview.csv --from 2026-09-01
 ```
 
+`scripts/2026-12-10-export-news-framer.mjs` builds the Framer load: a Weeks collection (title,
+description, keywords, story count, latest flag) and a News items collection (one row per weekday,
+empty days included, with terms, up to 3 figures and the source link). It starts at 2026-09-02, marks
+market holidays, and re-checks every figure quote against its archived source. `--to` fills empty
+days through that date, including days after the newest item:
+
+```
+node scripts/2026-12-10-export-news-framer.mjs exports/<date>-framer-news.json [--from YYYY-MM-DD] [--to YYYY-MM-DD]
+```
+
+Loading into Framer is done from a Claude Code session with the Framer connector, on a Framer branch
+that a person merges and publishes. There's no automatic sync yet.
+
 ## How it runs
 
-`news-desk.yml` invokes Claude Code, which loads the `finbizify-news-desk` skill, drafts the day's
-items, archives each source, and opens a pull request. A human merges. Nothing publishes without that
-merge.
+**Nightly (the normal path).** The `content-desk-nightly` cloud scheduled task runs at 10:30 pm
+America/Phoenix, Sunday to Thursday nights. Its prompt and settings live in the
+`finbizify-blog-updates` repo; part C of that run writes one company news item under this repo's
+rules. It dates the item the next weekday in America/Phoenix, so Thursday night drafts Friday. It
+finds candidates filing-first with `scripts/scan-8k.mjs` (recent 8-Ks from universe companies, read
+from www.sec.gov), archives one source with `scripts/archive-source.mjs`, and opens a `news/<date>`
+pull request. A human merges. Nothing publishes without that merge. When nothing qualifies, no item
+is written and the day shows "No notable company news".
 
-The workflow was built to fire at 7:13am PT on weekdays. That trigger is commented out since
-2026-09-02 (see the note in the workflow file); every run is started by hand for now.
+**GitHub Actions (paused).** `news-desk.yml` invokes Claude Code, which loads the
+`finbizify-news-desk` skill, drafts the day's items, archives each source, and opens a pull request.
+It was built to fire at 7:13am PT on weekdays. That trigger is commented out since 2026-09-02 (see the
+note in the workflow file). The run types below apply to this workflow:
 
 | Day | Run type |
 |---|---|
@@ -95,9 +117,11 @@ content/weeks/                        Friday synthesis, one per week
 sources/                              archived source text; evidence only, excluded from the build
 data/                                 company universe
 prompts/                              briefs for backfill agents (Sep-Oct, Nov-Dec)
-exports/                              review CSVs and tag proposals; never rendered
+exports/                              review CSVs, Framer export, llms.txt draft; never rendered
+scripts/scan-8k.mjs                   list recent 8-Ks from universe companies (filing-first scan)
 scripts/archive-source.mjs            fetch, extract, hash, request a Wayback capture
 scripts/export-news-csv.mjs           flatten items to CSV and check every figure
+scripts/2026-12-10-export-news-framer.mjs   build the Framer weeks and items JSON
 ```
 
 **One file per item, one page per week.** File structure is not URL structure. The site globs items by
@@ -145,10 +169,15 @@ Share price movement is never the subject of an item.
   private. The skill verifies current listing status before drafting and flags stale rows in the PR.
 - `data/universe-sp500.csv`, `-sp400.csv`, and `-nasdaq100.csv` are not yet populated. The curated list
   carries the run until they are.
-- No site yet. Rendering is Phase 3.
 - Cloud sessions can reach www.sec.gov but not company IR sites or web.archive.org, so backfilled items
   are all SEC-sourced and their `wayback_url` is empty.
-- The Supabase tables, the Framer collections and the sync step are designed but not built yet.
+- Supabase isn't loaded, and neither destination has an automatic sync. Framer loads are run by hand
+  from a session.
+- `exports/2026-12-10-framer-news.json` predates every item from 12/8 on. Re-run the exporter before
+  the next load rather than relying on it.
+- `data/universe-curated.csv` still lists Pizza Hut under Yum Brands.
+- The EDGAR daily index for the current week isn't published until later, so same-week catch-ups use
+  the live 8-K feed on www.sec.gov. data.sec.gov is blocked from cloud sessions.
 
 ## Backfill
 
@@ -167,6 +196,23 @@ company twice, valid concept slugs. Most of the 9 empty days come from the cap o
 week. On 2026-12-08 and 12-09 the items gained `terms`, `term_reason` and `figures` after a review of
 `exports/2026-12-08-news-preview.csv`, and Rivian 10/2 dropped a number its source never states.
 
-**Nov-Dec 2026.** 2026-11-02 through 2026-12-07, briefed in `prompts/2026-12-08-backlog-nov-dec-agent.md`
-with the new fields built in. It runs once a session has `SEC_USER_AGENT`.
+**Nov-Dec 2026.** 24 items from 2026-11-02 to 2026-12-07, from
+`prompts/2026-12-08-backlog-nov-dec-agent.md` with the new fields built in, plus a catch-up on
+2026-12-10 for 12/8 (Lululemon) and 12/9 (Chewy).
+
+**Edits on 2026-12-10.** The news page got shorter: track labels only, at most 3 figures, and "No
+notable company news" on empty days. `voice.md` now bans figure-first openings and keeps concept
+paragraphs to 25-50 words. 42 openings were rewritten (plus Gap), and 12 items had their figures
+reordered, after review in `exports/2026-12-10-hook-rewrites.md`. `exports/2026-12-10-llms.txt` points
+AI tools at finbizify.com and /news.
+
+**12/10 to 12/14.** Costco 12/10 was written by hand from a session and loaded into Framer before it
+reached this repo (PR #18). 12/11 and 12/14 have no item.
+
+## Daily items since 2026-12-15
+
+Written by the nightly run, one `news/<date>` pull request each: Dave & Buster's 12/15, Lennar 12/17,
+Nike 12/18, Darden 12/21, Carnival 12/22, General Mills 12/23 and Beyond Meat 12/24. 12/16 has no
+item. On 2026-12-16 the scan moved filing-first (`scripts/scan-8k.mjs`, PRs #8 and #10), and K, WBD
+and ROKU left the universe as delisted or reassigned tickers (PR #12).
 
