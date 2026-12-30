@@ -33,7 +33,8 @@ YOUR DATES (one item per date): {{DATES}}
 ### Setup
 
 Work in this repo (`finbizify-news`). Read `.claude/skills/finbizify-news-desk/SKILL.md` and its
-`references/`, `content/concepts.md` (the only allowed concept slugs), `data/universe-curated.csv`
+`references/`, `content/concepts.md` (the allowed concept slugs: every published or news-only lesson
+term, plus how to choose between close ones), `data/universe-curated.csv`
 (consumer_brands column), and the existing items in `content/news/` as format examples. Do not push
 and do not open PRs; return results in your final message.
 
@@ -54,7 +55,8 @@ Abercrombie & Fitch, Kohl's, Dollar Tree, Dollar General, GameStop.
   consumer-facing lawsuits and settlements. Tier 2 (earnings, dividends, buybacks) at most 2 per
   week. Never: analyst ratings, price targets, "stock moved X%", insider trades, index changes,
   opinion.
-- Within the week: no company twice, no concept slug twice, different sectors.
+- Within the week: no company twice, no concept twice (close slugs grouped in
+  `content/concepts.md` count as one), different sectors.
 - Relevance test: does a teenager have any contact with this company or event? If not, drop it.
 
 ### Sourcing (non-negotiable)

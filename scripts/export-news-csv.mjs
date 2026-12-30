@@ -3,7 +3,7 @@
 // Framer "News items" collection. Read-only on the repo: it never edits an item file.
 //
 // Usage:
-//   node scripts/export-news-csv.mjs <out.csv> [--from YYYY-MM-DD] [--proposals <proposals.json>]
+//   node scripts/export-news-csv.mjs <out.csv> [--from YYYY-MM-DD] [--proposals <proposals.json>] [--strict]
 //
 // --from YYYY-MM-DD: only items dated on or after this date.
 //
@@ -12,6 +12,10 @@
 //
 // --proposals: optional JSON array of {file, terms, figures} for items that don't yet carry
 // `terms`/`figures` in frontmatter. Those rows are marked tags_status=proposed.
+//
+// Concepts are checked too: content/concepts.md must match the CSV's published and news-only terms,
+// and each item's concept slug and name must be in it. Problems print under concept_errors; --strict
+// also exits 1 on them (off by default so one bad item can't block the nightly Framer export).
 //
 // Every figure's source_quote is checked against the item's archived source text
 // (whitespace-normalized substring), and the value against its quote.
@@ -22,7 +26,7 @@ import path from "node:path";
 const args = process.argv.slice(2);
 const out = args[0];
 if (!out) {
-  console.error("usage: export-news-csv.mjs <out.csv> [--from YYYY-MM-DD] [--proposals file.json]");
+  console.error("usage: export-news-csv.mjs <out.csv> [--from YYYY-MM-DD] [--proposals file.json] [--strict]");
   process.exit(1);
 }
 const pIdx = args.indexOf("--proposals");
@@ -56,6 +60,26 @@ function parseCsv(text) {
 const termFile = fs.readdirSync(path.join(ROOT, "content")).find((f) => f.endsWith("lesson-term-candidates.csv"));
 const terms = termFile ? parseCsv(fs.readFileSync(path.join(ROOT, "content", termFile), "utf8")) : [];
 const termById = new Map(terms.map((t) => [t.term_id, t]));
+
+// ---------- concepts.md: | `slug` | Name | covers | topic `term_id` | fits | ----------
+const conceptErrors = [];
+const concepts = new Map();
+for (const line of fs.readFileSync(path.join(ROOT, "content/concepts.md"), "utf8").split("\n")) {
+  const m = line.match(/^\| `([a-z0-9-]+)` \| ([^|]+) \| [^|]+ \| \S+ `([^`]+)` \| [^|]+ \|$/);
+  if (!m) continue;
+  const [, slug, name, id] = m;
+  if (concepts.has(slug)) conceptErrors.push(`concepts.md: ${slug} is listed twice`);
+  concepts.set(slug, name.trim());
+  const t = termById.get(id);
+  if (!t) conceptErrors.push(`concepts.md: ${slug} has unknown term_id ${id}`);
+  else if (t.term_slug !== slug) conceptErrors.push(`concepts.md: ${slug} points at ${t.term_slug}`);
+  else if (!["published", "news-only"].includes(t.topic_status)) conceptErrors.push(`concepts.md: ${slug} is ${t.topic_status}`);
+}
+for (const t of terms) {
+  if (["published", "news-only"].includes(t.topic_status) && !concepts.has(t.term_slug)) {
+    conceptErrors.push(`concepts.md: missing ${t.term_slug} (${t.topic_status} in the CSV)`);
+  }
+}
 
 // ---------- frontmatter: flat keys plus lists of maps (terms, figures) ----------
 const unq = (v) => {
@@ -121,6 +145,10 @@ const rows = [];
 for (const f of files) {
   const { fm, body } = parseFrontmatter(fs.readFileSync(path.join(NEWS, f), "utf8"));
   const b = parseBody(body);
+  if (!concepts.has(fm.concept)) conceptErrors.push(`${f}: concept "${fm.concept}" is not in concepts.md`);
+  else if (b.conceptName.toLowerCase() !== concepts.get(fm.concept).toLowerCase()) {
+    conceptErrors.push(`${f}: concept name "${b.conceptName}" should be "${concepts.get(fm.concept)}"`);
+  }
   let itemTerms = fm.terms ?? [];
   let figures = fm.figures ?? [];
   let tagsStatus = itemTerms.length || figures.length ? "in-file" : "missing";
@@ -205,7 +233,9 @@ const dupSlugs = [...slugCount].filter(([, n]) => n > 1).map(([d]) => d);
 console.log(JSON.stringify({
   rows: rows.length,
   tags: rows.reduce((a, r) => ((a[r.tags_status] = (a[r.tags_status] ?? 0) + 1), a), {}),
+  concept_errors: conceptErrors,
   figures_not_found: rows.filter((r) => r.figures_readable.includes("[NOT FOUND]")).map((r) => r.repo_path),
   figures_reworded: rows.filter((r) => r.figures_readable.includes("[reworded]")).length,
   dates_with_two_items: dupSlugs,
 }, null, 2));
+if (args.includes("--strict") && conceptErrors.length) process.exitCode = 1;

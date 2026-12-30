@@ -29,7 +29,8 @@ YOUR DATES (one item per date): {{DATES}}
 ### Setup
 
 Work in this repo (`finbizify-news`). Read `.claude/skills/finbizify-news-desk/SKILL.md` and its
-`references/`, `content/concepts.md` (the only allowed concept slugs), `data/universe-curated.csv`
+`references/`, `content/concepts.md` (the allowed concept slugs: every published or news-only lesson
+term, plus how to choose between close ones), `data/universe-curated.csv`
 (consumer_brands column), and the existing items in `content/news/` as format examples. Do not push
 and do not open PRs; return results in your final message.
 
@@ -55,7 +56,8 @@ a company another week would also want, it's fine, the cross-check will catch du
   consumer-facing lawsuits and settlements. Tier 2 (earnings, dividends, buybacks) at most 2 per
   week. Never: analyst ratings, price targets, "stock moved X%", insider trades, index changes,
   opinion.
-- Within the week: no company twice, no concept slug twice, different sectors.
+- Within the week: no company twice, no concept twice (close slugs grouped in
+  `content/concepts.md` count as one), different sectors.
 - Relevance test: does a teenager have any contact with this company or event? If not, drop it.
 
 ### Sourcing (non-negotiable)
@@ -156,7 +158,7 @@ something a student may have studied.
 - The `pairs_with_lenses` column is a hint, not a rule. Pick the term that fits the story.
 - Within your week, no primary term twice. Across the backfill, spread out: prefer terms that are
   less obvious over defaulting to revenue, profit or price.
-- The `concept` field (the lens from `content/concepts.md`) stays required and still drives the
+- The `concept` field (a slug from `content/concepts.md`) stays required and still drives the
   **Concept:** paragraph. Terms are links; they never add claims or change the prose.
 
 ### Figures (new)

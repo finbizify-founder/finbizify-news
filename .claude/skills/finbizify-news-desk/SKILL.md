@@ -22,7 +22,7 @@ Load all four before drafting. They are the rules, not background.
 - `references/sourcing.md` — the two sourcing tiers, EDGAR resolution, and the archive procedure
 - `references/voice.md` — how the prose works, with worked examples
 
-Also read `content/concepts.md` for the tag list.
+Also read `content/concepts.md` for the full concept list and how to choose between close slugs.
 
 ## Which run is this
 
@@ -150,7 +150,8 @@ worth publishing.
 > - Cut in edit: anything you drafted and removed, with the reason
 ```
 
-`concept` must be a slug from `content/concepts.md`. Do not invent one.
+`concept` must be a slug from `content/concepts.md`, and the name after `**Concept:**` must match that
+row. Do not invent one. Check the whole table before rejecting a story because no concept fits.
 
 ### 7. Self-check
 
@@ -168,7 +169,8 @@ Before finishing, re-read every drafted item against its archived source file an
 - No absolute language, no negative parallelisms, no em dashes
 - No financial abbreviation without its full term
 - No number in a headline or in the concept line
-- The `concept` slug exists in `content/concepts.md`
+- The `concept` slug exists in `content/concepts.md` and passes the teachability gate in
+  `references/voice.md`
 - No investment framing anywhere: no buy, sell, price target, or judgment of a company as an
   investment
 
@@ -211,6 +213,7 @@ Leave a PR body summarizing:
 - Items drafted, with company and concept
 - Candidates screened out, with the reason for each
 - Any stale rows found in `data/universe-curated.csv`
+- Any concept a story needed that isn't in `content/concepts.md`
 - Anything you dropped at self-check and why
 
 The founder reviews on mobile. Make the summary scannable.

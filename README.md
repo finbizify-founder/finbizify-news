@@ -34,6 +34,7 @@ Three parts. The third is the reason the page exists.
 1. **What happened.** Two or three short sentences, opening on a hook figure, every figure traceable
    to one source.
 2. **The concept.** The business idea the event is an instance of, tagged from `content/concepts.md`.
+   That list is every published or news-only term in the lesson term CSV; locked terms are left out.
 3. **Why it matters.** One line that ties the first two together: something to notice or ask.
 
 A two-sentence company summary is the most commoditized text on the internet. The concept line is the
@@ -42,8 +43,8 @@ original work.
 Since 2026-12-08 each item's frontmatter also carries:
 
 - **`terms`**: 1-3 links to terms FinBizify has already written in its lessons, the first one
-  primary. The allowed list is `content/2026-12-08-lesson-term-candidates.csv`: 66 lesson terms with
-  their Supabase IDs, plus 13 news-only terms (the twelve concepts and `share-buyback`) with IDs like
+  primary. The allowed list is `content/2026-12-08-lesson-term-candidates.csv`: 66 lesson terms (55
+  published, 11 locked) with their Supabase IDs, plus 15 news-only terms with IDs like
   `news:share-buyback` until they land in a lesson. Terms are links only; they never change the prose.
 - **`term_reason`**: one sentence on why the primary term fits.
 - **`figures`**: every number in the hook, headline and "what happened", each with the exact span of
@@ -110,7 +111,7 @@ Trigger a run by hand from the Actions tab (`workflow_dispatch`), with a mode ov
 
 ```
 .claude/skills/finbizify-news-desk/   the editorial rules; the agent reads these
-content/concepts.md                   the twelve concept tags
+content/concepts.md                   the allowed concept tags, mapped to the term CSV
 content/2026-12-08-lesson-term-candidates.csv   terms an item may link to
 content/news/                         one markdown file per item
 content/weeks/                        Friday synthesis, one per week
