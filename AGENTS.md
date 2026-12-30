@@ -66,6 +66,7 @@ Full list with examples in `voice.md`.
 ## Conventions
 
 - One file per item at `content/news/YYYY-MM-DD-<company-slug>-<event-slug>.md`.
-- `concept` in frontmatter must be a slug that exists in `content/concepts.md`. Do not invent one.
+- `concept` in frontmatter must be a slug that exists in `content/concepts.md`. Do not invent one. That
+  table holds every `published` and `news-only` term in the lesson term CSV, and no `locked` ones.
 - Never commit `PR_BODY.md`. It is the agent's run summary, consumed by the workflow and deleted.
 - Never commit an API key, token, or `.env`.
