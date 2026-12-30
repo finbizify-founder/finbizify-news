@@ -1,5 +1,19 @@
 # Working in this repo
 
+<!-- BEGIN:finbizify-agent-rules -->
+## FinBizify rules (every model: Claude, Codex, Antigravity)
+
+This repo is public. Follow these in every session. Longer internal rules live in the founder's private vault.
+
+1. The audience is teenagers. Never write real user data (names, emails, records) to a file, commit, or log.
+2. Never write secrets, tokens, API keys, or cookie values to a file, commit, or prompt. Name the env var instead.
+3. Wait for the founder's "GO" before anything that publishes, sends, deploys, or changes many files at once.
+4. Never delete, overwrite, or rename an existing file without showing the change and getting an OK. Reread a file before editing, because the founder edits live.
+5. Never invent a number, stat, or example. Every figure must trace to a real source.
+6. Prose: no em dashes, no "It's not X, it's Y" constructions, no hype, contractions always, numbers as digits.
+7. One branch per task, a PR for review, delete the branch after merge.
+<!-- END:finbizify-agent-rules -->
+
 ## What this is
 
 The content pipeline for `news.finbizify.com`. Short sourced news items for teenagers, each tied to one
