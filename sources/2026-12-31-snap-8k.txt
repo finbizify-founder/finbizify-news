@@ -1,0 +1,237 @@
+SOURCE URL: https://www.sec.gov/Archives/edgar/data/1564408/000119312526514090/d194242dex991.htm
+FETCHED AT: 2026-12-31T05:33:56.235Z
+HTTP STATUS: 200
+
+--- extracted text below; evidence only, never rendered or republished ---
+EX-99.1
+ 3
+ d194242dex991.htm
+ EX-99.1
+ 
+ 
+ EX-99.1 
+ 
+ 
+
+ 
+ Exhibit 99.1 
+
+ Snap and Attorneys General Announce New Protections for Teens on Snapchat 
+
+ Today we are pleased to announce an agreement with a bipartisan group of 39 Attorneys General across the U.S. to strengthen teen safety on Snapchat. 
+
+ “Today’s agreement introduces stronger protections for teens and more control for parents,” said Zachary Briers, General Counsel of Snap
+Inc. “We’re grateful to the bipartisan group of Attorneys General for working with us to reach this agreement. We will continue working with additional states in the new year, including those with incoming Attorneys General, to extend
+these protections nationwide.” 
+ New Protections for Teens and Stronger Controls for Parents 
+
+ Snapchat was created to strengthen real friendships and help people share life’s moments without the pressure of popularity or public approval. Privacy
+and safety have been central to that experience from the start. The agreement builds on that foundation with the following commitments: 
+ 
+
+ 
+ 
+ 
+  
+ 
+ Stronger Protections for Teen Accounts. Today, teen accounts are private by default, with location sharing
+off by default. Snapchatters must mutually accept each other as friends or have a preexisting connection through saved phone contacts before they can communicate directly. We are adding safeguards designed to make it harder for strangers to find or
+interact with teens, including advanced tools to identify and block potentially suspicious accounts. 
+ 
+
+ 
+
+ 
+ 
+ 
+  
+ 
+ Time Limits and Quiet Hours: New default tools will help teens manage their content viewing, including
+daily time limits, nighttime restrictions, school-hour quiet mode, take-a-break reminders, algorithmic feed control, and autoplay control. 
+ 
+
+ 
+
+ 
+ 
+ 
+  
+ 
+ Additional Parental Controls: We are expanding Family Center to help parents directly oversee and
+manage their teen’s Snapchat experience, which will provide: 
+ 
+
+ 
+
+ 
+ 
+ 
+  
+ 
+ Greater visibility into their teen’s friends, indications of how they may be connected, the accounts
+their teen follows, and accounts the teen has blocked or reported. Parents will also see whether and with whom their teen shares their location. 
+ 
+
+ 
+
+ 
+ 
+ 
+  
+ 
+ Notification if their teen befriends an adult or engages in concerning search behavior.
+
+ 
+
+ 
+
+ 
+ 
+ 
+  
+ 
+ More detailed insights into how their teen spends time on Snapchat, including periodic updates on usage
+and attempted changes to protective settings. 
+ 
+
+ 
+
+ 
+ 
+ 
+  
+ 
+ New parental controls to set more granular time limits and sensitive content restrictions, and manage
+content recommendations, algorithmic feeds, Streaks, and Chat retention. 
+ 
+
+ 
+
+ 
+ 
+ 
+  
+ 
+ Age-Appropriate Content: We are tightening content recommendations
+in Discover and Spotlight and will continue preventing teens from following or interacting with certain accounts to help ensure age-appropriate experiences for teens. Reaction counts on teen posts will be
+disabled by default, and teens will be blocked from using filters that replicate cosmetic surgery results. 
+ 
+
+ 
+
+ 
+ 
+ 
+  
+ 
+ Age Assurance: We are enhancing our U.S. age assurance framework with a multi-layered approach that
+combines multiple signals to verify Snapchatters’ ages and detect attempts to bypass protections. 
+ 
+
+ 
+
+ 
+ 
+ 
+  
+ 
+ Default Chat Retention: Teen accounts will default to a seven-day 
+Chat retention period, adjustable by parents and teens. 
+ 
+
+ 
+
+ 
+ 
+ 
+  
+ 
+ Sensitive Image Protections : New on-device technology will detect
+photos that may contain nudity and present a warning to senders and viewers, allowing senders to retract or delete such photos after sending. Privacy-safe detection will happen on the device, without sending images or related data to Snap’s
+servers. 
+ 
+
+ 
+
+ 
+ 
+ 
+  
+ 
+ Improved Action on Reported Accounts and Content. We will continue to provide teens and parents with easy
+ways to report concerning accounts, content, and Group Chats, backed by improved safety processes. Snap will deliver responses to teen Snapchatters within six hours in at least 90% of cases. 
+ 
+
+ 
+ 1 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+  
+ 
+ Safety Education & Independent Experts: We are expanding collaboration with
+parents, teens, and independent experts, including our newest Safety Advisory Board . We are also dedicating additional resources to research and education, including The Keys: A Guide to Digital Safety , our program developed with
+Common Sense Media to help teens navigate their online lives safely. We will also regularly evaluate teens’ exposure to potentially harmful experiences as part of our ongoing work to protect them. 
+ 
+
+ 
+
+ 
+ 
+ 
+  
+ 
+ Enhanced Law Enforcement Support : We are building on our ongoing support by expanding our processes for
+law enforcement to submit urgent questions and legal process for quick responses, and to request a call; providing responses to non-urgent requests within 10-days for
+subpoenas and 14 days for court orders and warrants; and further improving processes for preserving account data for law enforcement. 
+ 
+
+ With court approval of this agreement, these protections and controls will roll out in phases for all under-18 
+Snapchatters in participating U.S. states and territories, and the District of Columbia. 
+ Financial Commitments 
+
+ As part of the agreement, Snap will pay approximately $350 million to the currently participating U.S. states and territories, and the District of
+Columbia, paid in eight approximately equal annual installments. The states may use the funds to support initiatives such as the 988 Suicide & Crisis Lifeline, youth mental health programs, after-school and summer programs, digital literacy
+education, and grants to school districts. 
+ Should all remaining U.S. states and territories join the agreement, the aggregate payment would reach
+approximately $500 million. We expect to accrue a legal expense in Q4 2026 related to the agreement. This non-recurring charge will be excluded from Adjusted EBITDA. The guidance ranges provided in our
+November 2026 earnings release remain unchanged. 
+ Working Together to Strengthen Teen Safety 
+
+ Protecting teens requires close collaboration with parents, experts, policymakers, and industry. Today’s agreement reflects more than two years of work
+to listen and understand concerns, strengthen protections for teens, and give parents more meaningful control. 
+ As of now, this agreement brings together
+39 bipartisan Attorneys General from across U.S. states, territories, and the District of Columbia: Alabama, Alaska, American Samoa, Arizona, California, Colorado, Connecticut, Delaware, District of Columbia, Georgia, Hawaii, Illinois, Indiana,
+Kentucky, Maine, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Nevada, New Hampshire, New Jersey, New York, North Carolina, Northern Mariana Islands, Ohio, Oklahoma, Puerto Rico, South Carolina, South Dakota, Tennessee, U.S. Virgin
+Islands, Vermont, Virginia, Washington, West Virginia, Wisconsin, and Wyoming. 
+ Today’s agreement is an important step forward. We will continue
+working with Attorneys General and policymakers, listening to our Snapchat community, and learning from independent experts to strengthen protections for teens. 
+
+ To learn more and subscribe for updates, visit SnapchatSafety.com . 
+
+ 
+ 2 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+ 
+
+ 
+ 3
